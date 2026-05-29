@@ -23,9 +23,6 @@ booklet.
 | Answer generation | Working | Azure OpenAI GPT-5-mini, structured output |
 | FastAPI backend | Working | `backend/api.py` (`/ask`, `/health`, `/suggestions`) |
 | Streamlit frontend | Tested on Windows UI | `frontend/app.py` |
-| On-device LLM (Llama 3.2 3B GGUF) | Scaffolded, not active | `backend/main.py` + `backend/inference/` |
-| React Native mobile app | Scaffolded, not tested | `mobile/` |
-| Fine-tuning pipeline | Scaffolded | `finetune/` |
 
 ---
 
