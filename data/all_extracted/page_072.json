@@ -1,0 +1,24 @@
+{
+  "page_number": "68",
+  "page_kind": "other",
+  "title": "Weight-for-age GIRLS",
+  "headings": [
+    "Weight-for-age GIRLS",
+    "Birth to 6 months (z-scores)"
+  ],
+  "toc_entries": [],
+  "verbatim_text": "Weight-for-age GIRLS\nBirth to 6 months (z-scores)\n\nWorld Health Organization\n\nWeight (kg)\n\n10\n9\n8\n7\n6\n5\n4\n3\n2\n\nWeeks\nMonths\n\n0 1 2 3 4 5 6 7 8 9 10 11 12 13\n\nAge (completed weeks or months)\n\n3\n2\n0\n-2\n-3\n\nWHO Child Growth Standards\n\nPage 68 of 76",
+  "summary": "WHO weight-for-age growth chart for girls from birth to 6 months (z-scores).",
+  "include_in_rag": true,
+  "possible_misclassification": true,
+  "notes": "This is a clinical growth chart (substantive clinical content). Some small axis tick labels and printed numbers on the grid were transcribed as visible; very small labels may be omitted or approximated.",
+  "type": "other",
+  "_meta": {
+    "page_no": 72,
+    "type": "other",
+    "issues": [
+      "possible_misclassification=True — review classifier label"
+    ],
+    "passages": 1
+  }
+}

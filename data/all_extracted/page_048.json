@@ -1,0 +1,161 @@
+{
+  "page_number": "Page 44 of 76",
+  "section_heading": "THEN CHECK FOR FEEDING PROBLEM OR LOW WEIGHT FOR AGE",
+  "symptom_question": "Is the infant breastfed? If yes, how many times in 24 hours?",
+  "assess": {
+    "ask": [
+      "Is the infant breastfed? If yes, how many times in 24 hours?",
+      "Does the infant usually receive any other foods or drinks? If yes, how often?",
+      "If yes, what do you use to feed the infant?"
+    ],
+    "look_listen_feel": [
+      "Determine weight for age.",
+      "Look for ulcers or white patches in the mouth (thrush)."
+    ],
+    "callouts": [
+      "TO CHECK ATTACHMENT, LOOK FOR: Chin touching breast",
+      "Mouth wide open",
+      "Lower lip turned outwards",
+      "More areola visible above than below the mouth",
+      "(All of these signs should be present if the attachment is good.)"
+    ]
+  },
+  "measurement_rules": [],
+  "pre_classification_procedures": [
+    {
+      "condition": "If the infant has not fed in the previous hour",
+      "action": "ask the mother to put her infant to the breast. Observe the breastfeed for 4 minutes."
+    },
+    {
+      "condition": "(If the infant was fed during the last hour",
+      "action": "ask the mother if she can wait and tell you when the infant is willing to feed again.)"
+    },
+    {
+      "condition": "To check attachment, look for:",
+      "action": "Chin touching breast; Mouth wide open; Lower lip turned outwards; More areola visible above than below the mouth (All of these signs should be present if the attachment is good.)"
+    },
+    {
+      "condition": null,
+      "action": "Clear a blocked nose if it interferes with breastfeeding."
+    }
+  ],
+  "classification_groups": [
+    {
+      "routing_condition": "If an infant has no indications to refer urgently to hospital:",
+      "classifications": [
+        {
+          "color": "yellow",
+          "severity_level": "MODERATE",
+          "classification_name": "FEEDING PROBLEM OR LOW WEIGHT",
+          "sign_quantifier": null,
+          "sign_logic": "ANY",
+          "sign_min": null,
+          "triggering_signs": [
+            "Not well attached to breast",
+            "Not suckling effectively",
+            "Less than 8 breastfeeds in 24 hours",
+            "Receives other foods or drinks",
+            "Low weight for age",
+            "Thrush (ulcers or white patches in mouth)"
+          ],
+          "treatments": [
+            {
+              "text": "teach correct positioning and attachment",
+              "condition": "If not well attached or not suckling effectively",
+              "footnote_refs": []
+            },
+            {
+              "text": "teach the mother to express breast milk and feed by a cup",
+              "condition": "If not able to attach well immediately",
+              "footnote_refs": []
+            },
+            {
+              "text": "advise to increase frequency of feeding.",
+              "condition": "If breastfeeding less than 8 times in 24 hours",
+              "footnote_refs": []
+            },
+            {
+              "text": "Advise the mother to breastfeed as often and as long as the infant wants, day and night",
+              "condition": null,
+              "footnote_refs": []
+            },
+            {
+              "text": "counsel the mother about breastfeeding more, reducing other foods or drinks, and using a cup",
+              "condition": "If receiving other foods or drinks",
+              "footnote_refs": []
+            },
+            {
+              "text": "Refer for breastfeeding counselling and possible relactation*",
+              "condition": "If not breastfeeding at all*",
+              "footnote_refs": [
+                "*"
+              ]
+            },
+            {
+              "text": "Advise about correctly preparing breast-milk substitutes and using a cup",
+              "condition": "If not breastfeeding at all*",
+              "footnote_refs": []
+            },
+            {
+              "text": "Advise the mother how to feed and keep the low weight infant warm at home",
+              "condition": "If not breastfeeding at all*",
+              "footnote_refs": []
+            },
+            {
+              "text": "teach the mother to treat thrush at home",
+              "condition": "If thrush",
+              "footnote_refs": []
+            },
+            {
+              "text": "Advise mother to give home care for the young infant",
+              "condition": null,
+              "footnote_refs": []
+            }
+          ],
+          "follow_up": "Follow-up any feeding problem or thrush in 2 days\nFollow-up low weight for age in 14 days",
+          "referral_required": false
+        },
+        {
+          "color": "green",
+          "severity_level": "MILD",
+          "classification_name": "NO FEEDING PROBLEM",
+          "sign_quantifier": null,
+          "sign_logic": "ALL",
+          "sign_min": null,
+          "triggering_signs": [
+            "Not low weight for age",
+            "no other signs of inadequate feeding"
+          ],
+          "treatments": [
+            {
+              "text": "Advise mother to give home care for the young infant",
+              "condition": null,
+              "footnote_refs": []
+            },
+            {
+              "text": "Praise the mother for feeding the infant well",
+              "condition": null,
+              "footnote_refs": []
+            }
+          ],
+          "follow_up": null,
+          "referral_required": false
+        }
+      ]
+    }
+  ],
+  "footnotes": {
+    "*": "Unless not breastfeeding because the mother is HIV positive.",
+    "**": null
+  },
+  "cross_references": [
+    "THEN CHECK FOR FEEDING PROBLEM OR LOW WEIGHT FOR AGE IN NON-BREASTFED INFANTS"
+  ],
+  "type": "graph",
+  "_meta": {
+    "page_no": 48,
+    "type": "graph",
+    "issues": [],
+    "passages": 2
+  }
+}

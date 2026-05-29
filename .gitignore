@@ -1,0 +1,53 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.venv/
+.env
+.env.example
+*.egg-info/
+dist/
+build/
+
+# Models (large binary files — store separately)
+models/
+*.gguf
+*.bin
+*.safetensors
+
+# Data
+data/vectorstore/
+data/processed/
+data/raw/*.pdf
+
+# Node / React Native
+mobile/node_modules/
+mobile/.expo/
+mobile/android/build/
+mobile/ios/build/
+mobile/ios/Pods/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# Eval outputs
+eval/results.json
+
+# Misc
+.DS_Store
+Thumbs.db
+
+# Personal notes (do not publish)
+INTERVIEW_CHEAT_SHEET.md
+INTERVIEW_FRAMEWORK.md
+
+# Local venvs / state
+clinical-support/
+.ipynb_checkpoints/
+*.ipynb_checkpoints/
+
+# Generated retrieval / extraction state
+data/rag.db
+data/extracted/

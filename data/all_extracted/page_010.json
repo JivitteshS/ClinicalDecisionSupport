@@ -1,0 +1,225 @@
+{
+  "page_number": "Page 6 of 76",
+  "section_heading": "THEN CHECK FOR ACUTE MALNUTRITION",
+  "symptom_question": "CHECK FOR ACUTE MALNUTRITION",
+  "assess": {
+    "ask": [],
+    "look_listen_feel": [
+      "Look for signs of acute malnutrition",
+      "Look for oedema of both feet.",
+      "Determine WFH/L* ___ z-score.",
+      "Measure MUAC** ___ mm in a child 6 months or older."
+    ],
+    "callouts": []
+  },
+  "measurement_rules": [
+    {
+      "name": "WFH/L",
+      "by_age": [
+        {
+          "age_band": "all ages where applicable",
+          "threshold": "Determine WFH/L* ___ z-score."
+        }
+      ]
+    },
+    {
+      "name": "MUAC",
+      "by_age": [
+        {
+          "age_band": "child 6 months or older",
+          "threshold": "Measure MUAC** ___ mm in a child 6 months or older."
+        }
+      ]
+    }
+  ],
+  "pre_classification_procedures": [
+    {
+      "condition": "If WFH/L less than -3 z-scores or MUAC less than 115 mm, then:",
+      "action": "Check for any medical complication present: Any general danger signs; Any severe classification; Pneumonia with chest indrawing."
+    },
+    {
+      "condition": "If no medical complications present:",
+      "action": "Child is 6 months or older, offer RUTF*** to eat. Is the child: Not able to finish RUTF portion? Able to finish RUTF portion?"
+    },
+    {
+      "condition": "If no medical complications present:",
+      "action": "Child is less than 6 months, assess breastfeeding: Does the child have a breastfeeding problem?"
+    }
+  ],
+  "classification_groups": [
+    {
+      "routing_condition": "Classify NUTRITIONAL STATUS",
+      "classifications": [
+        {
+          "color": "pink",
+          "severity_level": "SEVERE",
+          "classification_name": "COMPLICATED SEVERE ACUTE MALNUTRITION",
+          "sign_quantifier": "AND any one of the following:",
+          "sign_logic": "ANY",
+          "sign_min": null,
+          "triggering_signs": [
+            "Oedema of both feet",
+            "WFH/L less than -3 z-scores OR MUAC less than 115 mm",
+            "Medical complication present",
+            "Not able to finish RUTF",
+            "Breastfeeding problem"
+          ],
+          "treatments": [
+            {
+              "text": "Give first dose appropriate antibiotic",
+              "condition": null,
+              "footnote_refs": []
+            },
+            {
+              "text": "Treat the child to prevent low blood sugar",
+              "condition": null,
+              "footnote_refs": []
+            },
+            {
+              "text": "Keep the child warm",
+              "condition": null,
+              "footnote_refs": []
+            },
+            {
+              "text": "Refer URGENTLY to hospital",
+              "condition": null,
+              "footnote_refs": []
+            }
+          ],
+          "follow_up": null,
+          "referral_required": true
+        },
+        {
+          "color": "yellow",
+          "severity_level": "MODERATE",
+          "classification_name": "UNCOMPLICATED SEVERE ACUTE MALNUTRITION",
+          "sign_quantifier": null,
+          "sign_logic": "ALL",
+          "sign_min": null,
+          "triggering_signs": [
+            "WFH/L less than -3 z-scores OR MUAC less than 115 mm",
+            "Able to finish RUTF."
+          ],
+          "treatments": [
+            {
+              "text": "Give oral antibiotics for 5 days",
+              "condition": null,
+              "footnote_refs": []
+            },
+            {
+              "text": "Give ready-to-use therapeutic food for a child aged 6 months or more",
+              "condition": null,
+              "footnote_refs": []
+            },
+            {
+              "text": "Counsel the mother on how to feed the child.",
+              "condition": null,
+              "footnote_refs": []
+            },
+            {
+              "text": "Assess for possible TB infection",
+              "condition": null,
+              "footnote_refs": []
+            },
+            {
+              "text": "Advise mother when to return immediately",
+              "condition": null,
+              "footnote_refs": []
+            },
+            {
+              "text": "Follow up in 7 days",
+              "condition": null,
+              "footnote_refs": []
+            }
+          ],
+          "follow_up": "Follow up in 7 days",
+          "referral_required": false
+        },
+        {
+          "color": "yellow",
+          "severity_level": "MODERATE",
+          "classification_name": "MODERATE ACUTE MALNUTRITION",
+          "sign_quantifier": null,
+          "sign_logic": "ANY",
+          "sign_min": null,
+          "triggering_signs": [
+            "WFH/L between -3 and -2 z-scores OR MUAC 115 up to 125 mm."
+          ],
+          "treatments": [
+            {
+              "text": "Assess the child's feeding and counsel the mother on the feeding recommendations",
+              "condition": null,
+              "footnote_refs": []
+            },
+            {
+              "text": "If feeding problem, follow up in 7 days",
+              "condition": null,
+              "footnote_refs": []
+            },
+            {
+              "text": "Assess for possible TB infection.",
+              "condition": null,
+              "footnote_refs": []
+            },
+            {
+              "text": "Advise mother when to return immediately",
+              "condition": null,
+              "footnote_refs": []
+            },
+            {
+              "text": "Follow-up in 30 days",
+              "condition": null,
+              "footnote_refs": []
+            }
+          ],
+          "follow_up": "Follow-up in 30 days",
+          "referral_required": false
+        },
+        {
+          "color": "green",
+          "severity_level": "MILD",
+          "classification_name": "NO ACUTE MALNUTRITION",
+          "sign_quantifier": null,
+          "sign_logic": "ANY",
+          "sign_min": null,
+          "triggering_signs": [
+            "WFH/L -2 z-scores or more OR MUAC 125 mm or more."
+          ],
+          "treatments": [
+            {
+              "text": "If child is less than 2 years old, assess the child's feeding and counsel the mother on feeding according to the feeding recommendations",
+              "condition": null,
+              "footnote_refs": []
+            },
+            {
+              "text": "If feeding problem, follow-up in 7 days",
+              "condition": null,
+              "footnote_refs": []
+            }
+          ],
+          "follow_up": "If feeding problem, follow-up in 7 days",
+          "referral_required": false
+        }
+      ]
+    }
+  ],
+  "footnotes": {
+    "*": "WFH/L is Weight-for-Height or Weight-for-Length determined by using the WHO growth standards charts.",
+    "**": "MUAC is Mid-Upper Arm Circumference measured using MUAC tape in all children 6 months or older.",
+    "***": "RUTF is Ready-to-Use Therapeutic Food for conducting the appetite test and feeding children with severe acute malnutrition."
+  },
+  "cross_references": [
+    "Any general danger signs",
+    "Any severe classification",
+    "Pneumonia with chest indrawing",
+    "RUTF",
+    "feeding recommendations"
+  ],
+  "type": "graph",
+  "_meta": {
+    "page_no": 10,
+    "type": "graph",
+    "issues": [],
+    "passages": 4
+  }
+}

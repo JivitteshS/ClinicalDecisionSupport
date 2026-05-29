@@ -1,0 +1,64 @@
+{
+  "page_number": "59",
+  "section_heading": "CLINICAL REACTION TO DRUGS",
+  "tables": [
+    {
+      "title": "DRUG AND ALLERGIC REACTIONS",
+      "kind": "simple",
+      "row_key": "CLASSIFY AS:",
+      "column_headers": [
+        "",
+        "SIGNS",
+        "CLASSIFY AS:",
+        "TREATMENT",
+        "UNIQUE FEATURES IN HIV"
+      ],
+      "rows": [
+        {
+          "key": "FIXED DRUG REACTIONS",
+          "cells": {
+            "": "",
+            "SIGNS": "Generalized red, wide spread with small bumps or blisters; or one or more dark skin areas (fixed drug reactions)",
+            "CLASSIFY AS:": "FIXED DRUG REACTIONS",
+            "TREATMENT": "Stop medications give oral antihistamines, if pealing rash refer",
+            "UNIQUE FEATURES IN HIV": "Could be a sign of reactions to ARVs"
+          },
+          "footnote_refs": []
+        },
+        {
+          "key": "ECZEMA",
+          "cells": {
+            "": "",
+            "SIGNS": "Wet, oozing sores or excoriated, thick patches",
+            "CLASSIFY AS:": "ECZEMA",
+            "TREATMENT": "Soak sores with clean water to remove crusts(no soap)\nDry skin gently\nShort time use of topical steroid cream not on face.\nTreat itching",
+            "UNIQUE FEATURES IN HIV": ""
+          },
+          "footnote_refs": []
+        },
+        {
+          "key": "STEVEN JOHNSON SYNDROME",
+          "cells": {
+            "": "",
+            "SIGNS": "Severe reaction due to cotrimoxazole or NVP involving the skin as well as the eyes and the mouth. Might cause difficulty in breathing",
+            "CLASSIFY AS:": "STEVEN JOHNSON SYNDROME",
+            "TREATMENT": "Stop medication refer urgently",
+            "UNIQUE FEATURES IN HIV": "The most lethal reaction to NVP, Cotrimoxazole or even Efavirens"
+          },
+          "footnote_refs": []
+        }
+      ]
+    }
+  ],
+  "instruction_blocks": [],
+  "callouts": [],
+  "footnotes": {},
+  "cross_references": [],
+  "type": "table",
+  "_meta": {
+    "page_no": 63,
+    "type": "table",
+    "issues": [],
+    "passages": 3
+  }
+}

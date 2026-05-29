@@ -1,0 +1,192 @@
+{
+  "page_number": "41",
+  "section_heading": "CHECK FOR VERY SEVERE DISEASE AND LOCAL BACTERIAL INFECTION",
+  "symptom_question": "Is the infant having difficulty in feeding?\nHas the infant had convulsions (fits)?",
+  "assess": {
+    "ask": [
+      "Is the infant having difficulty in feeding?",
+      "Has the infant had convulsions (fits)?"
+    ],
+    "look_listen_feel": [
+      "Count the breaths in one minute. Repeat the count if more than 60 breaths per minute.",
+      "Look for severe chest indrawing.",
+      "Measure axillary temperature.",
+      "Look at the umbilicus. Is it red or draining pus?",
+      "Look for skin pustules.",
+      "Look at the young infant's movements.\nIf infant is sleeping, ask the mother to wake him/her.\nDoes the infant move on his/her own?\nIf the young infant is not moving, gently stimulate him/her.\nDoes the infant not move at all?"
+    ],
+    "callouts": [
+      "YOUNG INFANT MUST BE CALM"
+    ]
+  },
+  "measurement_rules": [
+    {
+      "name": "Fast breathing",
+      "by_age": [
+        {
+          "age_band": "young infant",
+          "threshold": "60 breaths per minute or more"
+        }
+      ]
+    },
+    {
+      "name": "Axillary temperature",
+      "by_age": [
+        {
+          "age_band": "young infant",
+          "threshold": "Fever (37.5°C* or above); Low body temperature (less than 35.5°C*)"
+        }
+      ]
+    }
+  ],
+  "pre_classification_procedures": [
+    {
+      "condition": null,
+      "action": "Count the breaths in one minute. Repeat the count if more than 60 breaths per minute."
+    },
+    {
+      "condition": null,
+      "action": "Look for severe chest indrawing."
+    },
+    {
+      "condition": null,
+      "action": "Measure axillary temperature."
+    },
+    {
+      "condition": null,
+      "action": "Look at the umbilicus. Is it red or draining pus?"
+    },
+    {
+      "condition": null,
+      "action": "Look for skin pustules."
+    },
+    {
+      "condition": null,
+      "action": "Look at the young infant's movements.\nIf infant is sleeping, ask the mother to wake him/her.\nDoes the infant move on his/her own?\nIf the young infant is not moving, gently stimulate him/her.\nDoes the infant not move at all?"
+    }
+  ],
+  "classification_groups": [
+    {
+      "routing_condition": "Classify ALL YOUNG INFANTS",
+      "classifications": [
+        {
+          "color": "pink",
+          "severity_level": "VERY SEVERE",
+          "classification_name": "VERY SEVERE DISEASE",
+          "sign_quantifier": "Any one of the following signs",
+          "sign_logic": "ANY",
+          "sign_min": null,
+          "triggering_signs": [
+            "Not feeding well",
+            "Convulsions",
+            "Fast breathing (60 breaths per minute or more)",
+            "Severe chest indrawing",
+            "Fever (37.5°C* or above)",
+            "Low body temperature (less than 35.5°C*)",
+            "Movement only when stimulated or no movement at all."
+          ],
+          "treatments": [
+            {
+              "text": "Give first dose of intramuscular antibiotics",
+              "condition": null,
+              "footnote_refs": []
+            },
+            {
+              "text": "Treat to prevent low blood sugar",
+              "condition": null,
+              "footnote_refs": []
+            },
+            {
+              "text": "Refer URGENTLY to hospital",
+              "condition": null,
+              "footnote_refs": [
+                "**"
+              ]
+            },
+            {
+              "text": "Advise mother how to keep the infant warm on the way to the hospital",
+              "condition": null,
+              "footnote_refs": []
+            }
+          ],
+          "follow_up": null,
+          "referral_required": true
+        },
+        {
+          "color": "yellow",
+          "severity_level": "MODERATE",
+          "classification_name": "LOCAL BACTERIAL INFECTION",
+          "sign_quantifier": null,
+          "sign_logic": "ANY",
+          "sign_min": null,
+          "triggering_signs": [
+            "Umbilicus red or draining pus",
+            "Skin pustules"
+          ],
+          "treatments": [
+            {
+              "text": "Give an appropriate oral antibiotic",
+              "condition": null,
+              "footnote_refs": []
+            },
+            {
+              "text": "Teach the mother to treat local infections at home",
+              "condition": null,
+              "footnote_refs": []
+            },
+            {
+              "text": "Advise mother to give home care for the young infant",
+              "condition": null,
+              "footnote_refs": []
+            }
+          ],
+          "follow_up": "Follow up in 2 days",
+          "referral_required": false
+        },
+        {
+          "color": "green",
+          "severity_level": "MILD",
+          "classification_name": "SEVERE DISEASE OR LOCAL INFECTION UNLIKELY",
+          "sign_quantifier": "None of the signs of very severe disease or local bacterial infection",
+          "sign_logic": "ALL",
+          "sign_min": null,
+          "triggering_signs": [
+            "Not feeding well",
+            "Convulsions",
+            "Fast breathing (60 breaths per minute or more)",
+            "Severe chest indrawing",
+            "Fever (37.5°C* or above)",
+            "Low body temperature (less than 35.5°C*)",
+            "Movement only when stimulated or no movement at all.",
+            "Umbilicus red or draining pus",
+            "Skin pustules"
+          ],
+          "treatments": [
+            {
+              "text": "Advise mother to give home care.",
+              "condition": null,
+              "footnote_refs": []
+            }
+          ],
+          "follow_up": null,
+          "referral_required": false
+        }
+      ]
+    }
+  ],
+  "footnotes": {
+    "*": "* These thresholds are based on axillary temperature. The thresholds for rectal temperature readings are approximately 0.5°C higher.",
+    "**": "** If referral is not possible, management the sick young infant as described in the national referral care guidelines or WHO Pocket Book for hospital care for children."
+  },
+  "cross_references": [
+    "national referral care guidelines",
+    "WHO Pocket Book for hospital care for children"
+  ],
+  "type": "graph",
+  "_meta": {
+    "page_no": 45,
+    "type": "graph",
+    "issues": [],
+    "passages": 3
+  }
+}

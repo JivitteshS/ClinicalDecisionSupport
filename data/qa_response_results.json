@@ -1,0 +1,38 @@
+[
+  {
+    "qid": 1,
+    "question": "A 9-month-old is calm but has stridor. What is the classification and what should be done?",
+    "expected_page": 6,
+    "expected_class": "SEVERE PNEUMONIA OR VERY SEVERE DISEASE",
+    "top_page": 6,
+    "top_class": "SEVERE PNEUMONIA OR VERY SEVERE DISEASE",
+    "top_rerank": -0.471,
+    "hit": true,
+    "latency_s": 15.04,
+    "answer": "CLASSIFICATION: SEVERE PNEUMONIA OR VERY SEVERE DISEASE\nKEY SIGNS: Stridor in calm child.\nACTION: URGENT REFERRAL TO HOSPITAL. Give first dose of an appropriate antibiotic | Refer URGENTLY to hospital** (** If referral is not possible, manage the child as described in the pneumonia section of the national referral guidelines or as in WHO Pocket Book for hospital care for children.)\nCITATION: [p6: SEVERE PNEUMONIA OR VERY SEVERE DISEASE]"
+  },
+  {
+    "qid": 2,
+    "question": "A 2-year-old has chest indrawing and fast breathing. What antibiotic should be given and for how long?",
+    "expected_page": 6,
+    "expected_class": "PNEUMONIA",
+    "top_page": 6,
+    "top_class": "PNEUMONIA",
+    "top_rerank": 3.081,
+    "hit": true,
+    "latency_s": 12.81,
+    "answer": "CLASSIFICATION: PNEUMONIA\nKEY SIGNS: Chest indrawing; Fast breathing.\nACTION: Give oral Amoxicillin for 5 days*** (*** Oral Amoxicillin for 3 days could be used in patients with fast breathing but no chest indrawing in low HIV settings.)\nCITATION: [p6: PNEUMONIA]"
+  },
+  {
+    "qid": 3,
+    "question": "What is the fast breathing threshold used to classify pneumonia in a 14-month-old?",
+    "expected_page": 6,
+    "expected_class": null,
+    "top_page": 6,
+    "top_class": "PNEUMONIA",
+    "top_rerank": 3.39,
+    "hit": true,
+    "latency_s": 15.94,
+    "answer": "CLASSIFICATION: PNEUMONIA\nKEY SIGNS: Thresholds: Fast breathing (If the child is: 2 months up to 12 months: 50 breaths per minute or more, 12 Months up to 5 years: 40 breaths per minute or more). CLASSIFY as PNEUMONIA (moderate, treat at facility) if any of: Chest indrawing; Fast breathing.\nACTION: Give oral Amoxicillin for 5 days*** (*** Oral Amoxicillin for 3 days could be used in patients with fast breathing but no chest indrawing in low HIV settings.) | If wheezing (or disappeared after rapidly acting bronchodilator) give an inhaled bronchodilator for 5 days**** (**** In settings where inhaled bronchodilator is not available, oral salbutamol may be tried but not recommended for treatment of severe acute wheeze.) | If chest indrawing in HIV exposed/infected child, give first dose of amoxicillin and refer. | Soothe the throat and relieve the cough with a safe remedy | If coughing for more than 14 days or recurrent wheeze, refer for possible TB or asthma assessment | Advise mother when to return immediately | Follow-up in 3 days Follow-up: Follow-up in 3 days. Referral required: no.\nCITATION: [p6: PNEUMONIA]"
+  }
+]

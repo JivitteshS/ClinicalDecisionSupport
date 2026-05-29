@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -c *)",
+      "Bash('clinical-support\\\\Scripts\\\\python.exe' -c *)",
+      "Bash(.\\\\clinical-support\\\\Scripts\\\\python.exe -c \"import fitz; doc = fitz.open\\(r'D:\\\\ClinicalDecisionSupport\\\\data\\\\raw\\\\data\\\\imci-chart-booklet.pdf'\\); print\\('Total pages:', doc.page_count\\); doc.close\\(\\)\")",
+      "PowerShell(& \"D:\\\\ClinicalDecisionSupport\\\\clinical-support\\\\Scripts\\\\python.exe\" -c \"import fitz; doc = fitz.open\\(r'D:\\\\ClinicalDecisionSupport\\\\data\\\\raw\\\\data\\\\imci-chart-booklet.pdf'\\); print\\('Total pages:', doc.page_count\\); doc.close\\(\\)\")"
+    ]
+  }
+}

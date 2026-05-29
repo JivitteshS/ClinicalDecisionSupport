@@ -1,0 +1,24 @@
+{
+  "page_number": "69",
+  "page_kind": "other",
+  "title": "Weight-for-age BOYS",
+  "headings": [
+    "Weight-for-age BOYS",
+    "Birth to 6 months (z-scores)"
+  ],
+  "toc_entries": [],
+  "verbatim_text": "Weight-for-age BOYS\n\nBirth to 6 months (z-scores)\n\nWorld Health Organization\n\n11\n10\n9\n8\n7\n6\n5\n4\n3\n2\n\nWeight (kg)\n\nWeeks\nMonths\n\n0 1 2 3 4 5 6 7 8 9 10 11 12 13\n\nAge (completed weeks or months)\n\n3\n2\n0\n-2\n-3\n11 10 9 8 7 6 5 4 3 2\n\nWHO Child Growth Standards\n\nPage 69 of 76",
+  "summary": "WHO growth chart: Weight-for-age for boys, birth to 6 months (z-scores).",
+  "include_in_rag": true,
+  "possible_misclassification": true,
+  "notes": "Page is a clinical growth chart (weight-for-age boys). Some axis numbers and small labels were transcribed as seen; graph curves and colored z-score labels present visually.",
+  "type": "other",
+  "_meta": {
+    "page_no": 73,
+    "type": "other",
+    "issues": [
+      "possible_misclassification=True — review classifier label"
+    ],
+    "passages": 1
+  }
+}

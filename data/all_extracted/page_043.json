@@ -1,0 +1,137 @@
+{
+  "page_number": "39",
+  "section_heading": "WHEN TO RETURN",
+  "tables": [
+    {
+      "title": "Advise the Mother When to Return to Health Worker",
+      "kind": "schedule",
+      "row_key": "If the child has:",
+      "column_headers": [
+        "If the child has:",
+        "Return for follow-up in:"
+      ],
+      "rows": [
+        {
+          "key": "PNEUMONIA / DYSENTERY / MALARIA, if fever persists / FEVER: NO MALARIA, if fever persists / MEASLES WITH EYE OR MOUTH COMPLICATIONS / MOUTH OR GUM ULCERS OR THRUSH",
+          "cells": {
+            "If the child has:": "PNEUMONIA / DYSENTERY / MALARIA, if fever persists / FEVER: NO MALARIA, if fever persists / MEASLES WITH EYE OR MOUTH COMPLICATIONS / MOUTH OR GUM ULCERS OR THRUSH",
+            "Return for follow-up in:": "3 days"
+          },
+          "footnote_refs": []
+        },
+        {
+          "key": "PERSISTENT DIARRHOEA / ACUTE EAR INFECTION / CHRONIC EAR INFECTION / COUGH OR COLD, if not improving",
+          "cells": {
+            "If the child has:": "PERSISTENT DIARRHOEA / ACUTE EAR INFECTION / CHRONIC EAR INFECTION / COUGH OR COLD, if not improving",
+            "Return for follow-up in:": "5 days"
+          },
+          "footnote_refs": []
+        },
+        {
+          "key": "UNCOMPLICATED SEVERE ACUTE MALNUTRITION / FEEDING PROBLEM",
+          "cells": {
+            "If the child has:": "UNCOMPLICATED SEVERE ACUTE MALNUTRITION / FEEDING PROBLEM",
+            "Return for follow-up in:": "14 days"
+          },
+          "footnote_refs": []
+        },
+        {
+          "key": "ANAEMIA",
+          "cells": {
+            "If the child has:": "ANAEMIA",
+            "Return for follow-up in:": "14 days"
+          },
+          "footnote_refs": []
+        },
+        {
+          "key": "MODERATE ACUTE MALNUTRITION",
+          "cells": {
+            "If the child has:": "MODERATE ACUTE MALNUTRITION",
+            "Return for follow-up in:": "30 days"
+          },
+          "footnote_refs": []
+        },
+        {
+          "key": "CONFIRMED HIV INFECTION",
+          "cells": {
+            "If the child has:": "CONFIRMED HIV INFECTION",
+            "Return for follow-up in:": "According to national recommendations"
+          },
+          "footnote_refs": []
+        },
+        {
+          "key": "HIV EXPOSED",
+          "cells": {
+            "If the child has:": "HIV EXPOSED",
+            "Return for follow-up in:": "According to national recommendations"
+          },
+          "footnote_refs": []
+        }
+      ]
+    },
+    {
+      "title": "WHEN TO RETURN IMMEDIATELY",
+      "kind": "matrix",
+      "row_key": "Condition",
+      "column_headers": [
+        "Advise mother to return immediately if the child has any of these signs:",
+        ""
+      ],
+      "rows": [
+        {
+          "key": "Any sick child",
+          "cells": {
+            "Advise mother to return immediately if the child has any of these signs:": "",
+            "": "Not able to drink or breastfeed / Becomes sicker / Develops a fever"
+          },
+          "footnote_refs": []
+        },
+        {
+          "key": "If child has COUGH OR COLD, also return if:",
+          "cells": {
+            "Advise mother to return immediately if the child has any of these signs:": "",
+            "": "Fast breathing / Difficult breathing"
+          },
+          "footnote_refs": []
+        },
+        {
+          "key": "If child has diarrhoea, also return if:",
+          "cells": {
+            "Advise mother to return immediately if the child has any of these signs:": "",
+            "": "Blood in stool / Drinking poorly"
+          },
+          "footnote_refs": []
+        }
+      ]
+    }
+  ],
+  "instruction_blocks": [
+    {
+      "heading": "FOLLOW-UP VISIT",
+      "text": "Advise the mother to come for follow-up at the earliest time listed for the child's problems.",
+      "footnote_refs": []
+    },
+    {
+      "heading": "WHEN TO RETURN IMMEDIATELY",
+      "text": "Advise mother to return immediately if the child has any of these signs:",
+      "footnote_refs": []
+    },
+    {
+      "heading": "NEXT WELL-CHILD VISIT",
+      "text": "Advise the mother to return for next immunization according to immunization schedule.",
+      "footnote_refs": []
+    }
+  ],
+  "callouts": [
+    "Advise the Mother When to Return to Health Worker"
+  ],
+  "footnotes": {},
+  "cross_references": [],
+  "type": "table",
+  "_meta": {
+    "page_no": 43,
+    "type": "table",
+    "issues": [],
+    "passages": 14
+  }
+}

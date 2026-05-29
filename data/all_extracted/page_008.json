@@ -1,0 +1,386 @@
+{
+  "page_number": "Page 4 of 76",
+  "section_heading": "Does the child have fever?",
+  "symptom_question": "Does the child have fever? (by history or feels hot or temperature 37.5°C* or above)",
+  "assess": {
+    "ask": [
+      "If yes:",
+      "Decide Malaria Risk: high or low",
+      "Then ask:",
+      "For how long?",
+      "If more than 7 days, has fever been present every day?",
+      "Has the child had measles within the last 3 months?"
+    ],
+    "look_listen_feel": [
+      "Look or feel for stiff neck.",
+      "Look for runny nose.",
+      "Look for any bacterial cause of fever**.",
+      "Look for signs of MEASLES.",
+      "Generalized rash and",
+      "One of these: cough, runny nose, or red eyes."
+    ],
+    "callouts": []
+  },
+  "measurement_rules": [
+    {
+      "name": "Fever",
+      "by_age": [
+        {
+          "age_band": "axillary",
+          "threshold": "37.5°C* or above"
+        }
+      ]
+    }
+  ],
+  "pre_classification_procedures": [
+    {
+      "condition": "if NO severe classification",
+      "action": "Do a malaria test***"
+    },
+    {
+      "condition": "In all fever cases if High malaria risk.",
+      "action": "Do a malaria test***"
+    },
+    {
+      "condition": "In Low malaria risk if no obvious cause of fever present.",
+      "action": "Do a malaria test***"
+    }
+  ],
+  "classification_groups": [
+    {
+      "routing_condition": "High or Low Malaria Risk",
+      "classifications": [
+        {
+          "color": "pink",
+          "severity_level": "VERY SEVERE",
+          "classification_name": "VERY SEVERE FEBRILE DISEASE",
+          "sign_quantifier": null,
+          "sign_logic": "ANY",
+          "sign_min": null,
+          "triggering_signs": [
+            "Any general danger sign",
+            "Stiff neck."
+          ],
+          "treatments": [
+            {
+              "text": "Give first dose of artesunate or quinine for severe malaria",
+              "condition": null,
+              "footnote_refs": []
+            },
+            {
+              "text": "Give first dose of an appropriate antibiotic",
+              "condition": null,
+              "footnote_refs": []
+            },
+            {
+              "text": "Treat the child to prevent low blood sugar",
+              "condition": null,
+              "footnote_refs": []
+            },
+            {
+              "text": "Give one dose of paracetamol in clinic for high fever (38.5°C or above)",
+              "condition": null,
+              "footnote_refs": []
+            },
+            {
+              "text": "REFER URGENTLY to hospital",
+              "condition": null,
+              "footnote_refs": []
+            }
+          ],
+          "follow_up": null,
+          "referral_required": true
+        },
+        {
+          "color": "yellow",
+          "severity_level": "MODERATE",
+          "classification_name": "MALARIA",
+          "sign_quantifier": null,
+          "sign_logic": "ANY",
+          "sign_min": null,
+          "triggering_signs": [
+            "Malaria test POSITIVE."
+          ],
+          "treatments": [
+            {
+              "text": "Give recommended first line oral antimalarial",
+              "condition": null,
+              "footnote_refs": []
+            },
+            {
+              "text": "Give one dose of paracetamol in clinic for high fever (38.5°C or above)",
+              "condition": null,
+              "footnote_refs": []
+            },
+            {
+              "text": "Give appropriate antibiotic treatment for an identified bacterial cause of fever",
+              "condition": null,
+              "footnote_refs": [
+                "**"
+              ]
+            },
+            {
+              "text": "Advise mother when to return immediately",
+              "condition": null,
+              "footnote_refs": []
+            },
+            {
+              "text": "Follow-up in 3 days if fever persists",
+              "condition": null,
+              "footnote_refs": []
+            },
+            {
+              "text": "If fever is present every day for more than 7 days, refer for assessment",
+              "condition": null,
+              "footnote_refs": []
+            }
+          ],
+          "follow_up": "Follow-up in 3 days if fever persists",
+          "referral_required": false
+        },
+        {
+          "color": "green",
+          "severity_level": "MILD",
+          "classification_name": "FEVER: NO MALARIA",
+          "sign_quantifier": null,
+          "sign_logic": "ALL",
+          "sign_min": null,
+          "triggering_signs": [
+            "Malaria test NEGATIVE.",
+            "Other cause of fever PRESENT."
+          ],
+          "treatments": [
+            {
+              "text": "Give one dose of paracetamol in clinic for high fever (38.5°C or above)",
+              "condition": null,
+              "footnote_refs": []
+            },
+            {
+              "text": "Give appropriate antibiotic treatment for an identified bacterial cause of fever",
+              "condition": null,
+              "footnote_refs": [
+                "**"
+              ]
+            },
+            {
+              "text": "Advise mother when to return immediately",
+              "condition": null,
+              "footnote_refs": []
+            },
+            {
+              "text": "Follow-up in 3 days if fever persists",
+              "condition": null,
+              "footnote_refs": []
+            },
+            {
+              "text": "If fever is present every day for more than 7 days, refer for assessment",
+              "condition": null,
+              "footnote_refs": []
+            }
+          ],
+          "follow_up": "Follow-up in 3 days if fever persists",
+          "referral_required": false
+        }
+      ]
+    },
+    {
+      "routing_condition": "No Malaria Risk and No Travel to Malaria Risk Area",
+      "classifications": [
+        {
+          "color": "pink",
+          "severity_level": "VERY SEVERE",
+          "classification_name": "VERY SEVERE FEBRILE DISEASE",
+          "sign_quantifier": null,
+          "sign_logic": "ANY",
+          "sign_min": null,
+          "triggering_signs": [
+            "Any general danger sign",
+            "Stiff neck."
+          ],
+          "treatments": [
+            {
+              "text": "Give first dose of an appropriate antibiotic.",
+              "condition": null,
+              "footnote_refs": []
+            },
+            {
+              "text": "Treat the child to prevent low blood sugar.",
+              "condition": null,
+              "footnote_refs": []
+            },
+            {
+              "text": "Give one dose of paracetamol in clinic for high fever (38.5°C or above).",
+              "condition": null,
+              "footnote_refs": []
+            },
+            {
+              "text": "REFER URGENTLY to hospital.",
+              "condition": null,
+              "footnote_refs": []
+            }
+          ],
+          "follow_up": null,
+          "referral_required": true
+        },
+        {
+          "color": "green",
+          "severity_level": "MILD",
+          "classification_name": "FEVER",
+          "sign_quantifier": null,
+          "sign_logic": "ALL",
+          "sign_min": null,
+          "triggering_signs": [
+            "No general danger signs",
+            "No stiff neck."
+          ],
+          "treatments": [
+            {
+              "text": "Give one dose of paracetamol in clinic for high fever (38.5°C or above)",
+              "condition": null,
+              "footnote_refs": []
+            },
+            {
+              "text": "Give appropriate antibiotic treatment for any identified bacterial cause of fever",
+              "condition": null,
+              "footnote_refs": [
+                "**"
+              ]
+            },
+            {
+              "text": "Advise mother when to return immediately",
+              "condition": null,
+              "footnote_refs": []
+            },
+            {
+              "text": "Follow-up in 2 days if fever persists",
+              "condition": null,
+              "footnote_refs": []
+            },
+            {
+              "text": "If fever is present every day for more than 7 days, refer for assessment",
+              "condition": null,
+              "footnote_refs": []
+            }
+          ],
+          "follow_up": "Follow-up in 2 days if fever persists",
+          "referral_required": false
+        }
+      ]
+    },
+    {
+      "routing_condition": "If MEASLES now or within last 3 months, Classify",
+      "classifications": [
+        {
+          "color": "pink",
+          "severity_level": "SEVERE",
+          "classification_name": "SEVERE COMPLICATED MEASLES***",
+          "sign_quantifier": null,
+          "sign_logic": "ANY",
+          "sign_min": null,
+          "triggering_signs": [
+            "Any general danger sign",
+            "Clouding of cornea",
+            "Deep or extensive mouth ulcers."
+          ],
+          "treatments": [
+            {
+              "text": "Give Vitamin A treatment",
+              "condition": null,
+              "footnote_refs": []
+            },
+            {
+              "text": "Give first dose of an appropriate antibiotic",
+              "condition": null,
+              "footnote_refs": []
+            },
+            {
+              "text": "If clouding of the cornea or pus draining from the eye, apply tetracycline eye ointment",
+              "condition": "If clouding of the cornea or pus draining from the eye,",
+              "footnote_refs": []
+            },
+            {
+              "text": "Refer URGENTLY to hospital",
+              "condition": null,
+              "footnote_refs": []
+            }
+          ],
+          "follow_up": null,
+          "referral_required": true
+        },
+        {
+          "color": "yellow",
+          "severity_level": "MODERATE",
+          "classification_name": "MEASLES WITH EYE OR MOUTH COMPLICATIONS****",
+          "sign_quantifier": null,
+          "sign_logic": "ANY",
+          "sign_min": null,
+          "triggering_signs": [
+            "Pus draining from the eye",
+            "Mouth ulcers."
+          ],
+          "treatments": [
+            {
+              "text": "Give Vitamin A treatment",
+              "condition": null,
+              "footnote_refs": []
+            },
+            {
+              "text": "If pus draining from the eye, treat eye infection with tetracycline eye ointment",
+              "condition": "If pus draining from the eye,",
+              "footnote_refs": []
+            },
+            {
+              "text": "If mouth ulcers, treat with gentian violet",
+              "condition": "If mouth ulcers,",
+              "footnote_refs": []
+            },
+            {
+              "text": "Follow-up in 3 days",
+              "condition": null,
+              "footnote_refs": []
+            }
+          ],
+          "follow_up": "Follow-up in 3 days",
+          "referral_required": false
+        },
+        {
+          "color": "green",
+          "severity_level": "MILD",
+          "classification_name": "MEASLES",
+          "sign_quantifier": null,
+          "sign_logic": "ALL",
+          "sign_min": null,
+          "triggering_signs": [
+            "Measles now or within the last 3 months."
+          ],
+          "treatments": [
+            {
+              "text": "Give Vitamin A treatment",
+              "condition": null,
+              "footnote_refs": []
+            }
+          ],
+          "follow_up": null,
+          "referral_required": false
+        }
+      ]
+    }
+  ],
+  "footnotes": {
+    "*": "These temperatures are based on axillary temperature. Rectal temperature readings are approximately 0.5°C higher.",
+    "**": "Look for local tenderness; oral sores; refusal to use a limb; hot tender swelling; red tender skin or boils; lower abdominal pain or pain on passing urine in older children."
+  },
+  "cross_references": [
+    "Any general danger sign",
+    "Malaria test",
+    "Vitamin A treatment",
+    "Measles complications - see other tables"
+  ],
+  "type": "graph",
+  "_meta": {
+    "page_no": 8,
+    "type": "graph",
+    "issues": [],
+    "passages": 8
+  }
+}

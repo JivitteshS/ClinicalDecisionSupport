@@ -1,0 +1,190 @@
+{
+  "page_number": "Page 2 of 76",
+  "section_heading": "THEN ASK ABOUT MAIN SYMPTOMS:",
+  "symptom_question": "Does the child have cough or difficult breathing?",
+  "assess": {
+    "ask": [
+      "For how long?"
+    ],
+    "look_listen_feel": [
+      "Count the breaths in one minute.",
+      "Look for chest indrawing.",
+      "Look and listen for stridor.",
+      "Look and listen for wheezing."
+    ],
+    "callouts": [
+      "CHILD MUST BE CALM"
+    ]
+  },
+  "measurement_rules": [
+    {
+      "name": "Fast breathing",
+      "by_age": [
+        {
+          "age_band": "If the child is:\n2 months up to 12 months",
+          "threshold": "50 breaths per minute or more"
+        },
+        {
+          "age_band": "12 Months up to 5 years",
+          "threshold": "40 breaths per minute or more"
+        }
+      ]
+    }
+  ],
+  "pre_classification_procedures": [
+    {
+      "condition": "If wheezing with either fast breathing or chest indrawing:",
+      "action": "Give a trial of rapid acting inhaled bronchodilator for up to three times 15-20 minutes apart. Count the breaths and look for chest indrawing again, and then classify."
+    }
+  ],
+  "classification_groups": [
+    {
+      "routing_condition": "Classify COUGH or DIFFICULT BREATHING",
+      "classifications": [
+        {
+          "color": "pink",
+          "severity_level": "VERY SEVERE",
+          "classification_name": "SEVERE PNEUMONIA OR VERY SEVERE DISEASE",
+          "sign_quantifier": null,
+          "sign_logic": "ANY",
+          "sign_min": null,
+          "triggering_signs": [
+            "Any general danger sign",
+            "Stridor in calm child"
+          ],
+          "treatments": [
+            {
+              "text": "Give first dose of an appropriate antibiotic",
+              "condition": null,
+              "footnote_refs": []
+            },
+            {
+              "text": "Refer URGENTLY to hospital**",
+              "condition": null,
+              "footnote_refs": [
+                "**"
+              ]
+            }
+          ],
+          "follow_up": null,
+          "referral_required": true
+        },
+        {
+          "color": "yellow",
+          "severity_level": "MODERATE",
+          "classification_name": "PNEUMONIA",
+          "sign_quantifier": null,
+          "sign_logic": "ANY",
+          "sign_min": null,
+          "triggering_signs": [
+            "Chest indrawing",
+            "Fast breathing"
+          ],
+          "treatments": [
+            {
+              "text": "Give oral Amoxicillin for 5 days***",
+              "condition": null,
+              "footnote_refs": [
+                "***"
+              ]
+            },
+            {
+              "text": "If wheezing (or disappeared after rapidly acting bronchodilator) give an inhaled bronchodilator for 5 days****",
+              "condition": null,
+              "footnote_refs": [
+                "****"
+              ]
+            },
+            {
+              "text": "If chest indrawing in HIV exposed/infected child, give first dose of amoxicillin and refer.",
+              "condition": null,
+              "footnote_refs": []
+            },
+            {
+              "text": "Soothe the throat and relieve the cough with a safe remedy",
+              "condition": null,
+              "footnote_refs": []
+            },
+            {
+              "text": "If coughing for more than 14 days or recurrent wheeze, refer for possible TB or asthma assessment",
+              "condition": null,
+              "footnote_refs": []
+            },
+            {
+              "text": "Advise mother when to return immediately",
+              "condition": null,
+              "footnote_refs": []
+            },
+            {
+              "text": "Follow-up in 3 days",
+              "condition": null,
+              "footnote_refs": []
+            }
+          ],
+          "follow_up": "Follow-up in 3 days",
+          "referral_required": false
+        },
+        {
+          "color": "green",
+          "severity_level": "MILD",
+          "classification_name": "COUGH OR COLD",
+          "sign_quantifier": "No signs of pneumonia or very severe disease.",
+          "sign_logic": "ANY",
+          "sign_min": null,
+          "triggering_signs": [],
+          "treatments": [
+            {
+              "text": "If wheezing (or disappeared after rapidly acting bronchodilator) give an inhaled bronchodilator for 5 days****",
+              "condition": null,
+              "footnote_refs": [
+                "****"
+              ]
+            },
+            {
+              "text": "Soothe the throat and relieve the cough with a safe remedy",
+              "condition": null,
+              "footnote_refs": []
+            },
+            {
+              "text": "If coughing for more than 14 days or recurrent wheezing, refer for possible TB or asthma assessment",
+              "condition": null,
+              "footnote_refs": []
+            },
+            {
+              "text": "Advise mother when to return immediately",
+              "condition": null,
+              "footnote_refs": []
+            },
+            {
+              "text": "Follow-up in 5 days if not improving",
+              "condition": null,
+              "footnote_refs": []
+            }
+          ],
+          "follow_up": "Follow-up in 5 days if not improving",
+          "referral_required": false
+        }
+      ]
+    }
+  ],
+  "footnotes": {
+    "*": "If pulse oximeter is available, determine oxygen saturation and refer if < 90%.",
+    "**": "If referral is not possible, manage the child as described in the pneumonia section of the national referral guidelines or as in WHO Pocket Book for hospital care for children.",
+    "***": "Oral Amoxicillin for 3 days could be used in patients with fast breathing but no chest indrawing in low HIV settings.",
+    "****": "In settings where inhaled bronchodilator is not available, oral salbutamol may be tried but not recommended for treatment of severe acute wheeze."
+  },
+  "cross_references": [
+    "Any general danger sign",
+    "pneumonia section of the national referral guidelines",
+    "WHO Pocket Book for hospital care for children"
+  ],
+  "type": "graph",
+  "_meta": {
+    "page_no": 6,
+    "type": "graph",
+    "issues": [
+      "group[0].class[2] 'COUGH OR COLD': no triggering_signs"
+    ],
+    "passages": 3
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "page_number": "73",
+  "page_kind": "other",
+  "title": "Weight-for-height BOYS",
+  "headings": [
+    "Weight-for-height BOYS",
+    "2 to 5 years (z-scores)"
+  ],
+  "toc_entries": [],
+  "verbatim_text": "Weight-for-height BOYS\n2 to 5 years (z-scores)\nWorld Health Organization\n\n30\n28\n26\n24\n22\n20\n18\n16\n14\n12\n10\n8\n6\n\nHeight (cm)\n65 70 75 80 85 90 95 100 105 110 115 120\n\nWeight (kg)\n\n3\n30\n2\n28\n1\n26\n0\n24\n-1\n22\n-2\n20\n-3\n18\n\nWHO Child Growth Standards\n\nPage 73 of 76",
+  "summary": "WHO growth chart page: Weight-for-height reference for boys aged 2 to 5 years (z-scores)",
+  "include_in_rag": true,
+  "possible_misclassification": true,
+  "notes": null,
+  "type": "other",
+  "_meta": {
+    "page_no": 77,
+    "type": "other",
+    "issues": [
+      "possible_misclassification=True — review classifier label"
+    ],
+    "passages": 1
+  }
+}

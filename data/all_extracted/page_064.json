@@ -1,0 +1,97 @@
+{
+  "page_number": "60",
+  "section_heading": "MANAGEMENT OF THE SICK CHILD AGED 2 MONTHS UP TO 5 YEARS",
+  "symptom_question": "Ask: What are the child's problems?",
+  "assess": {
+    "ask": [
+      "Ask: What are the child's problems?"
+    ],
+    "look_listen_feel": [
+      "Count the breaths in one minute: ___ breaths per minute. Fast breathing?",
+      "Look for chest indrawing",
+      "Look and listen for stridor",
+      "Look and listen for wheezing",
+      "Look at the childs general condition. Is the child:",
+      "Lethargic or unconscious?  Restless and irritable?",
+      "Look for sunken eyes.",
+      "Offer the child fluid. Is the child:",
+      "Not able to drink or drinking poorly?  Drinking eagerly, thirsty?",
+      "Pinch the skin of the abdomen. Does it go back:",
+      "Very slowly (longer than 2 seconds)?  Slowly?"
+    ],
+    "callouts": [
+      "Remember to use Danger sign when selecting classifications",
+      "Decide malaria risk: High ____ Low ____ No ____",
+      "If the child has measles now or within the last 3 months:"
+    ]
+  },
+  "measurement_rules": [
+    {
+      "name": "Fast breathing",
+      "by_age": [
+        {
+          "age_band": "Count the breaths in one minute: ___ breaths per minute.",
+          "threshold": "Fast breathing?"
+        }
+      ]
+    }
+  ],
+  "pre_classification_procedures": [
+    {
+      "condition": "DOES THE CHILD HAVE COUGH OR DIFFICULT BREATHING?",
+      "action": "For how long? ___ Days  • Count the breaths in one minute: ___ breaths per minute. Fast breathing?  • Look for chest indrawing  • Look and listen for stridor  • Look and listen for wheezing"
+    },
+    {
+      "condition": "DOES THE CHILD HAVE DIARRHOEA?",
+      "action": "For how long? ___ Days  • Is there blood in the stool?"
+    },
+    {
+      "condition": "DOES THE CHILD HAVE FEVER? (by history/feels hot/temperature 37.5°C or above)",
+      "action": "Decide malaria risk: High ____ Low ____ No____  • For how long? ___ Days  • If more than 7 days, has fever been present every day?  • Has child had measles within the last 3 months?"
+    }
+  ],
+  "classification_groups": [
+    {
+      "routing_condition": "General danger sign present? ___ Yes ___ No ___ Remember to use Danger sign when selecting classifications",
+      "classifications": [
+        {
+          "color": "pink",
+          "severity_level": "VERY SEVERE",
+          "classification_name": "General danger sign present",
+          "sign_quantifier": null,
+          "sign_logic": "ANY",
+          "sign_min": null,
+          "triggering_signs": [
+            "NOT ABLE TO DRINK OR BREASTFEED",
+            "VOMITS EVERYTHING",
+            "CONVULSIONS",
+            "LETHARGIC OR UNCONSCIOUS",
+            "CONVULSING NOW"
+          ],
+          "treatments": [],
+          "follow_up": null,
+          "referral_required": true
+        }
+      ]
+    }
+  ],
+  "footnotes": {
+    "*": "",
+    "**": ""
+  },
+  "cross_references": [
+    "Any general danger sign",
+    "Plan C",
+    "malaria risk",
+    "MUAC"
+  ],
+  "type": "graph",
+  "_meta": {
+    "page_no": 64,
+    "type": "graph",
+    "issues": [
+      "group[0].class[0] 'General danger sign present': no treatments"
+    ],
+    "passages": 1
+  }
+}

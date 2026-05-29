@@ -1,0 +1,99 @@
+{
+  "page_number": "25",
+  "section_heading": "TREAT THE HIV INFECTED CHILD",
+  "tables": [
+    {
+      "title": "Side Effects ARV Drugs",
+      "kind": "simple",
+      "row_key": "",
+      "column_headers": [
+        "Very common side-effects:",
+        "Potentially serious side effects:",
+        "Side effects occurring later during treatment:"
+      ],
+      "rows": [
+        {
+          "key": "Abacavir (ABC)",
+          "cells": {
+            "Very common side-effects:": "",
+            "Potentially serious side effects:": "Seek care urgently:\nFever, vomiting, rash - this may indicate hypersensitivity to abacavir",
+            "Side effects occurring later during treatment:": ""
+          },
+          "footnote_refs": []
+        },
+        {
+          "key": "Lamivudine (3TC)",
+          "cells": {
+            "Very common side-effects:": "Nausea\nDiarrhoea",
+            "Potentially serious side effects:": "",
+            "Side effects occurring later during treatment:": ""
+          },
+          "footnote_refs": []
+        },
+        {
+          "key": "Lopinavir/ritonavir",
+          "cells": {
+            "Very common side-effects:": "Nausea\nVomiting\nDiarrhoea",
+            "Potentially serious side effects:": "",
+            "Side effects occurring later during treatment:": "Changes in fat distribution:\nArms, legs, buttocks, cheeks become THIN\nBreasts, tummy, back of neck become FAT\nElevated blood cholesterol and glucose"
+          },
+          "footnote_refs": []
+        },
+        {
+          "key": "Nevirapine (NVP)",
+          "cells": {
+            "Very common side-effects:": "Nausea\nDiarrhoea",
+            "Potentially serious side effects:": "Seek care urgently:\nYellow eyes\nSevere skin rash\nFatigue AND shortness of breath\nFever",
+            "Side effects occurring later during treatment:": ""
+          },
+          "footnote_refs": []
+        },
+        {
+          "key": "Zidovudine (ZDV or AZT)",
+          "cells": {
+            "Very common side-effects:": "Nausea\nDiarrhoea\nHeadache\nFatigue\nMuscle pain",
+            "Potentially serious side effects:": "Seek care urgently:\nPallor (anaemia)",
+            "Side effects occurring later during treatment:": ""
+          },
+          "footnote_refs": []
+        },
+        {
+          "key": "Efavirenz (EFV)",
+          "cells": {
+            "Very common side-effects:": "Nausea\nDiarrhoea\nStrange dreams\nDifficulty sleeping\nMemory problems\nHeadache\nDizziness",
+            "Potentially serious side effects:": "Seek care urgently:\nYellow eyes\nPsychosis or confusion\nSevere skin rash",
+            "Side effects occurring later during treatment:": ""
+          },
+          "footnote_refs": []
+        }
+      ]
+    }
+  ],
+  "instruction_blocks": [
+    {
+      "heading": "Very common side-effects:",
+      "text": "warn patients and suggest ways patients can manage; / manage when patients seek care",
+      "footnote_refs": []
+    },
+    {
+      "heading": "Potentially serious side effects:",
+      "text": "warn patients and tell them to seek care",
+      "footnote_refs": []
+    },
+    {
+      "heading": "Side effects occurring later during treatment:",
+      "text": "discuss with patients",
+      "footnote_refs": []
+    }
+  ],
+  "callouts": [],
+  "footnotes": {},
+  "cross_references": [],
+  "type": "table",
+  "_meta": {
+    "page_no": 29,
+    "type": "table",
+    "issues": [],
+    "passages": 9
+  }
+}

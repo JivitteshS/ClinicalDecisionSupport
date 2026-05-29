@@ -1,0 +1,144 @@
+{
+  "page_number": "47",
+  "section_heading": "TREAT THE YOUNG INFANT",
+  "tables": [
+    {
+      "title": "GIVE FIRST DOSE OF INTRAMUSCULAR ANTIBIOTICS",
+      "kind": "schedule",
+      "row_key": "WEIGHT",
+      "column_headers": [
+        "WEIGHT",
+        "AMPICILLIN\nDose: 50 mg per kg\nTo a vial of 250 mg\nAdd 1.3 ml sterile water = 250 mg/1.5ml",
+        "GENTAMICIN\nUndiluted 2 ml vial containing 20 mg = 2 ml at 10 mg/ml OR Add 6 ml sterile water to 2 ml vial containing 80 mg* = 8 ml at 10 mg/ml",
+        "AGE <7 days\nDose: 5 mg per kg\n0.6 ml*",
+        "AGE >= 7 days\nDose: 7.5 mg per kg\n0.9 ml*"
+      ],
+      "rows": [
+        {
+          "key": "1-<1.5 kg",
+          "cells": {
+            "WEIGHT": "1-<1.5 kg",
+            "AMPICILLIN\nDose: 50 mg per kg\nTo a vial of 250 mg\nAdd 1.3 ml sterile water = 250 mg/1.5ml": "0.4 ml",
+            "GENTAMICIN\nUndiluted 2 ml vial containing 20 mg = 2 ml at 10 mg/ml OR Add 6 ml sterile water to 2 ml vial containing 80 mg* = 8 ml at 10 mg/ml": "",
+            "AGE <7 days\nDose: 5 mg per kg\n0.6 ml*": "0.6 ml*",
+            "AGE >= 7 days\nDose: 7.5 mg per kg\n0.9 ml*": "0.9 ml*"
+          },
+          "footnote_refs": [
+            "*"
+          ]
+        },
+        {
+          "key": "1.5-<2 kg",
+          "cells": {
+            "WEIGHT": "1.5-<2 kg",
+            "AMPICILLIN\nDose: 50 mg per kg\nTo a vial of 250 mg\nAdd 1.3 ml sterile water = 250 mg/1.5ml": "0.5 ml",
+            "GENTAMICIN\nUndiluted 2 ml vial containing 20 mg = 2 ml at 10 mg/ml OR Add 6 ml sterile water to 2 ml vial containing 80 mg* = 8 ml at 10 mg/ml": "",
+            "AGE <7 days\nDose: 5 mg per kg\n0.6 ml*": "0.9 ml*",
+            "AGE >= 7 days\nDose: 7.5 mg per kg\n0.9 ml*": "1.3 ml*"
+          },
+          "footnote_refs": [
+            "*"
+          ]
+        },
+        {
+          "key": "2-<2.5 kg",
+          "cells": {
+            "WEIGHT": "2-<2.5 kg",
+            "AMPICILLIN\nDose: 50 mg per kg\nTo a vial of 250 mg\nAdd 1.3 ml sterile water = 250 mg/1.5ml": "0.7 ml",
+            "GENTAMICIN\nUndiluted 2 ml vial containing 20 mg = 2 ml at 10 mg/ml OR Add 6 ml sterile water to 2 ml vial containing 80 mg* = 8 ml at 10 mg/ml": "",
+            "AGE <7 days\nDose: 5 mg per kg\n0.6 ml*": "1.1 ml*",
+            "AGE >= 7 days\nDose: 7.5 mg per kg\n0.9 ml*": "1.7 ml*"
+          },
+          "footnote_refs": [
+            "*"
+          ]
+        },
+        {
+          "key": "2.5-<3 kg",
+          "cells": {
+            "WEIGHT": "2.5-<3 kg",
+            "AMPICILLIN\nDose: 50 mg per kg\nTo a vial of 250 mg\nAdd 1.3 ml sterile water = 250 mg/1.5ml": "0.8 ml",
+            "GENTAMICIN\nUndiluted 2 ml vial containing 20 mg = 2 ml at 10 mg/ml OR Add 6 ml sterile water to 2 ml vial containing 80 mg* = 8 ml at 10 mg/ml": "",
+            "AGE <7 days\nDose: 5 mg per kg\n0.6 ml*": "1.4 ml*",
+            "AGE >= 7 days\nDose: 7.5 mg per kg\n0.9 ml*": "2.0 ml*"
+          },
+          "footnote_refs": [
+            "*"
+          ]
+        },
+        {
+          "key": "3-<3.5 kg",
+          "cells": {
+            "WEIGHT": "3-<3.5 kg",
+            "AMPICILLIN\nDose: 50 mg per kg\nTo a vial of 250 mg\nAdd 1.3 ml sterile water = 250 mg/1.5ml": "1.0 ml",
+            "GENTAMICIN\nUndiluted 2 ml vial containing 20 mg = 2 ml at 10 mg/ml OR Add 6 ml sterile water to 2 ml vial containing 80 mg* = 8 ml at 10 mg/ml": "",
+            "AGE <7 days\nDose: 5 mg per kg\n0.6 ml*": "1.6 ml*",
+            "AGE >= 7 days\nDose: 7.5 mg per kg\n0.9 ml*": "2.4 ml*"
+          },
+          "footnote_refs": [
+            "*"
+          ]
+        },
+        {
+          "key": "3.5-<4 kg",
+          "cells": {
+            "WEIGHT": "3.5-<4 kg",
+            "AMPICILLIN\nDose: 50 mg per kg\nTo a vial of 250 mg\nAdd 1.3 ml sterile water = 250 mg/1.5ml": "1.1 ml",
+            "GENTAMICIN\nUndiluted 2 ml vial containing 20 mg = 2 ml at 10 mg/ml OR Add 6 ml sterile water to 2 ml vial containing 80 mg* = 8 ml at 10 mg/ml": "",
+            "AGE <7 days\nDose: 5 mg per kg\n0.6 ml*": "1.9 ml*",
+            "AGE >= 7 days\nDose: 7.5 mg per kg\n0.9 ml*": "2.8 ml*"
+          },
+          "footnote_refs": [
+            "*"
+          ]
+        },
+        {
+          "key": "4-<4.5 kg",
+          "cells": {
+            "WEIGHT": "4-<4.5 kg",
+            "AMPICILLIN\nDose: 50 mg per kg\nTo a vial of 250 mg\nAdd 1.3 ml sterile water = 250 mg/1.5ml": "1.3 ml",
+            "GENTAMICIN\nUndiluted 2 ml vial containing 20 mg = 2 ml at 10 mg/ml OR Add 6 ml sterile water to 2 ml vial containing 80 mg* = 8 ml at 10 mg/ml": "",
+            "AGE <7 days\nDose: 5 mg per kg\n0.6 ml*": "2.1 ml*",
+            "AGE >= 7 days\nDose: 7.5 mg per kg\n0.9 ml*": "3.2 ml*"
+          },
+          "footnote_refs": [
+            "*"
+          ]
+        }
+      ]
+    }
+  ],
+  "instruction_blocks": [
+    {
+      "heading": "GIVE FIRST DOSE OF INTRAMUSCULAR ANTIBIOTICS",
+      "text": "Give first dose of both ampicillin and gentamicin intramuscularly.",
+      "footnote_refs": []
+    },
+    {
+      "heading": null,
+      "text": "Referral is the best option for a young infant classified with VERY SEVERE DISEASE. If referral is not possible, continue to give ampicillin and gentamicin for at least 5 days. Give ampicillin two times daily to infants less than one week of age and 3 times daily to infants one week or older. Give gentamicin once daily.",
+      "footnote_refs": []
+    },
+    {
+      "heading": "TREAT THE YOUNG INFANT TO PREVENT LOW BLOOD SUGAR",
+      "text": "If the young infant is able to breastfeed: Ask the mother to breastfeed the young infant. / If the young infant is not able to breastfeed but is able to swallow: Give 20-50 ml (10 ml/kg) expressed breast milk before departure. If not possible to give expressed breast milk, give 20-50 ml (10 ml/kg) sugar water (To make sugar water: Dissolve 4 level teaspoons of sugar (20 grams) in a 200-ml cup of clean water). / If the young infant is not able to swallow: Give 20-50 ml (10 ml/kg) of expressed breast milk or sugar water by nasogastric tube.",
+      "footnote_refs": []
+    }
+  ],
+  "callouts": [
+    "TREAT AND COUNSEL"
+  ],
+  "footnotes": {
+    "*": "Avoid using undiluted 40 mg/ml gentamicin.",
+    "**": "",
+    "***": ""
+  },
+  "cross_references": [],
+  "type": "table",
+  "_meta": {
+    "page_no": 51,
+    "type": "table",
+    "issues": [],
+    "passages": 11
+  }
+}

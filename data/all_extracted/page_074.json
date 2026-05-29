@@ -1,0 +1,25 @@
+{
+  "page_number": "70",
+  "page_kind": "other",
+  "title": "Weight-for-length GIRLS",
+  "headings": [
+    "Weight-for-length GIRLS",
+    "Birth to 2 years (z-scores)",
+    "World Health Organization"
+  ],
+  "toc_entries": [],
+  "verbatim_text": "Weight-for-length GIRLS\nBirth to 2 years (z-scores)\nWorld Health Organization\nWeight (kg)\nLength (cm)\n3\n2\n1\n0\n-1\n-2\n-3\nWHO Child Growth Standards\nPage 70 of 76",
+  "summary": "A WHO Child Growth Standards chart: Weight-for-length for girls from birth to 2 years (z-scores).",
+  "include_in_rag": true,
+  "possible_misclassification": true,
+  "notes": "This page is a clinical growth chart (weight-for-length). Many small numeric axis labels and grid labels are present on the chart; only the prominent text and the right-side z-score labels were transcribed. Some tiny numbers along axes may be illegible in the image.",
+  "type": "other",
+  "_meta": {
+    "page_no": 74,
+    "type": "other",
+    "issues": [
+      "possible_misclassification=True — review classifier label"
+    ],
+    "passages": 1
+  }
+}

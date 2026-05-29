@@ -1,0 +1,87 @@
+{
+  "page_number": "10",
+  "section_heading": "HIV TESTING AND INTERPRETING RESULTS",
+  "tables": [
+    {
+      "title": "Types of HIV Tests",
+      "kind": "simple",
+      "row_key": "Type of test",
+      "column_headers": [
+        "What does the test detect?",
+        "How to interpret the test?"
+      ],
+      "rows": [
+        {
+          "key": "SEROLOGICAL TESTS (Including rapid tests)",
+          "cells": {
+            "What does the test detect?": "These tests detect antibodies made by immune cells in response to HIV. They do not detect the HIV virus itself.",
+            "How to interpret the test?": "HIV antibodies pass from the mother to the child. Most antibodies have gone by 12 months of age, but in some instances they do not disappear until the child is 18 months of age. This means that a positive serological test in children less than 18 months is NOT a reliable way to check for infection of the child."
+          },
+          "footnote_refs": []
+        },
+        {
+          "key": "VIROLOGICAL TESTS (Including DNA or RNA PCR)",
+          "cells": {
+            "What does the test detect?": "These tests directly detect the presence of the HIV virus or products of the virus in the blood.",
+            "How to interpret the test?": "Positive virological (PCR) tests reliably detect HIV infection at any age, even before the child is 18 months old. If the tests are negative and the child has been breastfeeding, this does not rule out infection. The baby may have just become infected. Tests should be done six weeks or more after breastfeeding has completely stopped—only then do the tests reliably rule out infection."
+          },
+          "footnote_refs": []
+        }
+      ]
+    },
+    {
+      "title": "Interpreting the HIV Antibody Test Results in a Child less than 18 Months of Age",
+      "kind": "matrix",
+      "row_key": "Breastfeeding status",
+      "column_headers": [
+        "POSITIVE (+) test",
+        "NEGATIVE (-) test"
+      ],
+      "rows": [
+        {
+          "key": "NOT BREASTFEEDING, and has not in last 6 weeks",
+          "cells": {
+            "POSITIVE (+) test": "HIV EXPOSED and/or HIV infected - Manage as if they could be infected. Repeat test at 18 months.",
+            "NEGATIVE (-) test": "HIV negative Child is not HIV infected"
+          },
+          "footnote_refs": []
+        },
+        {
+          "key": "BREASTFEEDING",
+          "cells": {
+            "POSITIVE (+) test": "HIV EXPOSED and/or HIV infected - Manage as if they could be infected. Repeat test at 18 months or once breastfeeding has been discontinued for more than 6 weeks.",
+            "NEGATIVE (-) test": "Child can still be infected by breastfeeding. Repeat test once breastfeeding has been discontinued for more than 6 weeks."
+          },
+          "footnote_refs": []
+        }
+      ]
+    }
+  ],
+  "instruction_blocks": [
+    {
+      "heading": null,
+      "text": "HIV testing is RECOMMENDED for: / • All children with unknown HIV status especially those born to HIV-positive mothers. (If you do not know the mother's status, test the mother first, if possible)",
+      "footnote_refs": []
+    },
+    {
+      "heading": null,
+      "text": "For HIV exposed children 18 months or older, a positive HIV antibody test result means the child is infected.",
+      "footnote_refs": []
+    },
+    {
+      "heading": null,
+      "text": "For HIV exposed children less than 18 months of age: / • If PCR or other virological test is available, test from 4 - 6 weeks of age. / o A positive result means the child is infected. / o A negative result means the child is not infected, but could become infected if they are still breastfeeding. / • If PCR or other virological test is not available, use HIV antibody test. A positive result is consistent with the fact that the child has been exposed to HIV, but does not tell us if the child is definitely infected.",
+      "footnote_refs": []
+    }
+  ],
+  "callouts": [],
+  "footnotes": {},
+  "cross_references": [],
+  "type": "table",
+  "_meta": {
+    "page_no": 14,
+    "type": "table",
+    "issues": [],
+    "passages": 9
+  }
+}

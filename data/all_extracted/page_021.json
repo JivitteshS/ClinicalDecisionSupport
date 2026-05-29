@@ -1,0 +1,218 @@
+{
+  "page_number": "Page 17 of 76",
+  "section_heading": "GIVE THESE TREATMENTS IN THE CLINIC ONLY",
+  "tables": [
+    {
+      "title": "Give Intramuscular Antibiotics",
+      "kind": "matrix",
+      "row_key": "AGE or WEIGHT",
+      "column_headers": [
+        "AGE or WEIGHT",
+        "AMPICILLIN 500 mg vial",
+        "GENTAMICIN 2ml/40 mg/ml vial"
+      ],
+      "rows": [
+        {
+          "key": "2 up to 4 months (4 - <6 kg)",
+          "cells": {
+            "AGE or WEIGHT": "2 up to 4 months (4 - <6 kg)",
+            "AMPICILLIN 500 mg vial": "1 ml",
+            "GENTAMICIN 2ml/40 mg/ml vial": "0.5-1.0 ml"
+          },
+          "footnote_refs": []
+        },
+        {
+          "key": "4 up to 12 months (6 - <10 kg)",
+          "cells": {
+            "AGE or WEIGHT": "4 up to 12 months (6 - <10 kg)",
+            "AMPICILLIN 500 mg vial": "2 ml",
+            "GENTAMICIN 2ml/40 mg/ml vial": "1.1-1.8 ml"
+          },
+          "footnote_refs": []
+        },
+        {
+          "key": "12 months up to 3 years (10 - <14 kg)",
+          "cells": {
+            "AGE or WEIGHT": "12 months up to 3 years (10 - <14 kg)",
+            "AMPICILLIN 500 mg vial": "3 ml",
+            "GENTAMICIN 2ml/40 mg/ml vial": "1.9-2.7 ml"
+          },
+          "footnote_refs": []
+        },
+        {
+          "key": "3 years up to 5 years (14 - 19 kg)",
+          "cells": {
+            "AGE or WEIGHT": "3 years up to 5 years (14 - 19 kg)",
+            "AMPICILLIN 500 mg vial": "5 ml",
+            "GENTAMICIN 2ml/40 mg/ml vial": "2.8-3.5 ml"
+          },
+          "footnote_refs": []
+        }
+      ]
+    },
+    {
+      "title": "Give Diazepam to Stop Convulsions",
+      "kind": "schedule",
+      "row_key": "AGE or WEIGHT",
+      "column_headers": [
+        "AGE or WEIGHT",
+        "DIAZEPAM 10mg/2mls"
+      ],
+      "rows": [
+        {
+          "key": "2 months up to 6 months (5 - 7 kg)",
+          "cells": {
+            "AGE or WEIGHT": "2 months up to 6 months (5 - 7 kg)",
+            "DIAZEPAM 10mg/2mls": "0.5 ml"
+          },
+          "footnote_refs": []
+        },
+        {
+          "key": "6 months up to 12 months (7 - <10 kg)",
+          "cells": {
+            "AGE or WEIGHT": "6 months up to 12 months (7 - <10 kg)",
+            "DIAZEPAM 10mg/2mls": "1.0 ml"
+          },
+          "footnote_refs": []
+        },
+        {
+          "key": "12 months up to 3 years (10 - <14 kg)",
+          "cells": {
+            "AGE or WEIGHT": "12 months up to 3 years (10 - <14 kg)",
+            "DIAZEPAM 10mg/2mls": "1.5 ml"
+          },
+          "footnote_refs": []
+        },
+        {
+          "key": "3 years up to 5 years (14-19 kg)",
+          "cells": {
+            "AGE or WEIGHT": "3 years up to 5 years (14-19 kg)",
+            "DIAZEPAM 10mg/2mls": "2.0 ml"
+          },
+          "footnote_refs": []
+        }
+      ]
+    },
+    {
+      "title": "Rectal artesunate / Intramuscular artesunate / Intramuscular quinine dosing",
+      "kind": "matrix",
+      "row_key": "AGE or WEIGHT",
+      "column_headers": [
+        "AGE or WEIGHT",
+        "RECTAL ARTESUNATE SUPPOSITORY 50 mg suppositories Dosage 10 mg/kg",
+        "RECTAL ARTESUNATE SUPPOSITORY 200 mg suppositories Dosage 10 mg/kg",
+        "INTRAMUSCULAR ARTESUNATE 60 mg vial (20mg/ml) 2.4 mg/kg",
+        "INTRAMUSCULAR QUININE 150 mg/ml* (in 2 ml ampoules)",
+        "INTRAMUSCULAR QUININE 300 mg/ml* (in 2 ml ampoules)"
+      ],
+      "rows": [
+        {
+          "key": "2 months up to 4 months (4 - <6 kg)",
+          "cells": {
+            "AGE or WEIGHT": "2 months up to 4 months (4 - <6 kg)",
+            "RECTAL ARTESUNATE SUPPOSITORY 50 mg suppositories Dosage 10 mg/kg": "1",
+            "RECTAL ARTESUNATE SUPPOSITORY 200 mg suppositories Dosage 10 mg/kg": "",
+            "INTRAMUSCULAR ARTESUNATE 60 mg vial (20mg/ml) 2.4 mg/kg": "1/2 ml",
+            "INTRAMUSCULAR QUININE 150 mg/ml* (in 2 ml ampoules)": "0.4 ml",
+            "INTRAMUSCULAR QUININE 300 mg/ml* (in 2 ml ampoules)": "0.2 ml"
+          },
+          "footnote_refs": []
+        },
+        {
+          "key": "4 months up to 12 months (6 - <10 kg)",
+          "cells": {
+            "AGE or WEIGHT": "4 months up to 12 months (6 - <10 kg)",
+            "RECTAL ARTESUNATE SUPPOSITORY 50 mg suppositories Dosage 10 mg/kg": "2",
+            "RECTAL ARTESUNATE SUPPOSITORY 200 mg suppositories Dosage 10 mg/kg": "",
+            "INTRAMUSCULAR ARTESUNATE 60 mg vial (20mg/ml) 2.4 mg/kg": "1 ml",
+            "INTRAMUSCULAR QUININE 150 mg/ml* (in 2 ml ampoules)": "0.6 ml",
+            "INTRAMUSCULAR QUININE 300 mg/ml* (in 2 ml ampoules)": "0.3 ml"
+          },
+          "footnote_refs": []
+        },
+        {
+          "key": "12 months up to 2 years (10 - <12 kg)",
+          "cells": {
+            "AGE or WEIGHT": "12 months up to 2 years (10 - <12 kg)",
+            "RECTAL ARTESUNATE SUPPOSITORY 50 mg suppositories Dosage 10 mg/kg": "2",
+            "RECTAL ARTESUNATE SUPPOSITORY 200 mg suppositories Dosage 10 mg/kg": "",
+            "INTRAMUSCULAR ARTESUNATE 60 mg vial (20mg/ml) 2.4 mg/kg": "1.5 ml",
+            "INTRAMUSCULAR QUININE 150 mg/ml* (in 2 ml ampoules)": "0.8 ml",
+            "INTRAMUSCULAR QUININE 300 mg/ml* (in 2 ml ampoules)": "0.4 ml"
+          },
+          "footnote_refs": []
+        },
+        {
+          "key": "2 years up to 3 years (12 - <14 kg)",
+          "cells": {
+            "AGE or WEIGHT": "2 years up to 3 years (12 - <14 kg)",
+            "RECTAL ARTESUNATE SUPPOSITORY 50 mg suppositories Dosage 10 mg/kg": "3",
+            "RECTAL ARTESUNATE SUPPOSITORY 200 mg suppositories Dosage 10 mg/kg": "1",
+            "INTRAMUSCULAR ARTESUNATE 60 mg vial (20mg/ml) 2.4 mg/kg": "1.5 ml",
+            "INTRAMUSCULAR QUININE 150 mg/ml* (in 2 ml ampoules)": "1.0 ml",
+            "INTRAMUSCULAR QUININE 300 mg/ml* (in 2 ml ampoules)": "0.5 ml"
+          },
+          "footnote_refs": []
+        },
+        {
+          "key": "3 years up to 5 years (14 - 19 kg)",
+          "cells": {
+            "AGE or WEIGHT": "3 years up to 5 years (14 - 19 kg)",
+            "RECTAL ARTESUNATE SUPPOSITORY 50 mg suppositories Dosage 10 mg/kg": "3",
+            "RECTAL ARTESUNATE SUPPOSITORY 200 mg suppositories Dosage 10 mg/kg": "1",
+            "INTRAMUSCULAR ARTESUNATE 60 mg vial (20mg/ml) 2.4 mg/kg": "2 ml",
+            "INTRAMUSCULAR QUININE 150 mg/ml* (in 2 ml ampoules)": "1.2 ml",
+            "INTRAMUSCULAR QUININE 300 mg/ml* (in 2 ml ampoules)": "0.6 ml"
+          },
+          "footnote_refs": []
+        }
+      ]
+    }
+  ],
+  "instruction_blocks": [
+    {
+      "heading": "GIVE THESE TREATMENTS IN THE CLINIC ONLY",
+      "text": "Explain to the mother why the drug is given. / Determine the dose appropriate for the child's weight (or age). / Use a sterile needle and sterile syringe when giving an injection. / Measure the dose accurately. / Give the drug as an intramuscular injection. / If child cannot be referred, follow the instructions provided.",
+      "footnote_refs": []
+    },
+    {
+      "heading": "Give Intramuscular Antibiotics",
+      "text": "GIVE TO CHILDREN BEING REFERRED URGENTLY / Give Ampicillin (50 mg/kg) and Gentamicin (7.5 mg/kg).",
+      "footnote_refs": []
+    },
+    {
+      "heading": "AMPICILLIN",
+      "text": "Dilute 500mg vial with 2.1ml of sterile water (500mg/2.5ml). / IF REFERRAL IS NOT POSSIBLE OR DELAYED, repeat the ampicillin injection every 6 hours. / Where there is a strong suspicion of meningitis, the dose of ampicillin can be increased 4 times.",
+      "footnote_refs": []
+    },
+    {
+      "heading": "GENTAMICIN",
+      "text": "7.5 mg/kg/day once daily",
+      "footnote_refs": []
+    },
+    {
+      "heading": "Give Diazepam to Stop Convulsions",
+      "text": "Turn the child to his/her side and clear the airway. Avoid putting things in the mouth. / Give 0.5mg/kg diazepam injection per rectum using a small syringe without a needle (like a tuberculin syringe) or using a catheter. / Check for low blood sugar, then treat or prevent. / Give oxygen and REFER / If convulsions have not stopped after 10 minutes repeat diazepam dose",
+      "footnote_refs": []
+    },
+    {
+      "heading": "Give Artesunate Suppositories or Intramuscular Artesunate or Quinine for Severe Malaria",
+      "text": "FOR CHILDREN BEING REFERRED WITH VERY SEVERE FEBRILE DISEASE: / Check which pre-referral treatment is available in your clinic (rectal artesunate suppositories, artesunate injection or quinine). / Artesunate suppository: Insert first dose of the suppository and refer child urgently. / Intramuscular artesunate or quinine: Give first dose and refer child urgently to hospital. / IF REFERRAL IS NOT POSSIBLE: / For artesunate injection: / Give first dose of artesunate intramuscular injection / Repeat dose after 12 hrs and daily until the child can take orally / Give full dose of oral antimalarial as soon as the child is able to take orally. / For artesunate suppository: / Give first dose of suppository / Repeat the same dose of suppository every 24 hours until the child can take oral antimalarial. / Give full dose of oral antimalarial as soon as the child is able to take orally / For quinine: / Give first dose of intramuscular quinine. / The child should remain lying down for one hour. / Repeat the quinine injection at 4 and 8 hours later, and then every 12 hours until the child is able to take an oral antimalarial. Do not continue quinine injections for more than 1 week. / If low risk of malaria, do not give quinine to a child less than 4 months of age.",
+      "footnote_refs": []
+    }
+  ],
+  "callouts": [
+    "Give Artesunate Suppositories or Intramuscular Artesunate or Quinine for Severe Malaria"
+  ],
+  "footnotes": {
+    "*": "quinine salt"
+  },
+  "cross_references": [],
+  "type": "table",
+  "_meta": {
+    "page_no": 21,
+    "type": "table",
+    "issues": [],
+    "passages": 50
+  }
+}

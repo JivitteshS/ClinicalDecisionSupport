@@ -1,0 +1,101 @@
+{
+  "page_number": "Page 1 of 76",
+  "section_heading": "SICK CHILD AGE 2 MONTHS UP TO 5 YEARS",
+  "symptom_question": "ASK THE MOTHER WHAT THE CHILD'S PROBLEMS ARE",
+  "assess": {
+    "ask": [
+      "Determine if this is an initial or follow-up visit for this problem.",
+      "if follow-up visit, use the follow-up instructions on TREAT THE CHILD chart.",
+      "if initial visit, assess the child as follows:",
+      "Is the child able to drink or breastfeed?",
+      "Does the child vomit everything?",
+      "Has the child had convulsions?"
+    ],
+    "look_listen_feel": [
+      "See if the child is lethargic or unconscious.",
+      "Is the child convulsing now?"
+    ],
+    "callouts": [
+      "CHECK FOR GENERAL DANGER SIGNS"
+    ]
+  },
+  "measurement_rules": [],
+  "pre_classification_procedures": [
+    {
+      "condition": "A child with any general danger sign",
+      "action": "needs URGENT attention; complete the assessment and any pre-referral treatment immediately so referral is not delayed."
+    }
+  ],
+  "classification_groups": [
+    {
+      "routing_condition": "URGENT attention",
+      "classifications": [
+        {
+          "color": "pink",
+          "severity_level": "VERY SEVERE",
+          "classification_name": "VERY SEVERE DISEASE",
+          "sign_quantifier": "Any general danger sign",
+          "sign_logic": "ANY",
+          "sign_min": null,
+          "triggering_signs": [
+            "Is the child able to drink or breastfeed?",
+            "Does the child vomit everything?",
+            "Has the child had convulsions?",
+            "See if the child is lethargic or unconscious.",
+            "Is the child convulsing now?"
+          ],
+          "treatments": [
+            {
+              "text": "Give diazepam if convulsing now",
+              "condition": null,
+              "footnote_refs": []
+            },
+            {
+              "text": "Quickly complete the assessment",
+              "condition": null,
+              "footnote_refs": []
+            },
+            {
+              "text": "Give any pre-referral treatment immediately",
+              "condition": null,
+              "footnote_refs": []
+            },
+            {
+              "text": "Treat to prevent low blood sugar",
+              "condition": null,
+              "footnote_refs": []
+            },
+            {
+              "text": "Keep the child warm",
+              "condition": null,
+              "footnote_refs": []
+            },
+            {
+              "text": "Refer URGENTLY.",
+              "condition": null,
+              "footnote_refs": []
+            }
+          ],
+          "follow_up": null,
+          "referral_required": true
+        }
+      ]
+    }
+  ],
+  "footnotes": {
+    "*": "",
+    "**": ""
+  },
+  "cross_references": [
+    "Any general danger sign",
+    "pre-referral treatment",
+    "TREAT THE CHILD chart"
+  ],
+  "type": "graph",
+  "_meta": {
+    "page_no": 5,
+    "type": "graph",
+    "issues": [],
+    "passages": 1
+  }
+}

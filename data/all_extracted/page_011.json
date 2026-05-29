@@ -1,0 +1,115 @@
+{
+  "page_number": "Page 7 of 76",
+  "section_heading": "THEN CHECK FOR ANAEMIA",
+  "symptom_question": "Check for anaemia",
+  "assess": {
+    "ask": [
+      "Look for palmar pallor. Is it:",
+      "Severe palmar pallor*?",
+      "Some palmar pallor?"
+    ],
+    "look_listen_feel": [],
+    "callouts": []
+  },
+  "measurement_rules": [],
+  "pre_classification_procedures": [],
+  "classification_groups": [
+    {
+      "routing_condition": "Classify ANAEMIA",
+      "classifications": [
+        {
+          "color": "pink",
+          "severity_level": "SEVERE",
+          "classification_name": "Pink: SEVERE ANAEMIA",
+          "sign_quantifier": null,
+          "sign_logic": "ANY",
+          "sign_min": null,
+          "triggering_signs": [
+            "Severe palmar pallor*"
+          ],
+          "treatments": [
+            {
+              "text": "Refer URGENTLY to hopsital",
+              "condition": null,
+              "footnote_refs": []
+            }
+          ],
+          "follow_up": null,
+          "referral_required": true
+        },
+        {
+          "color": "yellow",
+          "severity_level": "MODERATE",
+          "classification_name": "Yellow: ANAEMIA",
+          "sign_quantifier": null,
+          "sign_logic": "ANY",
+          "sign_min": null,
+          "triggering_signs": [
+            "Some pallor"
+          ],
+          "treatments": [
+            {
+              "text": "Give iron**",
+              "condition": null,
+              "footnote_refs": [
+                "**"
+              ]
+            },
+            {
+              "text": "Give mebendazole if child is 1 year or older and has not had a dose in the previous 6 months",
+              "condition": null,
+              "footnote_refs": []
+            },
+            {
+              "text": "Advise mother when to return immediately",
+              "condition": null,
+              "footnote_refs": []
+            }
+          ],
+          "follow_up": "Follow-up in 14 days",
+          "referral_required": false
+        },
+        {
+          "color": "green",
+          "severity_level": "MILD",
+          "classification_name": "Green: NO ANAEMIA",
+          "sign_quantifier": null,
+          "sign_logic": "ANY",
+          "sign_min": null,
+          "triggering_signs": [
+            "No palmar pallor"
+          ],
+          "treatments": [
+            {
+              "text": "assess the child's feeding and counsel the mother according to the feeding recommendations",
+              "condition": "If child is less than 2 years old,",
+              "footnote_refs": []
+            },
+            {
+              "text": "follow-up in 5 days",
+              "condition": "If feeding problem,",
+              "footnote_refs": []
+            }
+          ],
+          "follow_up": null,
+          "referral_required": false
+        }
+      ]
+    }
+  ],
+  "footnotes": {
+    "*": "Assess for sickle cell anaemia if common in your area.",
+    "**": "If child has severe acute malnutrition and is receiving RUTF, DO NOT give iron because there is already adequate amount of iron in RUTF."
+  },
+  "cross_references": [
+    "feeding recommendations",
+    "RUTF"
+  ],
+  "type": "graph",
+  "_meta": {
+    "page_no": 11,
+    "type": "graph",
+    "issues": [],
+    "passages": 3
+  }
+}

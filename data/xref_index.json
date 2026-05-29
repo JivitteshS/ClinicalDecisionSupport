@@ -1,0 +1,587 @@
+[
+  {
+    "title": "CHECK FOR GENERAL DANGER SIGNS",
+    "page_number": "1",
+    "source_page": 3
+  },
+  {
+    "title": "THEN ASK ABOUT MAIN SYMPTOMS:",
+    "page_number": "2",
+    "source_page": 3
+  },
+  {
+    "title": "Does the child have diarrhoea?",
+    "page_number": "3",
+    "source_page": 3
+  },
+  {
+    "title": "Does the child have fever?",
+    "page_number": "4",
+    "source_page": 3
+  },
+  {
+    "title": "Does the child have an ear problem?",
+    "page_number": "5",
+    "source_page": 3
+  },
+  {
+    "title": "THEN CHECK FOR ACUTE MALNUTRITION",
+    "page_number": "6",
+    "source_page": 3
+  },
+  {
+    "title": "THEN CHECK FOR ANAEMIA",
+    "page_number": "7",
+    "source_page": 3
+  },
+  {
+    "title": "THEN CHECK FOR HIV INFECTION",
+    "page_number": "8",
+    "source_page": 3
+  },
+  {
+    "title": "THEN CHECK THE CHILD'S IMMUNIZATION, VITAMIN A AND DEWORMING STATUS",
+    "page_number": "9",
+    "source_page": 3
+  },
+  {
+    "title": "ASSESS OTHER PROBLEMS:",
+    "page_number": null,
+    "source_page": 3
+  },
+  {
+    "title": "HIV TESTING AND INTERPRETING RESULTS",
+    "page_number": "10",
+    "source_page": 3
+  },
+  {
+    "title": "WHO PAEDIATRIC STAGING FOR HIV INFECTION",
+    "page_number": "11",
+    "source_page": 3
+  },
+  {
+    "title": "TEACH THE MOTHER TO GIVE ORAL DRUGS AT HOME",
+    "page_number": "12",
+    "source_page": 3
+  },
+  {
+    "title": "Give an Appropriate Oral Antibiotic",
+    "page_number": "12",
+    "source_page": 3
+  },
+  {
+    "title": "Give Inhaled Salbutamol for Wheezing",
+    "page_number": "13",
+    "source_page": 3
+  },
+  {
+    "title": "Give Oral Antimalarial for MALARIA",
+    "page_number": "13",
+    "source_page": 3
+  },
+  {
+    "title": "Give Paracetamol for High Fever (> 38.5°C) or Ear Pain",
+    "page_number": "13",
+    "source_page": 3
+  },
+  {
+    "title": "Give Iron*",
+    "page_number": "14",
+    "source_page": 3
+  },
+  {
+    "title": "TEACH THE MOTHER TO TREAT LOCAL INFECTIONS AT HOME",
+    "page_number": "15",
+    "source_page": 3
+  },
+  {
+    "title": "Soothe the Throat, Relieve the Cough with a Safe Remedy",
+    "page_number": "15",
+    "source_page": 3
+  },
+  {
+    "title": "Treat Eye Infection with Tetracycline Eye Ointment",
+    "page_number": "15",
+    "source_page": 3
+  },
+  {
+    "title": "Clear the Ear by Dry Wicking and Give Eardrops*",
+    "page_number": "15",
+    "source_page": 3
+  },
+  {
+    "title": "Treat for Mouth Ulcers with Gentian Violet (GV)",
+    "page_number": "15",
+    "source_page": 3
+  },
+  {
+    "title": "Treat Thrush with Nystatin",
+    "page_number": "15",
+    "source_page": 3
+  },
+  {
+    "title": "GIVE VITAMIN A AND MEBENDAZOLE IN CLINIC",
+    "page_number": "16",
+    "source_page": 3
+  },
+  {
+    "title": "Give Vitamin A Supplementation and Treatment",
+    "page_number": "16",
+    "source_page": 3
+  },
+  {
+    "title": "Give Mebendazole",
+    "page_number": "16",
+    "source_page": 3
+  },
+  {
+    "title": "GIVE THESE TREATMENTS IN THE CLINIC ONLY",
+    "page_number": "17",
+    "source_page": 3
+  },
+  {
+    "title": "Give Intramuscular Antibiotics",
+    "page_number": "17",
+    "source_page": 3
+  },
+  {
+    "title": "Give Diazepam to Stop Convulsions",
+    "page_number": "17",
+    "source_page": 3
+  },
+  {
+    "title": "Give Intravenous Suppositories or Intramuscular Artesunate or Quinine",
+    "page_number": "17",
+    "source_page": 3
+  },
+  {
+    "title": "for Severe Malaria",
+    "page_number": null,
+    "source_page": 3
+  },
+  {
+    "title": "Treat the Child to Prevent Low Blood Sugar",
+    "page_number": "18",
+    "source_page": 3
+  },
+  {
+    "title": "GIVE EXTRA FLUID FOR DIARRHOEA AND CONTINUE FEEDING",
+    "page_number": "19",
+    "source_page": 3
+  },
+  {
+    "title": "PLAN A: TREAT DIARRHOEA AT HOME",
+    "page_number": "19",
+    "source_page": 3
+  },
+  {
+    "title": "PLAN B: TREAT SOME DEHYDRATION WITH ORS",
+    "page_number": "19",
+    "source_page": 3
+  },
+  {
+    "title": "PLAN C: TREAT SEVERE DEHYDRATION QUICKLY",
+    "page_number": "20",
+    "source_page": 3
+  },
+  {
+    "title": "GIVE READY-TO-USE THERAPEUTIC FOOD",
+    "page_number": "21",
+    "source_page": 3
+  },
+  {
+    "title": "Give Ready-to-Use Therapeutic Food for SEVERE ACUTE MALNUTRITION",
+    "page_number": "21",
+    "source_page": 3
+  },
+  {
+    "title": "TREAT THE HIV INFECTED CHILD",
+    "page_number": "22",
+    "source_page": 3
+  },
+  {
+    "title": "Steps when Initiating ART in Children",
+    "page_number": "22",
+    "source_page": 3
+  },
+  {
+    "title": "Preferred and Alternative ARV Regimens",
+    "page_number": "23",
+    "source_page": 3
+  },
+  {
+    "title": "Give Antiretroviral Drugs (Fixed Dose Combinations)",
+    "page_number": "23",
+    "source_page": 3
+  },
+  {
+    "title": "Give Antiretroviral Drugs",
+    "page_number": "24",
+    "source_page": 3
+  },
+  {
+    "title": "Side Effects ARV Drugs",
+    "page_number": "25",
+    "source_page": 3
+  },
+  {
+    "title": "Manage Side Effects of ARV Drugs",
+    "page_number": "26",
+    "source_page": 3
+  },
+  {
+    "title": "Give Pain Relief to HIV Infected Child",
+    "page_number": "27",
+    "source_page": 3
+  },
+  {
+    "title": "IMMUNIZE EVERY SICK CHILD AS NEEDED",
+    "page_number": "27",
+    "source_page": 3
+  },
+  {
+    "title": "GIVE FOLLOW-UP CARE FOR ACUTE CONDITIONS",
+    "page_number": "28",
+    "source_page": 3
+  },
+  {
+    "title": "PNEUMONIA",
+    "page_number": "28",
+    "source_page": 3
+  },
+  {
+    "title": "PERSISTENT DIARRHOEA",
+    "page_number": "28",
+    "source_page": 3
+  },
+  {
+    "title": "DYSENTERY",
+    "page_number": "28",
+    "source_page": 3
+  },
+  {
+    "title": "MALARIA",
+    "page_number": "29",
+    "source_page": 3
+  },
+  {
+    "title": "FEVER: NO MALARIA",
+    "page_number": "29",
+    "source_page": 3
+  },
+  {
+    "title": "MEASLES WITH EYE OR MOUTH COMPLICATIONS, GUM OR MOUTH ULCERS, OR THRUSH",
+    "page_number": "29",
+    "source_page": 3
+  },
+  {
+    "title": "EAR INFECTION",
+    "page_number": "29",
+    "source_page": 3
+  },
+  {
+    "title": "FEEDING PROBLEM",
+    "page_number": "29",
+    "source_page": 3
+  },
+  {
+    "title": "ANAEMIA",
+    "page_number": "29",
+    "source_page": 3
+  },
+  {
+    "title": "UNCOMPLICATED SEVERE ACUTE MALNUTRITION",
+    "page_number": "30",
+    "source_page": 3
+  },
+  {
+    "title": "MODERATE ACUTE MALNUTRITION",
+    "page_number": "30",
+    "source_page": 3
+  },
+  {
+    "title": "GIVE FOLLOW-UP CARE FOR HIV EXPOSED AND INFECTED CHILD",
+    "page_number": "31",
+    "source_page": 3
+  },
+  {
+    "title": "HIV EXPOSED",
+    "page_number": "31",
+    "source_page": 3
+  },
+  {
+    "title": "CONFIRMED HIV INFECTION NOT ON ART",
+    "page_number": "31",
+    "source_page": 3
+  },
+  {
+    "title": "CONFIRMED HIV INFECTION ON ART: THE FOUR STEPS OF FOLLOW-UP CARE",
+    "page_number": "32",
+    "source_page": 3
+  },
+  {
+    "title": "FEEDING COUNSELLING",
+    "page_number": "33",
+    "source_page": 3
+  },
+  {
+    "title": "Assess Child's Appetite",
+    "page_number": "33",
+    "source_page": 3
+  },
+  {
+    "title": "Assess Child's Feeding",
+    "page_number": "34",
+    "source_page": 3
+  },
+  {
+    "title": "Feeding Recommendations",
+    "page_number": "35",
+    "source_page": 3
+  },
+  {
+    "title": "Feeding Recommendations for HIV EXPOSED Child on Infant Formula",
+    "page_number": "36",
+    "source_page": 3
+  },
+  {
+    "title": "Stopping Breastfeeding",
+    "page_number": "37",
+    "source_page": 3
+  },
+  {
+    "title": "Feeding Recommendations for a Child Who Has PERSISTENT DIARRHOEA",
+    "page_number": "37",
+    "source_page": 3
+  },
+  {
+    "title": "EXTRA FLUIDS AND MOTHER'S HEALTH",
+    "page_number": "38",
+    "source_page": 3
+  },
+  {
+    "title": "Advise the Mother to Increase Fluid During Illness",
+    "page_number": "38",
+    "source_page": 3
+  },
+  {
+    "title": "Counsel the Mother about her Own Health",
+    "page_number": "38",
+    "source_page": 3
+  },
+  {
+    "title": "WHEN TO RETURN",
+    "page_number": "39",
+    "source_page": 3
+  },
+  {
+    "title": "Recording form: Recording form",
+    "page_number": "60",
+    "source_page": 3
+  },
+  {
+    "title": "Recording Form: ART initiation steps",
+    "page_number": "62",
+    "source_page": 3
+  },
+  {
+    "title": "Recording Form: HIV on ART follow-up steps",
+    "page_number": "64",
+    "source_page": 3
+  },
+  {
+    "title": "CHECK FOR VERY SEVERE DISEASE AND LOCAL BACTERIAL INFECTION",
+    "page_number": "41",
+    "source_page": 4
+  },
+  {
+    "title": "CHECK FOR JAUNDICE",
+    "page_number": "42",
+    "source_page": 4
+  },
+  {
+    "title": "THEN ASK: Does the young infant have diarrhoea*?",
+    "page_number": "43",
+    "source_page": 4
+  },
+  {
+    "title": "THEN CHECK FOR HIV INFECTION",
+    "page_number": "43",
+    "source_page": 4
+  },
+  {
+    "title": "THEN CHECK FOR FEEDING PROBLEM OR LOW WEIGHT FOR AGE",
+    "page_number": "44",
+    "source_page": 4
+  },
+  {
+    "title": "THEN CHECK FOR FEEDING PROBLEM OR LOW WEIGHT FOR AGE IN NON-BREASTFED INFANTS",
+    "page_number": "45",
+    "source_page": 4
+  },
+  {
+    "title": "THEN CHECK THE YOUNG INFANT'S IMMUNIZATION AND VITAMIN A STATUS:",
+    "page_number": "46",
+    "source_page": 4
+  },
+  {
+    "title": "ASSESS OTHER PROBLEMS",
+    "page_number": "46",
+    "source_page": 4
+  },
+  {
+    "title": "ASSESS THE MOTHER'S HEALTH NEEDS",
+    "page_number": "46",
+    "source_page": 4
+  },
+  {
+    "title": "GIVE FIRST DOSE OF INTRAMUSCULAR ANTIBIOTICS",
+    "page_number": "47",
+    "source_page": 4
+  },
+  {
+    "title": "TREAT THE YOUNG INFANT TO PREVENT LOW BLOOD SUGAR",
+    "page_number": "47",
+    "source_page": 4
+  },
+  {
+    "title": "TEACH THE MOTHER HOW TO KEEP THE YOUNG INFANT WARM ON THE WAY TO THE HOSPITAL",
+    "page_number": "48",
+    "source_page": 4
+  },
+  {
+    "title": "GIVE AN APPROPRIATE ORAL ANTIBIOTIC FOR LOCAL BACTERIAL INFECTION",
+    "page_number": "48",
+    "source_page": 4
+  },
+  {
+    "title": "TEACH THE MOTHER TO TREAT LOCAL INFECTIONS AT HOME",
+    "page_number": "48",
+    "source_page": 4
+  },
+  {
+    "title": "To Treat Diarrhoea, See TREAT THE CHILD Chart",
+    "page_number": "48",
+    "source_page": 4
+  },
+  {
+    "title": "Immunize Every Sick Young Infant, as Needed",
+    "page_number": "49",
+    "source_page": 4
+  },
+  {
+    "title": "GIVE ARV FOR PMTCT PROPHYLAXIS",
+    "page_number": "49",
+    "source_page": 4
+  },
+  {
+    "title": "COUNSEL THE MOTHER",
+    "page_number": "50",
+    "source_page": 4
+  },
+  {
+    "title": "TEACH CORRECT POSITIONING AND ATTACHMENT FOR BREASTFEEDING",
+    "page_number": "50",
+    "source_page": 4
+  },
+  {
+    "title": "TEACH THE MOTHER HOW TO EXPRESS BREAST MILK",
+    "page_number": "50",
+    "source_page": 4
+  },
+  {
+    "title": "TEACH THE MOTHER HOW TO FEED BY A CUP",
+    "page_number": "50",
+    "source_page": 4
+  },
+  {
+    "title": "TEACH THE MOTHER HOW TO KEEP THE LOW WEIGHT INFANT WARM AT HOME",
+    "page_number": "50",
+    "source_page": 4
+  },
+  {
+    "title": "ADVISE THE MOTHER TO GIVE HOME CARE FOR THE YOUNG INFANT",
+    "page_number": "51",
+    "source_page": 4
+  },
+  {
+    "title": "GIVE FOLLOW-UP CARE FOR THE YOUNG INFANT",
+    "page_number": "52",
+    "source_page": 4
+  },
+  {
+    "title": "ASSESS EVERY YOUNG INFANT FOR \"VERY SEVERE DISEASE\" DURING FOLLOW-UP VISIT",
+    "page_number": "52",
+    "source_page": 4
+  },
+  {
+    "title": "LOCAL BACTERIAL INFECTION",
+    "page_number": "52",
+    "source_page": 4
+  },
+  {
+    "title": "DIARRHOEA",
+    "page_number": "52",
+    "source_page": 4
+  },
+  {
+    "title": "JAUNDICE",
+    "page_number": "53",
+    "source_page": 4
+  },
+  {
+    "title": "FEEDING PROBLEM",
+    "page_number": "53",
+    "source_page": 4
+  },
+  {
+    "title": "LOW WEIGHT FOR AGE",
+    "page_number": "53",
+    "source_page": 4
+  },
+  {
+    "title": "THRUSH",
+    "page_number": "54",
+    "source_page": 4
+  },
+  {
+    "title": "CONFIRMED HIV INFECTION OR HIV EXPOSED",
+    "page_number": "54",
+    "source_page": 4
+  },
+  {
+    "title": "Recording Form: Young infant recording form",
+    "page_number": "66",
+    "source_page": 4
+  },
+  {
+    "title": "IDENTIFY SKIN PROBLEM",
+    "page_number": "55",
+    "source_page": 4
+  },
+  {
+    "title": "IF SKIN IS ITCHING",
+    "page_number": "56",
+    "source_page": 4
+  },
+  {
+    "title": "IF SKIN HAS BLISTERS/SORES/PUSTULES",
+    "page_number": "57",
+    "source_page": 4
+  },
+  {
+    "title": "NON-ITCHY",
+    "page_number": "58",
+    "source_page": 4
+  },
+  {
+    "title": "CLINICAL REACTION TO DRUGS",
+    "page_number": "59",
+    "source_page": 4
+  },
+  {
+    "title": "DRUG AND ALLERGIC REACTIONS",
+    "page_number": "59",
+    "source_page": 4
+  }
+]

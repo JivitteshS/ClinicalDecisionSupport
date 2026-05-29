@@ -1,0 +1,9 @@
+[IDENTIFY SKIN PROBLEM] NON-ITCHY. SIGNS Skin coloured pearly white papules with a central umbilication. It is most commonly seen on the face and trunk in children.: : ; SIGNS: Skin coloured pearly white papules with a central umbilication. It is most commonly seen on the face and trunk in children.; CLASSIFY AS:: MOLLUSCUM CONTAGIOSUM; TREATMENT: Can be treated by various modalities: Leave them alone unless superinfected Use of phenol: Pricking each lesion with a needle or sharpened orange stick and dabbing the lesion with phenol Electrodessication Liquid nitrogen application (using orange stick) Curettage; UNIQUE FEATURES IN HIV: Incidence is higher Giant molluscum (>1cm in size), or coalescent Pouble or triple lesions may be seen More than 100 lesions may be seen. Lesions often chronic and difficult to eradicate Extensive molluscum contagiosum is a Clinical stage 2 defining disease
+
+---
+
+[IDENTIFY SKIN PROBLEM] NON-ITCHY. SIGNS The common wart appears as papules or nodules with a rough (verrucous) surface: : ; SIGNS: The common wart appears as papules or nodules with a rough (verrucous) surface; CLASSIFY AS:: WARTS; TREATMENT: Treatment: Topical salicylic acid preparations ( eg, Duofilm) Liquid nitrogen cryotherapy. Electrocautery; UNIQUE FEATURES IN HIV: Lesions more numerous and recalcitrant to therapy Extensive viral warts is a Clinical stage 2 defining disease
+
+---
+
+[IDENTIFY SKIN PROBLEM] NON-ITCHY. SIGNS Greasy scales and redness on central face, body folds: : ; SIGNS: Greasy scales and redness on central face, body folds; CLASSIFY AS:: SEBBHORREA; TREATMENT: Ketoconazole shampoo If severe, refer or provide tropical steroids For seborrheic dermatitis: 1% hydrocortisone cream X 2 daily If severe, refer; UNIQUE FEATURES IN HIV: Seborrheic dermatitis may be severe in HIV infection. Secondary infection may be common

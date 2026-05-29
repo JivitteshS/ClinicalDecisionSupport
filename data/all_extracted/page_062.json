@@ -1,0 +1,64 @@
+{
+  "page_number": "Page 58 of 76",
+  "section_heading": "IDENTIFY SKIN PROBLEM",
+  "tables": [
+    {
+      "title": "NON-ITCHY",
+      "kind": "simple",
+      "row_key": "SIGNS",
+      "column_headers": [
+        "",
+        "SIGNS",
+        "CLASSIFY AS:",
+        "TREATMENT",
+        "UNIQUE FEATURES IN HIV"
+      ],
+      "rows": [
+        {
+          "key": "Skin coloured pearly white papules with a central umbilication. It is most commonly seen on the face and trunk in children.",
+          "cells": {
+            "": "",
+            "SIGNS": "Skin coloured pearly white papules with a central umbilication. It is most commonly seen on the face and trunk in children.",
+            "CLASSIFY AS:": "MOLLUSCUM CONTAGIOSUM",
+            "TREATMENT": "Can be treated by various modalities: Leave them alone unless superinfected Use of phenol: Pricking each lesion with a needle or sharpened orange stick and dabbing the lesion with phenol Electrodessication Liquid nitrogen application (using orange stick) Curettage",
+            "UNIQUE FEATURES IN HIV": "Incidence is higher Giant molluscum (>1cm in size), or coalescent Pouble or triple lesions may be seen More than 100 lesions may be seen. Lesions often chronic and difficult to eradicate Extensive molluscum contagiosum is a Clinical stage 2 defining disease"
+          },
+          "footnote_refs": []
+        },
+        {
+          "key": "The common wart appears as papules or nodules with a rough (verrucous) surface",
+          "cells": {
+            "": "",
+            "SIGNS": "The common wart appears as papules or nodules with a rough (verrucous) surface",
+            "CLASSIFY AS:": "WARTS",
+            "TREATMENT": "Treatment: Topical salicylic acid preparations ( eg, Duofilm) Liquid nitrogen cryotherapy. Electrocautery",
+            "UNIQUE FEATURES IN HIV": "Lesions more numerous and recalcitrant to therapy Extensive viral warts is a Clinical stage 2 defining disease"
+          },
+          "footnote_refs": []
+        },
+        {
+          "key": "Greasy scales and redness on central face, body folds",
+          "cells": {
+            "": "",
+            "SIGNS": "Greasy scales and redness on central face, body folds",
+            "CLASSIFY AS:": "SEBBHORREA",
+            "TREATMENT": "Ketoconazole shampoo If severe, refer or provide tropical steroids For seborrheic dermatitis: 1% hydrocortisone cream X 2 daily If severe, refer",
+            "UNIQUE FEATURES IN HIV": "Seborrheic dermatitis may be severe in HIV infection. Secondary infection may be common"
+          },
+          "footnote_refs": []
+        }
+      ]
+    }
+  ],
+  "instruction_blocks": [],
+  "callouts": [],
+  "footnotes": {},
+  "cross_references": [],
+  "type": "table",
+  "_meta": {
+    "page_no": 62,
+    "type": "table",
+    "issues": [],
+    "passages": 3
+  }
+}

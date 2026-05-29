@@ -1,0 +1,706 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>RAG Retrieval Evaluation Report</title>
+<style>
+  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+          background: #f4f6f9; color: #1a1a2e; margin: 0; padding: 20px; }
+  h1   { color: #16213e; border-bottom: 3px solid #0f3460; padding-bottom: 8px; }
+  h2   { color: #0f3460; margin-top: 36px; }
+  .meta { color: #555; font-size: 0.9em; margin-bottom: 20px; }
+  .scorebox { display:inline-block; background:#0f3460; color:#fff;
+               padding:12px 28px; border-radius:8px; font-size:2em;
+               font-weight:bold; margin:16px 0; letter-spacing:1px; }
+  .summary-grid { display:grid; grid-template-columns:1fr 1fr; gap:24px; margin-bottom:32px; }
+  .summary-box  { background:#fff; border-radius:8px; padding:20px;
+                   box-shadow:0 2px 8px rgba(0,0,0,.08); }
+  table.summary-table { width:100%; border-collapse:collapse; }
+  table.summary-table th { background:#16213e; color:#fff; padding:8px 12px; text-align:left; }
+  table.summary-table td { padding:8px 12px; border-bottom:1px solid #e8ecf0; }
+  .bar-wrap { display:flex; align-items:center; gap:8px; }
+  .bar       { height:14px; border-radius:4px; min-width:4px; }
+  .question-card { background:#fff; border-radius:8px; padding:20px;
+                    margin-bottom:20px; box-shadow:0 2px 8px rgba(0,0,0,.08);
+                    border-left:5px solid #ccc; }
+  .hit-card  { border-left-color:#2ecc71; }
+  .miss-card { border-left-color:#e74c3c; }
+  .q-header  { display:flex; align-items:center; gap:10px; margin-bottom:10px; flex-wrap:wrap; }
+  .q-num     { background:#16213e; color:#fff; border-radius:4px;
+                padding:2px 8px; font-weight:bold; font-size:.85em; }
+  .badge     { border-radius:4px; padding:2px 10px; font-weight:bold;
+                font-size:.85em; color:#fff; }
+  .badge.hit  { background:#2ecc71; }
+  .badge.miss { background:#e74c3c; }
+  .q-topic   { background:#e8ecf0; color:#16213e; border-radius:4px;
+                padding:2px 8px; font-size:.85em; }
+  .q-page    { background:#dbeafe; color:#1e40af; border-radius:4px;
+                padding:2px 8px; font-size:.85em; font-weight:bold; }
+  .q-text    { font-size:1.05em; font-weight:500; margin:6px 0; }
+  .q-meta    { font-size:.85em; color:#555; margin-bottom:10px; }
+  .result-table { width:100%; border-collapse:collapse; font-size:.82em; }
+  .result-table th { background:#f0f4f8; color:#333; padding:6px 8px;
+                      text-align:left; white-space:nowrap; }
+  .result-table td { padding:5px 8px; border-bottom:1px solid #f0f4f8;
+                      vertical-align:top; }
+  .result-table .text-cell { max-width:400px; word-break:break-word; color:#444; }
+  .expected-row { background:#f0fdf4; font-weight:600; }
+  footer { margin-top:40px; text-align:center; color:#aaa; font-size:.8em; }
+</style>
+</head>
+<body>
+<h1>RAG Retrieval Evaluation Report</h1>
+<div class="meta">
+  Run ID: <code>run_20260520_221757</code> &nbsp;·&nbsp;
+  Timestamp: 2026-05-20T22:17:57.747494 &nbsp;·&nbsp;
+  Pages: [5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 17] &nbsp;·&nbsp;
+  Embed model: all-MiniLM-L6-v2 &nbsp;·&nbsp;
+  Top-K: 5
+</div>
+
+<div class="scorebox">Score: 30/30 &nbsp; (100.0%)</div>
+
+<h2>Summary by Topic</h2>
+<div class="summary-grid">
+  <div class="summary-box">
+    <table class="summary-table">
+      <thead><tr><th>Topic</th><th>Hit Rate</th></tr></thead>
+      <tbody><tr><td>General Danger Signs</td><td><div class="bar-wrap"><div class="bar" style="width:300px;background:#2ecc71"></div><span>3/3 (100%)</span></div></td></tr><tr><td>Cough / Difficult Breathing</td><td><div class="bar-wrap"><div class="bar" style="width:300px;background:#2ecc71"></div><span>5/5 (100%)</span></div></td></tr><tr><td>Diarrhoea / Dehydration</td><td><div class="bar-wrap"><div class="bar" style="width:300px;background:#2ecc71"></div><span>5/5 (100%)</span></div></td></tr><tr><td>Fever / Malaria</td><td><div class="bar-wrap"><div class="bar" style="width:300px;background:#2ecc71"></div><span>3/3 (100%)</span></div></td></tr><tr><td>Measles</td><td><div class="bar-wrap"><div class="bar" style="width:300px;background:#2ecc71"></div><span>2/2 (100%)</span></div></td></tr><tr><td>Ear Problem</td><td><div class="bar-wrap"><div class="bar" style="width:300px;background:#2ecc71"></div><span>3/3 (100%)</span></div></td></tr><tr><td>Acute Malnutrition</td><td><div class="bar-wrap"><div class="bar" style="width:300px;background:#2ecc71"></div><span>3/3 (100%)</span></div></td></tr><tr><td>Anaemia</td><td><div class="bar-wrap"><div class="bar" style="width:300px;background:#2ecc71"></div><span>2/2 (100%)</span></div></td></tr><tr><td>HIV Infection</td><td><div class="bar-wrap"><div class="bar" style="width:300px;background:#2ecc71"></div><span>2/2 (100%)</span></div></td></tr><tr><td>Immunization</td><td><div class="bar-wrap"><div class="bar" style="width:300px;background:#2ecc71"></div><span>1/1 (100%)</span></div></td></tr><tr><td>Oral Drug Instructions</td><td><div class="bar-wrap"><div class="bar" style="width:300px;background:#2ecc71"></div><span>1/1 (100%)</span></div></td></tr></tbody>
+    </table>
+  </div>
+  <div class="summary-box">
+    <table class="summary-table">
+      <thead><tr><th>Page</th><th>Hit Rate</th></tr></thead>
+      <tbody><tr><td>Page 5</td><td><div class="bar-wrap"><div class="bar" style="width:300px;background:#2ecc71"></div><span>3/3 (100%)</span></div></td></tr><tr><td>Page 6</td><td><div class="bar-wrap"><div class="bar" style="width:300px;background:#2ecc71"></div><span>5/5 (100%)</span></div></td></tr><tr><td>Page 7</td><td><div class="bar-wrap"><div class="bar" style="width:300px;background:#2ecc71"></div><span>5/5 (100%)</span></div></td></tr><tr><td>Page 8</td><td><div class="bar-wrap"><div class="bar" style="width:300px;background:#2ecc71"></div><span>5/5 (100%)</span></div></td></tr><tr><td>Page 9</td><td><div class="bar-wrap"><div class="bar" style="width:300px;background:#2ecc71"></div><span>3/3 (100%)</span></div></td></tr><tr><td>Page 10</td><td><div class="bar-wrap"><div class="bar" style="width:300px;background:#2ecc71"></div><span>3/3 (100%)</span></div></td></tr><tr><td>Page 11</td><td><div class="bar-wrap"><div class="bar" style="width:300px;background:#2ecc71"></div><span>2/2 (100%)</span></div></td></tr><tr><td>Page 12</td><td><div class="bar-wrap"><div class="bar" style="width:300px;background:#2ecc71"></div><span>2/2 (100%)</span></div></td></tr><tr><td>Page 13</td><td><div class="bar-wrap"><div class="bar" style="width:300px;background:#2ecc71"></div><span>1/1 (100%)</span></div></td></tr><tr><td>Page 17</td><td><div class="bar-wrap"><div class="bar" style="width:300px;background:#2ecc71"></div><span>1/1 (100%)</span></div></td></tr></tbody>
+    </table>
+  </div>
+</div>
+
+<h2>Per-Question Results (top-5 retrieved chunks)</h2>
+<p><span class="badge hit">HIT</span> = expected chunk appeared in top-5 &nbsp;
+   <span class="badge miss">MISS</span> = expected chunk not in top-5 &nbsp;
+   <span style="background:#f0fdf4;padding:2px 6px;border-radius:3px;">highlighted row</span> = expected match</p>
+
+<div class="question-card hit-card">
+  <div class="q-header">
+    <span class="q-num">Q1</span>
+    <span class="badge hit">HIT</span>
+    <span class="q-topic">General Danger Signs</span>
+    <span class="q-page">Page 5</span>
+  </div>
+  <div class="q-text">What are the general danger signs to check when assessing a sick child aged 2 months to 5 years?</div>
+  <div class="q-meta">
+    <b>Expected:</b> p5 |
+    VERY SEVERE DISEASE &nbsp;·&nbsp;
+    <em>Any GDS → VERY SEVERE DISEASE → urgent referral</em>
+  </div>
+  <table class="result-table">
+    <thead><tr><th>Rank</th><th>RRF</th><th>Page</th><th>Type</th>
+    <th>Classification</th><th>Vec</th><th>BM25</th><th>Retrieved Text (220 chars)</th></tr></thead>
+    <tbody><tr class="expected-row"><td>1</td><td>0.0333</td><td>p5</td><td>graph</td><td>VERY SEVERE DISEASE</td><td>✓</td><td>✓</td><td class='text-cell'>[SICK CHILD AGE 2 MONTHS UP TO 5 YEARS] Symptom: ASK THE MOTHER WHAT THE CHILD&#x27;S PROBLEMS ARE Routing condition: URGENT attention. Ask: Determine if this is an initial or follow-up visit for this problem.; if follow-up v</td></tr><tr><td>2</td><td>0.0303</td><td>p10</td><td>graph</td><td>NO ACUTE MALNUTRITION</td><td>✓</td><td>✓</td><td class='text-cell'>[THEN CHECK FOR ACUTE MALNUTRITION] Symptom: CHECK FOR ACUTE MALNUTRITION Routing condition: Classify NUTRITIONAL STATUS. Look/listen/feel: Look for signs of acute malnutrition; Look for oedema of both feet.; Determine W</td></tr><tr><td>3</td><td>0.0299</td><td>p6</td><td>graph</td><td>SEVERE PNEUMONIA OR VERY SEVERE DISEASE</td><td>✓</td><td>✓</td><td class='text-cell'>[THEN ASK ABOUT MAIN SYMPTOMS:] Symptom: Does the child have cough or difficult breathing? Routing condition: Classify COUGH or DIFFICULT BREATHING. Ask: For how long?. Look/listen/feel: Count the breaths in one minute.;</td></tr><tr><td>4</td><td>0.0297</td><td>p15</td><td>table</td><td>—</td><td>✓</td><td>✓</td><td class='text-cell'>[WHO PAEDIATRIC STAGING FOR HIV INFECTION] This is used for monitoring children during follow up to determine clinical response to ARV treatment. / Determine the clinical stage by assessing the child&#x27;s signs and symptoms</td></tr><tr><td>5</td><td>0.0293</td><td>p13</td><td>table</td><td>—</td><td>✓</td><td>✓</td><td class='text-cell'>[THEN CHECK THE CHILD&#x27;S IMMUNIZATION, VITAMIN A AND DEWORMING STATUS] MAKE SURE CHILD WITH ANY GENERAL DANGER SIGN IS REFERRED after first dose of an appropriate antibiotic and other urgent treatments. Treat all children</td></tr></tbody>
+  </table>
+</div>
+
+<div class="question-card hit-card">
+  <div class="q-header">
+    <span class="q-num">Q2</span>
+    <span class="badge hit">HIT</span>
+    <span class="q-topic">General Danger Signs</span>
+    <span class="q-page">Page 5</span>
+  </div>
+  <div class="q-text">A child is convulsing at the time of the clinic visit. What is the first treatment to give immediately?</div>
+  <div class="q-meta">
+    <b>Expected:</b> p5 |
+    VERY SEVERE DISEASE &nbsp;·&nbsp;
+    <em>Convulsing now → give diazepam, then complete assessment</em>
+  </div>
+  <table class="result-table">
+    <thead><tr><th>Rank</th><th>RRF</th><th>Page</th><th>Type</th>
+    <th>Classification</th><th>Vec</th><th>BM25</th><th>Retrieved Text (220 chars)</th></tr></thead>
+    <tbody><tr class="expected-row"><td>1</td><td>0.0333</td><td>p5</td><td>graph</td><td>VERY SEVERE DISEASE</td><td>✓</td><td>✓</td><td class='text-cell'>[SICK CHILD AGE 2 MONTHS UP TO 5 YEARS] Symptom: ASK THE MOTHER WHAT THE CHILD&#x27;S PROBLEMS ARE Routing condition: URGENT attention. Ask: Determine if this is an initial or follow-up visit for this problem.; if follow-up v</td></tr><tr><td>2</td><td>0.0323</td><td>p17</td><td>text</td><td>—</td><td>✓</td><td>✓</td><td class='text-cell'>Give Oral Antimalarial for MALARIA
+- If Artemether-Lumefantrine (AL)
+  - Give the first dose of artemether-lumefantrine in the clinic and observe for one hour. If the child vomits within an hour repeat the dose.
+  - Give</td></tr><tr><td>3</td><td>0.0305</td><td>p8</td><td>graph</td><td>MALARIA</td><td>✓</td><td>✓</td><td class='text-cell'>[Does the child have fever?] Symptom: Does the child have fever? (by history or feels hot or temperature 37.5°C* or above) Routing condition: High or Low Malaria Risk. Ask: If yes:; Decide Malaria Risk: high or low; Then</td></tr><tr><td>4</td><td>0.0303</td><td>p8</td><td>graph</td><td>VERY SEVERE FEBRILE DISEASE</td><td>✓</td><td>✓</td><td class='text-cell'>[Does the child have fever?] Symptom: Does the child have fever? (by history or feels hot or temperature 37.5°C* or above) Routing condition: No Malaria Risk and No Travel to Malaria Risk Area. Ask: If yes:; Decide Malar</td></tr><tr><td>5</td><td>0.0302</td><td>p15</td><td>table</td><td>—</td><td>✓</td><td>✓</td><td class='text-cell'>[WHO PAEDIATRIC STAGING FOR HIV INFECTION] This is used for monitoring children during follow up to determine clinical response to ARV treatment. / Determine the clinical stage by assessing the child&#x27;s signs and symptoms</td></tr></tbody>
+  </table>
+</div>
+
+<div class="question-card hit-card">
+  <div class="q-header">
+    <span class="q-num">Q3</span>
+    <span class="badge hit">HIT</span>
+    <span class="q-topic">General Danger Signs</span>
+    <span class="q-page">Page 5</span>
+  </div>
+  <div class="q-text">A child vomits everything and cannot keep fluids down. What classification applies and what must happen before referral?</div>
+  <div class="q-meta">
+    <b>Expected:</b> p5 |
+    VERY SEVERE DISEASE &nbsp;·&nbsp;
+    <em>Vomits everything = GDS → VERY SEVERE DISEASE → pre-referral tx then refer</em>
+  </div>
+  <table class="result-table">
+    <thead><tr><th>Rank</th><th>RRF</th><th>Page</th><th>Type</th>
+    <th>Classification</th><th>Vec</th><th>BM25</th><th>Retrieved Text (220 chars)</th></tr></thead>
+    <tbody><tr class="expected-row"><td>1</td><td>0.0333</td><td>p5</td><td>graph</td><td>VERY SEVERE DISEASE</td><td>✓</td><td>✓</td><td class='text-cell'>[SICK CHILD AGE 2 MONTHS UP TO 5 YEARS] Symptom: ASK THE MOTHER WHAT THE CHILD&#x27;S PROBLEMS ARE Routing condition: URGENT attention. Ask: Determine if this is an initial or follow-up visit for this problem.; if follow-up v</td></tr><tr><td>2</td><td>0.0313</td><td>p6</td><td>graph</td><td>SEVERE PNEUMONIA OR VERY SEVERE DISEASE</td><td>✓</td><td>✓</td><td class='text-cell'>[THEN ASK ABOUT MAIN SYMPTOMS:] Symptom: Does the child have cough or difficult breathing? Routing condition: Classify COUGH or DIFFICULT BREATHING. Ask: For how long?. Look/listen/feel: Count the breaths in one minute.;</td></tr><tr><td>3</td><td>0.0313</td><td>p15</td><td>table</td><td>—</td><td>✓</td><td>✓</td><td class='text-cell'>[WHO PAEDIATRIC STAGING FOR HIV INFECTION] This is used for monitoring children during follow up to determine clinical response to ARV treatment. / Determine the clinical stage by assessing the child&#x27;s signs and symptoms</td></tr><tr><td>4</td><td>0.0302</td><td>p7</td><td>graph</td><td>SEVERE PERSISTENT DIARRHOEA</td><td>✓</td><td>✓</td><td class='text-cell'>Symptom: Does the child have diarrhoea? Routing condition: and if diarrhoea 14 days or more. Ask: For how long?; Is there blood in the stool?. Look/listen/feel: Look at the child&#x27;s general condition. Is the child:; Letha</td></tr><tr><td>5</td><td>0.0301</td><td>p10</td><td>graph</td><td>COMPLICATED SEVERE ACUTE MALNUTRITION</td><td>✓</td><td>✓</td><td class='text-cell'>[THEN CHECK FOR ACUTE MALNUTRITION] Symptom: CHECK FOR ACUTE MALNUTRITION Routing condition: Classify NUTRITIONAL STATUS. Look/listen/feel: Look for signs of acute malnutrition; Look for oedema of both feet.; Determine W</td></tr></tbody>
+  </table>
+</div>
+
+<div class="question-card hit-card">
+  <div class="q-header">
+    <span class="q-num">Q4</span>
+    <span class="badge hit">HIT</span>
+    <span class="q-topic">Cough / Difficult Breathing</span>
+    <span class="q-page">Page 6</span>
+  </div>
+  <div class="q-text">A 9-month-old is calm but has stridor at rest. What is the IMCI classification and what should be done?</div>
+  <div class="q-meta">
+    <b>Expected:</b> p6 |
+    SEVERE PNEUMONIA OR VERY SEVERE DISEASE &nbsp;·&nbsp;
+    <em>Stridor in calm child → SEVERE PNEUMONIA OR VERY SEVERE DISEASE → refer urgently</em>
+  </div>
+  <table class="result-table">
+    <thead><tr><th>Rank</th><th>RRF</th><th>Page</th><th>Type</th>
+    <th>Classification</th><th>Vec</th><th>BM25</th><th>Retrieved Text (220 chars)</th></tr></thead>
+    <tbody><tr class="expected-row"><td>1</td><td>0.0320</td><td>p6</td><td>graph</td><td>SEVERE PNEUMONIA OR VERY SEVERE DISEASE</td><td>✓</td><td>✓</td><td class='text-cell'>[THEN ASK ABOUT MAIN SYMPTOMS:] Symptom: Does the child have cough or difficult breathing? Routing condition: Classify COUGH or DIFFICULT BREATHING. Ask: For how long?. Look/listen/feel: Count the breaths in one minute.;</td></tr><tr><td>2</td><td>0.0310</td><td>p6</td><td>graph</td><td>PNEUMONIA</td><td>✓</td><td>✓</td><td class='text-cell'>[THEN ASK ABOUT MAIN SYMPTOMS:] Symptom: Does the child have cough or difficult breathing? Routing condition: Classify COUGH or DIFFICULT BREATHING. Ask: For how long?. Look/listen/feel: Count the breaths in one minute.;</td></tr><tr><td>3</td><td>0.0310</td><td>p5</td><td>graph</td><td>VERY SEVERE DISEASE</td><td>✓</td><td>✓</td><td class='text-cell'>[SICK CHILD AGE 2 MONTHS UP TO 5 YEARS] Symptom: ASK THE MOTHER WHAT THE CHILD&#x27;S PROBLEMS ARE Routing condition: URGENT attention. Ask: Determine if this is an initial or follow-up visit for this problem.; if follow-up v</td></tr><tr><td>4</td><td>0.0301</td><td>p13</td><td>table</td><td>—</td><td>✓</td><td>✓</td><td class='text-cell'>[THEN CHECK THE CHILD&#x27;S IMMUNIZATION, VITAMIN A AND DEWORMING STATUS] IMMUNIZATION SCHEDULE:. AGE 9 months: VACCINE: Measles ** (** Second dose of measles vaccine may be given at any opportunistic moment during periodic </td></tr><tr><td>5</td><td>0.0300</td><td>p15</td><td>table</td><td>—</td><td>✓</td><td>✓</td><td class='text-cell'>[WHO PAEDIATRIC STAGING FOR HIV INFECTION] This is used for monitoring children during follow up to determine clinical response to ARV treatment. / Determine the clinical stage by assessing the child&#x27;s signs and symptoms</td></tr></tbody>
+  </table>
+</div>
+
+<div class="question-card hit-card">
+  <div class="q-header">
+    <span class="q-num">Q5</span>
+    <span class="badge hit">HIT</span>
+    <span class="q-topic">Cough / Difficult Breathing</span>
+    <span class="q-page">Page 6</span>
+  </div>
+  <div class="q-text">A 2-year-old has chest indrawing and fast breathing. What antibiotic should be given and for how long?</div>
+  <div class="q-meta">
+    <b>Expected:</b> p6 |
+    PNEUMONIA &nbsp;·&nbsp;
+    <em>Chest indrawing → PNEUMONIA → oral amoxicillin 5 days</em>
+  </div>
+  <table class="result-table">
+    <thead><tr><th>Rank</th><th>RRF</th><th>Page</th><th>Type</th>
+    <th>Classification</th><th>Vec</th><th>BM25</th><th>Retrieved Text (220 chars)</th></tr></thead>
+    <tbody><tr class="expected-row"><td>1</td><td>0.0333</td><td>p6</td><td>graph</td><td>PNEUMONIA</td><td>✓</td><td>✓</td><td class='text-cell'>[THEN ASK ABOUT MAIN SYMPTOMS:] Symptom: Does the child have cough or difficult breathing? Routing condition: Classify COUGH or DIFFICULT BREATHING. Ask: For how long?. Look/listen/feel: Count the breaths in one minute.;</td></tr><tr><td>2</td><td>0.0325</td><td>p6</td><td>graph</td><td>COUGH OR COLD</td><td>✓</td><td>✓</td><td class='text-cell'>[THEN ASK ABOUT MAIN SYMPTOMS:] Symptom: Does the child have cough or difficult breathing? Routing condition: Classify COUGH or DIFFICULT BREATHING. Ask: For how long?. Look/listen/feel: Count the breaths in one minute.;</td></tr><tr><td>3</td><td>0.0325</td><td>p6</td><td>graph</td><td>SEVERE PNEUMONIA OR VERY SEVERE DISEASE</td><td>✓</td><td>✓</td><td class='text-cell'>[THEN ASK ABOUT MAIN SYMPTOMS:] Symptom: Does the child have cough or difficult breathing? Routing condition: Classify COUGH or DIFFICULT BREATHING. Ask: For how long?. Look/listen/feel: Count the breaths in one minute.;</td></tr><tr><td>4</td><td>0.0305</td><td>p17</td><td>text</td><td>—</td><td>✓</td><td>✓</td><td class='text-cell'>USE OF A SPACER*
+A spacer is a way of delivering the bronchodilator drugs effectively into the lungs. No child under 5 years should be given an inhaler without a spacer. A spacer works as well as a nebuliser if correctly</td></tr><tr><td>5</td><td>0.0290</td><td>p10</td><td>graph</td><td>UNCOMPLICATED SEVERE ACUTE MALNUTRITION</td><td>✓</td><td>✓</td><td class='text-cell'>[THEN CHECK FOR ACUTE MALNUTRITION] Symptom: CHECK FOR ACUTE MALNUTRITION Routing condition: Classify NUTRITIONAL STATUS. Look/listen/feel: Look for signs of acute malnutrition; Look for oedema of both feet.; Determine W</td></tr></tbody>
+  </table>
+</div>
+
+<div class="question-card hit-card">
+  <div class="q-header">
+    <span class="q-num">Q6</span>
+    <span class="badge hit">HIT</span>
+    <span class="q-topic">Cough / Difficult Breathing</span>
+    <span class="q-page">Page 6</span>
+  </div>
+  <div class="q-text">What is the fast breathing threshold in breaths per minute used to classify pneumonia in a 14-month-old child?</div>
+  <div class="q-meta">
+    <b>Expected:</b> p6 |
+    <em>any chunk on page</em> &nbsp;·&nbsp;
+    <em>12m–5y: ≥40 breaths/min = fast breathing</em>
+  </div>
+  <table class="result-table">
+    <thead><tr><th>Rank</th><th>RRF</th><th>Page</th><th>Type</th>
+    <th>Classification</th><th>Vec</th><th>BM25</th><th>Retrieved Text (220 chars)</th></tr></thead>
+    <tbody><tr class="expected-row"><td>1</td><td>0.0333</td><td>p6</td><td>graph</td><td>PNEUMONIA</td><td>✓</td><td>✓</td><td class='text-cell'>[THEN ASK ABOUT MAIN SYMPTOMS:] Symptom: Does the child have cough or difficult breathing? Routing condition: Classify COUGH or DIFFICULT BREATHING. Ask: For how long?. Look/listen/feel: Count the breaths in one minute.;</td></tr><tr class="expected-row"><td>2</td><td>0.0328</td><td>p6</td><td>graph</td><td>SEVERE PNEUMONIA OR VERY SEVERE DISEASE</td><td>✓</td><td>✓</td><td class='text-cell'>[THEN ASK ABOUT MAIN SYMPTOMS:] Symptom: Does the child have cough or difficult breathing? Routing condition: Classify COUGH or DIFFICULT BREATHING. Ask: For how long?. Look/listen/feel: Count the breaths in one minute.;</td></tr><tr class="expected-row"><td>3</td><td>0.0323</td><td>p6</td><td>graph</td><td>COUGH OR COLD</td><td>✓</td><td>✓</td><td class='text-cell'>[THEN ASK ABOUT MAIN SYMPTOMS:] Symptom: Does the child have cough or difficult breathing? Routing condition: Classify COUGH or DIFFICULT BREATHING. Ask: For how long?. Look/listen/feel: Count the breaths in one minute.;</td></tr><tr><td>4</td><td>0.0315</td><td>p15</td><td>table</td><td>—</td><td>✓</td><td>✓</td><td class='text-cell'>[WHO PAEDIATRIC STAGING FOR HIV INFECTION] . For Symptoms/Signs = Symptoms/Signs, when Stage 3 Moderate Disease: • Oral thrush (outside neonatal period). / • Oral hairy leukoplakia. / • Unexplained and unresponsive to st</td></tr><tr><td>5</td><td>0.0303</td><td>p17</td><td>text</td><td>—</td><td>✓</td><td>✓</td><td class='text-cell'>USE OF A SPACER*
+A spacer is a way of delivering the bronchodilator drugs effectively into the lungs. No child under 5 years should be given an inhaler without a spacer. A spacer works as well as a nebuliser if correctly</td></tr></tbody>
+  </table>
+</div>
+
+<div class="question-card hit-card">
+  <div class="q-header">
+    <span class="q-num">Q7</span>
+    <span class="badge hit">HIT</span>
+    <span class="q-topic">Cough / Difficult Breathing</span>
+    <span class="q-page">Page 6</span>
+  </div>
+  <div class="q-text">A child has cough but no chest indrawing and no fast breathing. What is the correct IMCI classification and management?</div>
+  <div class="q-meta">
+    <b>Expected:</b> p6 |
+    COUGH OR COLD &nbsp;·&nbsp;
+    <em>No danger signs → COUGH OR COLD → safe remedy, follow-up 5 days</em>
+  </div>
+  <table class="result-table">
+    <thead><tr><th>Rank</th><th>RRF</th><th>Page</th><th>Type</th>
+    <th>Classification</th><th>Vec</th><th>BM25</th><th>Retrieved Text (220 chars)</th></tr></thead>
+    <tbody><tr><td>1</td><td>0.0331</td><td>p6</td><td>graph</td><td>PNEUMONIA</td><td>✓</td><td>✓</td><td class='text-cell'>[THEN ASK ABOUT MAIN SYMPTOMS:] Symptom: Does the child have cough or difficult breathing? Routing condition: Classify COUGH or DIFFICULT BREATHING. Ask: For how long?. Look/listen/feel: Count the breaths in one minute.;</td></tr><tr><td>2</td><td>0.0328</td><td>p6</td><td>graph</td><td>SEVERE PNEUMONIA OR VERY SEVERE DISEASE</td><td>✓</td><td>✓</td><td class='text-cell'>[THEN ASK ABOUT MAIN SYMPTOMS:] Symptom: Does the child have cough or difficult breathing? Routing condition: Classify COUGH or DIFFICULT BREATHING. Ask: For how long?. Look/listen/feel: Count the breaths in one minute.;</td></tr><tr class="expected-row"><td>3</td><td>0.0325</td><td>p6</td><td>graph</td><td>COUGH OR COLD</td><td>✓</td><td>✓</td><td class='text-cell'>[THEN ASK ABOUT MAIN SYMPTOMS:] Symptom: Does the child have cough or difficult breathing? Routing condition: Classify COUGH or DIFFICULT BREATHING. Ask: For how long?. Look/listen/feel: Count the breaths in one minute.;</td></tr><tr><td>4</td><td>0.0297</td><td>p5</td><td>graph</td><td>VERY SEVERE DISEASE</td><td>✓</td><td>✓</td><td class='text-cell'>[SICK CHILD AGE 2 MONTHS UP TO 5 YEARS] Symptom: ASK THE MOTHER WHAT THE CHILD&#x27;S PROBLEMS ARE Routing condition: URGENT attention. Ask: Determine if this is an initial or follow-up visit for this problem.; if follow-up v</td></tr><tr><td>5</td><td>0.0296</td><td>p15</td><td>table</td><td>—</td><td>✓</td><td>✓</td><td class='text-cell'>[WHO PAEDIATRIC STAGING FOR HIV INFECTION] This is used for monitoring children during follow up to determine clinical response to ARV treatment. / Determine the clinical stage by assessing the child&#x27;s signs and symptoms</td></tr></tbody>
+  </table>
+</div>
+
+<div class="question-card hit-card">
+  <div class="q-header">
+    <span class="q-num">Q8</span>
+    <span class="badge hit">HIT</span>
+    <span class="q-topic">Cough / Difficult Breathing</span>
+    <span class="q-page">Page 6</span>
+  </div>
+  <div class="q-text">When should a rapid-acting bronchodilator trial be given before classifying a child who is wheezing?</div>
+  <div class="q-meta">
+    <b>Expected:</b> p6 |
+    <em>any chunk on page</em> &nbsp;·&nbsp;
+    <em>Wheezing + fast breathing/chest indrawing → try bronchodilator up to 3 times before classifying</em>
+  </div>
+  <table class="result-table">
+    <thead><tr><th>Rank</th><th>RRF</th><th>Page</th><th>Type</th>
+    <th>Classification</th><th>Vec</th><th>BM25</th><th>Retrieved Text (220 chars)</th></tr></thead>
+    <tbody><tr class="expected-row"><td>1</td><td>0.0333</td><td>p6</td><td>graph</td><td>COUGH OR COLD</td><td>✓</td><td>✓</td><td class='text-cell'>[THEN ASK ABOUT MAIN SYMPTOMS:] Symptom: Does the child have cough or difficult breathing? Routing condition: Classify COUGH or DIFFICULT BREATHING. Ask: For how long?. Look/listen/feel: Count the breaths in one minute.;</td></tr><tr class="expected-row"><td>2</td><td>0.0328</td><td>p6</td><td>graph</td><td>PNEUMONIA</td><td>✓</td><td>✓</td><td class='text-cell'>[THEN ASK ABOUT MAIN SYMPTOMS:] Symptom: Does the child have cough or difficult breathing? Routing condition: Classify COUGH or DIFFICULT BREATHING. Ask: For how long?. Look/listen/feel: Count the breaths in one minute.;</td></tr><tr class="expected-row"><td>3</td><td>0.0320</td><td>p6</td><td>graph</td><td>SEVERE PNEUMONIA OR VERY SEVERE DISEASE</td><td>✓</td><td>✓</td><td class='text-cell'>[THEN ASK ABOUT MAIN SYMPTOMS:] Symptom: Does the child have cough or difficult breathing? Routing condition: Classify COUGH or DIFFICULT BREATHING. Ask: For how long?. Look/listen/feel: Count the breaths in one minute.;</td></tr><tr><td>4</td><td>0.0315</td><td>p17</td><td>text</td><td>—</td><td>✓</td><td>✓</td><td class='text-cell'>USE OF A SPACER*
+A spacer is a way of delivering the bronchodilator drugs effectively into the lungs. No child under 5 years should be given an inhaler without a spacer. A spacer works as well as a nebuliser if correctly</td></tr><tr><td>5</td><td>0.0306</td><td>p17</td><td>text</td><td>—</td><td>✓</td><td>✓</td><td class='text-cell'>Give Inhaled Salbutamol for Wheezing
+</td></tr></tbody>
+  </table>
+</div>
+
+<div class="question-card hit-card">
+  <div class="q-header">
+    <span class="q-num">Q9</span>
+    <span class="badge hit">HIT</span>
+    <span class="q-topic">Diarrhoea / Dehydration</span>
+    <span class="q-page">Page 7</span>
+  </div>
+  <div class="q-text">A child is lethargic, has sunken eyes, cannot drink, and the skin pinch returns very slowly. What is the dehydration classification?</div>
+  <div class="q-meta">
+    <b>Expected:</b> p7 |
+    SEVERE DEHYDRATION &nbsp;·&nbsp;
+    <em>2+ severe signs → SEVERE DEHYDRATION → Plan C or urgent referral</em>
+  </div>
+  <table class="result-table">
+    <thead><tr><th>Rank</th><th>RRF</th><th>Page</th><th>Type</th>
+    <th>Classification</th><th>Vec</th><th>BM25</th><th>Retrieved Text (220 chars)</th></tr></thead>
+    <tbody><tr class="expected-row"><td>1</td><td>0.0333</td><td>p7</td><td>graph</td><td>SEVERE DEHYDRATION</td><td>✓</td><td>✓</td><td class='text-cell'>Symptom: Does the child have diarrhoea? Routing condition: for DEHYDRATION. Ask: For how long?; Is there blood in the stool?. Look/listen/feel: Look at the child&#x27;s general condition. Is the child:; Lethargic or unconscio</td></tr><tr><td>2</td><td>0.0328</td><td>p7</td><td>graph</td><td>NO DEHYDRATION</td><td>✓</td><td>✓</td><td class='text-cell'>Symptom: Does the child have diarrhoea? Routing condition: for DEHYDRATION. Ask: For how long?; Is there blood in the stool?. Look/listen/feel: Look at the child&#x27;s general condition. Is the child:; Lethargic or unconscio</td></tr><tr><td>3</td><td>0.0323</td><td>p7</td><td>graph</td><td>SOME DEHYDRATION</td><td>✓</td><td>✓</td><td class='text-cell'>Symptom: Does the child have diarrhoea? Routing condition: for DEHYDRATION. Ask: For how long?; Is there blood in the stool?. Look/listen/feel: Look at the child&#x27;s general condition. Is the child:; Lethargic or unconscio</td></tr><tr><td>4</td><td>0.0305</td><td>p5</td><td>graph</td><td>VERY SEVERE DISEASE</td><td>✓</td><td>✓</td><td class='text-cell'>[SICK CHILD AGE 2 MONTHS UP TO 5 YEARS] Symptom: ASK THE MOTHER WHAT THE CHILD&#x27;S PROBLEMS ARE Routing condition: URGENT attention. Ask: Determine if this is an initial or follow-up visit for this problem.; if follow-up v</td></tr><tr><td>5</td><td>0.0298</td><td>p7</td><td>graph</td><td>SEVERE PERSISTENT DIARRHOEA</td><td>✓</td><td>✓</td><td class='text-cell'>Symptom: Does the child have diarrhoea? Routing condition: and if diarrhoea 14 days or more. Ask: For how long?; Is there blood in the stool?. Look/listen/feel: Look at the child&#x27;s general condition. Is the child:; Letha</td></tr></tbody>
+  </table>
+</div>
+
+<div class="question-card hit-card">
+  <div class="q-header">
+    <span class="q-num">Q10</span>
+    <span class="badge hit">HIT</span>
+    <span class="q-topic">Diarrhoea / Dehydration</span>
+    <span class="q-page">Page 7</span>
+  </div>
+  <div class="q-text">A child with diarrhoea is restless and irritable, has sunken eyes, and is drinking eagerly. What dehydration treatment plan applies?</div>
+  <div class="q-meta">
+    <b>Expected:</b> p7 |
+    SOME DEHYDRATION &nbsp;·&nbsp;
+    <em>2+ moderate signs → SOME DEHYDRATION → Plan B</em>
+  </div>
+  <table class="result-table">
+    <thead><tr><th>Rank</th><th>RRF</th><th>Page</th><th>Type</th>
+    <th>Classification</th><th>Vec</th><th>BM25</th><th>Retrieved Text (220 chars)</th></tr></thead>
+    <tbody><tr class="expected-row"><td>1</td><td>0.0333</td><td>p7</td><td>graph</td><td>SOME DEHYDRATION</td><td>✓</td><td>✓</td><td class='text-cell'>Symptom: Does the child have diarrhoea? Routing condition: for DEHYDRATION. Ask: For how long?; Is there blood in the stool?. Look/listen/feel: Look at the child&#x27;s general condition. Is the child:; Lethargic or unconscio</td></tr><tr><td>2</td><td>0.0325</td><td>p7</td><td>graph</td><td>NO DEHYDRATION</td><td>✓</td><td>✓</td><td class='text-cell'>Symptom: Does the child have diarrhoea? Routing condition: for DEHYDRATION. Ask: For how long?; Is there blood in the stool?. Look/listen/feel: Look at the child&#x27;s general condition. Is the child:; Lethargic or unconscio</td></tr><tr><td>3</td><td>0.0323</td><td>p7</td><td>graph</td><td>SEVERE DEHYDRATION</td><td>✓</td><td>✓</td><td class='text-cell'>Symptom: Does the child have diarrhoea? Routing condition: for DEHYDRATION. Ask: For how long?; Is there blood in the stool?. Look/listen/feel: Look at the child&#x27;s general condition. Is the child:; Lethargic or unconscio</td></tr><tr><td>4</td><td>0.0320</td><td>p7</td><td>graph</td><td>SEVERE PERSISTENT DIARRHOEA</td><td>✓</td><td>✓</td><td class='text-cell'>Symptom: Does the child have diarrhoea? Routing condition: and if diarrhoea 14 days or more. Ask: For how long?; Is there blood in the stool?. Look/listen/feel: Look at the child&#x27;s general condition. Is the child:; Letha</td></tr><tr><td>5</td><td>0.0312</td><td>p7</td><td>graph</td><td>PERSISTENT DIARRHOEA</td><td>✓</td><td>✓</td><td class='text-cell'>Symptom: Does the child have diarrhoea? Routing condition: and if diarrhoea 14 days or more. Ask: For how long?; Is there blood in the stool?. Look/listen/feel: Look at the child&#x27;s general condition. Is the child:; Letha</td></tr></tbody>
+  </table>
+</div>
+
+<div class="question-card hit-card">
+  <div class="q-header">
+    <span class="q-num">Q11</span>
+    <span class="badge hit">HIT</span>
+    <span class="q-topic">Diarrhoea / Dehydration</span>
+    <span class="q-page">Page 7</span>
+  </div>
+  <div class="q-text">A child has had diarrhoea for 16 days with no signs of dehydration. What is the IMCI classification and treatment?</div>
+  <div class="q-meta">
+    <b>Expected:</b> p7 |
+    PERSISTENT DIARRHOEA &nbsp;·&nbsp;
+    <em>14+ days, no dehydration → PERSISTENT DIARRHOEA → multivitamins + zinc 14 days</em>
+  </div>
+  <table class="result-table">
+    <thead><tr><th>Rank</th><th>RRF</th><th>Page</th><th>Type</th>
+    <th>Classification</th><th>Vec</th><th>BM25</th><th>Retrieved Text (220 chars)</th></tr></thead>
+    <tbody><tr><td>1</td><td>0.0331</td><td>p7</td><td>graph</td><td>SEVERE DEHYDRATION</td><td>✓</td><td>✓</td><td class='text-cell'>Symptom: Does the child have diarrhoea? Routing condition: for DEHYDRATION. Ask: For how long?; Is there blood in the stool?. Look/listen/feel: Look at the child&#x27;s general condition. Is the child:; Lethargic or unconscio</td></tr><tr><td>2</td><td>0.0331</td><td>p7</td><td>graph</td><td>SOME DEHYDRATION</td><td>✓</td><td>✓</td><td class='text-cell'>Symptom: Does the child have diarrhoea? Routing condition: for DEHYDRATION. Ask: For how long?; Is there blood in the stool?. Look/listen/feel: Look at the child&#x27;s general condition. Is the child:; Lethargic or unconscio</td></tr><tr><td>3</td><td>0.0320</td><td>p7</td><td>graph</td><td>SEVERE PERSISTENT DIARRHOEA</td><td>✓</td><td>✓</td><td class='text-cell'>Symptom: Does the child have diarrhoea? Routing condition: and if diarrhoea 14 days or more. Ask: For how long?; Is there blood in the stool?. Look/listen/feel: Look at the child&#x27;s general condition. Is the child:; Letha</td></tr><tr><td>4</td><td>0.0318</td><td>p7</td><td>graph</td><td>NO DEHYDRATION</td><td>✓</td><td>✓</td><td class='text-cell'>Symptom: Does the child have diarrhoea? Routing condition: for DEHYDRATION. Ask: For how long?; Is there blood in the stool?. Look/listen/feel: Look at the child&#x27;s general condition. Is the child:; Lethargic or unconscio</td></tr><tr class="expected-row"><td>5</td><td>0.0315</td><td>p7</td><td>graph</td><td>PERSISTENT DIARRHOEA</td><td>✓</td><td>✓</td><td class='text-cell'>Symptom: Does the child have diarrhoea? Routing condition: and if diarrhoea 14 days or more. Ask: For how long?; Is there blood in the stool?. Look/listen/feel: Look at the child&#x27;s general condition. Is the child:; Letha</td></tr></tbody>
+  </table>
+</div>
+
+<div class="question-card hit-card">
+  <div class="q-header">
+    <span class="q-num">Q12</span>
+    <span class="badge hit">HIT</span>
+    <span class="q-topic">Diarrhoea / Dehydration</span>
+    <span class="q-page">Page 7</span>
+  </div>
+  <div class="q-text">A child has blood in the stool. What antibiotic should be given and for how long?</div>
+  <div class="q-meta">
+    <b>Expected:</b> p7 |
+    DYSENTERY &nbsp;·&nbsp;
+    <em>Blood in stool → DYSENTERY → ciprofloxacin 3 days</em>
+  </div>
+  <table class="result-table">
+    <thead><tr><th>Rank</th><th>RRF</th><th>Page</th><th>Type</th>
+    <th>Classification</th><th>Vec</th><th>BM25</th><th>Retrieved Text (220 chars)</th></tr></thead>
+    <tbody><tr class="expected-row"><td>1</td><td>0.0331</td><td>p7</td><td>graph</td><td>DYSENTERY</td><td>✓</td><td>✓</td><td class='text-cell'>Symptom: Does the child have diarrhoea? Routing condition: and if blood in stool. Ask: For how long?; Is there blood in the stool?. Look/listen/feel: Look at the child&#x27;s general condition. Is the child:; Lethargic or unc</td></tr><tr><td>2</td><td>0.0308</td><td>p7</td><td>graph</td><td>PERSISTENT DIARRHOEA</td><td>✓</td><td>✓</td><td class='text-cell'>Symptom: Does the child have diarrhoea? Routing condition: and if diarrhoea 14 days or more. Ask: For how long?; Is there blood in the stool?. Look/listen/feel: Look at the child&#x27;s general condition. Is the child:; Letha</td></tr><tr><td>3</td><td>0.0303</td><td>p13</td><td>table</td><td>—</td><td>✓</td><td>✓</td><td class='text-cell'>[THEN CHECK THE CHILD&#x27;S IMMUNIZATION, VITAMIN A AND DEWORMING STATUS] MAKE SURE CHILD WITH ANY GENERAL DANGER SIGN IS REFERRED after first dose of an appropriate antibiotic and other urgent treatments. Treat all children</td></tr><tr><td>4</td><td>0.0290</td><td>p8</td><td>graph</td><td>VERY SEVERE FEBRILE DISEASE</td><td>✓</td><td>✓</td><td class='text-cell'>[Does the child have fever?] Symptom: Does the child have fever? (by history or feels hot or temperature 37.5°C* or above) Routing condition: No Malaria Risk and No Travel to Malaria Risk Area. Ask: If yes:; Decide Malar</td></tr><tr><td>5</td><td>0.0288</td><td>p7</td><td>graph</td><td>SEVERE DEHYDRATION</td><td>✓</td><td>✓</td><td class='text-cell'>Symptom: Does the child have diarrhoea? Routing condition: for DEHYDRATION. Ask: For how long?; Is there blood in the stool?. Look/listen/feel: Look at the child&#x27;s general condition. Is the child:; Lethargic or unconscio</td></tr></tbody>
+  </table>
+</div>
+
+<div class="question-card hit-card">
+  <div class="q-header">
+    <span class="q-num">Q13</span>
+    <span class="badge hit">HIT</span>
+    <span class="q-topic">Diarrhoea / Dehydration</span>
+    <span class="q-page">Page 7</span>
+  </div>
+  <div class="q-text">A child has had diarrhoea for more than 2 weeks and shows signs of dehydration. Should they be referred to hospital?</div>
+  <div class="q-meta">
+    <b>Expected:</b> p7 |
+    SEVERE PERSISTENT DIARRHOEA &nbsp;·&nbsp;
+    <em>14+ days + dehydration present → SEVERE PERSISTENT DIARRHOEA → refer urgently</em>
+  </div>
+  <table class="result-table">
+    <thead><tr><th>Rank</th><th>RRF</th><th>Page</th><th>Type</th>
+    <th>Classification</th><th>Vec</th><th>BM25</th><th>Retrieved Text (220 chars)</th></tr></thead>
+    <tbody><tr><td>1</td><td>0.0331</td><td>p7</td><td>graph</td><td>SEVERE DEHYDRATION</td><td>✓</td><td>✓</td><td class='text-cell'>Symptom: Does the child have diarrhoea? Routing condition: for DEHYDRATION. Ask: For how long?; Is there blood in the stool?. Look/listen/feel: Look at the child&#x27;s general condition. Is the child:; Lethargic or unconscio</td></tr><tr class="expected-row"><td>2</td><td>0.0328</td><td>p7</td><td>graph</td><td>SEVERE PERSISTENT DIARRHOEA</td><td>✓</td><td>✓</td><td class='text-cell'>Symptom: Does the child have diarrhoea? Routing condition: and if diarrhoea 14 days or more. Ask: For how long?; Is there blood in the stool?. Look/listen/feel: Look at the child&#x27;s general condition. Is the child:; Letha</td></tr><tr><td>3</td><td>0.0325</td><td>p7</td><td>graph</td><td>SOME DEHYDRATION</td><td>✓</td><td>✓</td><td class='text-cell'>Symptom: Does the child have diarrhoea? Routing condition: for DEHYDRATION. Ask: For how long?; Is there blood in the stool?. Look/listen/feel: Look at the child&#x27;s general condition. Is the child:; Lethargic or unconscio</td></tr><tr><td>4</td><td>0.0310</td><td>p7</td><td>graph</td><td>PERSISTENT DIARRHOEA</td><td>✓</td><td>✓</td><td class='text-cell'>Symptom: Does the child have diarrhoea? Routing condition: and if diarrhoea 14 days or more. Ask: For how long?; Is there blood in the stool?. Look/listen/feel: Look at the child&#x27;s general condition. Is the child:; Letha</td></tr><tr><td>5</td><td>0.0306</td><td>p7</td><td>graph</td><td>NO DEHYDRATION</td><td>✓</td><td>✓</td><td class='text-cell'>Symptom: Does the child have diarrhoea? Routing condition: for DEHYDRATION. Ask: For how long?; Is there blood in the stool?. Look/listen/feel: Look at the child&#x27;s general condition. Is the child:; Lethargic or unconscio</td></tr></tbody>
+  </table>
+</div>
+
+<div class="question-card hit-card">
+  <div class="q-header">
+    <span class="q-num">Q14</span>
+    <span class="badge hit">HIT</span>
+    <span class="q-topic">Fever / Malaria</span>
+    <span class="q-page">Page 8</span>
+  </div>
+  <div class="q-text">A child with fever has a stiff neck. What is the IMCI classification and what treatments must be given?</div>
+  <div class="q-meta">
+    <b>Expected:</b> p8 |
+    VERY SEVERE FEBRILE DISEASE &nbsp;·&nbsp;
+    <em>Stiff neck or GDS → VERY SEVERE FEBRILE DISEASE → artesunate/quinine + antibiotic + refer</em>
+  </div>
+  <table class="result-table">
+    <thead><tr><th>Rank</th><th>RRF</th><th>Page</th><th>Type</th>
+    <th>Classification</th><th>Vec</th><th>BM25</th><th>Retrieved Text (220 chars)</th></tr></thead>
+    <tbody><tr class="expected-row"><td>1</td><td>0.0333</td><td>p8</td><td>graph</td><td>VERY SEVERE FEBRILE DISEASE</td><td>✓</td><td>✓</td><td class='text-cell'>[Does the child have fever?] Symptom: Does the child have fever? (by history or feels hot or temperature 37.5°C* or above) Routing condition: No Malaria Risk and No Travel to Malaria Risk Area. Ask: If yes:; Decide Malar</td></tr><tr class="expected-row"><td>2</td><td>0.0328</td><td>p8</td><td>graph</td><td>VERY SEVERE FEBRILE DISEASE</td><td>✓</td><td>✓</td><td class='text-cell'>[Does the child have fever?] Symptom: Does the child have fever? (by history or feels hot or temperature 37.5°C* or above) Routing condition: High or Low Malaria Risk. Ask: If yes:; Decide Malaria Risk: high or low; Then</td></tr><tr><td>3</td><td>0.0320</td><td>p8</td><td>graph</td><td>FEVER</td><td>✓</td><td>✓</td><td class='text-cell'>[Does the child have fever?] Symptom: Does the child have fever? (by history or feels hot or temperature 37.5°C* or above) Routing condition: No Malaria Risk and No Travel to Malaria Risk Area. Ask: If yes:; Decide Malar</td></tr><tr><td>4</td><td>0.0298</td><td>p8</td><td>graph</td><td>MALARIA</td><td>✓</td><td>✓</td><td class='text-cell'>[Does the child have fever?] Symptom: Does the child have fever? (by history or feels hot or temperature 37.5°C* or above) Routing condition: High or Low Malaria Risk. Ask: If yes:; Decide Malaria Risk: high or low; Then</td></tr><tr><td>5</td><td>0.0297</td><td>p8</td><td>graph</td><td>FEVER: NO MALARIA</td><td>✓</td><td>✓</td><td class='text-cell'>[Does the child have fever?] Symptom: Does the child have fever? (by history or feels hot or temperature 37.5°C* or above) Routing condition: High or Low Malaria Risk. Ask: If yes:; Decide Malaria Risk: high or low; Then</td></tr></tbody>
+  </table>
+</div>
+
+<div class="question-card hit-card">
+  <div class="q-header">
+    <span class="q-num">Q15</span>
+    <span class="badge hit">HIT</span>
+    <span class="q-topic">Fever / Malaria</span>
+    <span class="q-page">Page 8</span>
+  </div>
+  <div class="q-text">A child has fever and a positive malaria rapid diagnostic test. What is the first-line oral treatment?</div>
+  <div class="q-meta">
+    <b>Expected:</b> p8 |
+    MALARIA &nbsp;·&nbsp;
+    <em>Positive malaria test → MALARIA → recommended first-line oral antimalarial</em>
+  </div>
+  <table class="result-table">
+    <thead><tr><th>Rank</th><th>RRF</th><th>Page</th><th>Type</th>
+    <th>Classification</th><th>Vec</th><th>BM25</th><th>Retrieved Text (220 chars)</th></tr></thead>
+    <tbody><tr class="expected-row"><td>1</td><td>0.0331</td><td>p8</td><td>graph</td><td>MALARIA</td><td>✓</td><td>✓</td><td class='text-cell'>[Does the child have fever?] Symptom: Does the child have fever? (by history or feels hot or temperature 37.5°C* or above) Routing condition: High or Low Malaria Risk. Ask: If yes:; Decide Malaria Risk: high or low; Then</td></tr><tr><td>2</td><td>0.0323</td><td>p8</td><td>graph</td><td>VERY SEVERE FEBRILE DISEASE</td><td>✓</td><td>✓</td><td class='text-cell'>[Does the child have fever?] Symptom: Does the child have fever? (by history or feels hot or temperature 37.5°C* or above) Routing condition: High or Low Malaria Risk. Ask: If yes:; Decide Malaria Risk: high or low; Then</td></tr><tr><td>3</td><td>0.0320</td><td>p8</td><td>graph</td><td>VERY SEVERE FEBRILE DISEASE</td><td>✓</td><td>✓</td><td class='text-cell'>[Does the child have fever?] Symptom: Does the child have fever? (by history or feels hot or temperature 37.5°C* or above) Routing condition: No Malaria Risk and No Travel to Malaria Risk Area. Ask: If yes:; Decide Malar</td></tr><tr><td>4</td><td>0.0310</td><td>p8</td><td>graph</td><td>FEVER</td><td>✓</td><td>✓</td><td class='text-cell'>[Does the child have fever?] Symptom: Does the child have fever? (by history or feels hot or temperature 37.5°C* or above) Routing condition: No Malaria Risk and No Travel to Malaria Risk Area. Ask: If yes:; Decide Malar</td></tr><tr><td>5</td><td>0.0310</td><td>p8</td><td>graph</td><td>FEVER: NO MALARIA</td><td>✓</td><td>✓</td><td class='text-cell'>[Does the child have fever?] Symptom: Does the child have fever? (by history or feels hot or temperature 37.5°C* or above) Routing condition: High or Low Malaria Risk. Ask: If yes:; Decide Malaria Risk: high or low; Then</td></tr></tbody>
+  </table>
+</div>
+
+<div class="question-card hit-card">
+  <div class="q-header">
+    <span class="q-num">Q16</span>
+    <span class="badge hit">HIT</span>
+    <span class="q-topic">Fever / Malaria</span>
+    <span class="q-page">Page 8</span>
+  </div>
+  <div class="q-text">What is the axillary temperature threshold in degrees Celsius that defines fever according to IMCI?</div>
+  <div class="q-meta">
+    <b>Expected:</b> p8 |
+    <em>any chunk on page</em> &nbsp;·&nbsp;
+    <em>Fever threshold: axillary 37.5°C or above</em>
+  </div>
+  <table class="result-table">
+    <thead><tr><th>Rank</th><th>RRF</th><th>Page</th><th>Type</th>
+    <th>Classification</th><th>Vec</th><th>BM25</th><th>Retrieved Text (220 chars)</th></tr></thead>
+    <tbody><tr class="expected-row"><td>1</td><td>0.0320</td><td>p8</td><td>graph</td><td>FEVER: NO MALARIA</td><td>✓</td><td>✓</td><td class='text-cell'>[Does the child have fever?] Symptom: Does the child have fever? (by history or feels hot or temperature 37.5°C* or above) Routing condition: High or Low Malaria Risk. Ask: If yes:; Decide Malaria Risk: high or low; Then</td></tr><tr class="expected-row"><td>2</td><td>0.0320</td><td>p8</td><td>graph</td><td>VERY SEVERE FEBRILE DISEASE</td><td>✓</td><td>✓</td><td class='text-cell'>[Does the child have fever?] Symptom: Does the child have fever? (by history or feels hot or temperature 37.5°C* or above) Routing condition: High or Low Malaria Risk. Ask: If yes:; Decide Malaria Risk: high or low; Then</td></tr><tr class="expected-row"><td>3</td><td>0.0318</td><td>p8</td><td>graph</td><td>MEASLES</td><td>✓</td><td>✓</td><td class='text-cell'>[Does the child have fever?] Symptom: Does the child have fever? (by history or feels hot or temperature 37.5°C* or above) Routing condition: If MEASLES now or within last 3 months, Classify. Ask: If yes:; Decide Malaria</td></tr><tr class="expected-row"><td>4</td><td>0.0318</td><td>p8</td><td>graph</td><td>VERY SEVERE FEBRILE DISEASE</td><td>✓</td><td>✓</td><td class='text-cell'>[Does the child have fever?] Symptom: Does the child have fever? (by history or feels hot or temperature 37.5°C* or above) Routing condition: No Malaria Risk and No Travel to Malaria Risk Area. Ask: If yes:; Decide Malar</td></tr><tr class="expected-row"><td>5</td><td>0.0314</td><td>p8</td><td>graph</td><td>MALARIA</td><td>✓</td><td>✓</td><td class='text-cell'>[Does the child have fever?] Symptom: Does the child have fever? (by history or feels hot or temperature 37.5°C* or above) Routing condition: High or Low Malaria Risk. Ask: If yes:; Decide Malaria Risk: high or low; Then</td></tr></tbody>
+  </table>
+</div>
+
+<div class="question-card hit-card">
+  <div class="q-header">
+    <span class="q-num">Q17</span>
+    <span class="badge hit">HIT</span>
+    <span class="q-topic">Measles</span>
+    <span class="q-page">Page 8</span>
+  </div>
+  <div class="q-text">A child had measles 2 months ago and now presents with clouding of the cornea. What is the classification?</div>
+  <div class="q-meta">
+    <b>Expected:</b> p8 |
+    SEVERE COMPLICATED MEASLES*** &nbsp;·&nbsp;
+    <em>Clouding of cornea or deep mouth ulcers → SEVERE COMPLICATED MEASLES → refer urgently</em>
+  </div>
+  <table class="result-table">
+    <thead><tr><th>Rank</th><th>RRF</th><th>Page</th><th>Type</th>
+    <th>Classification</th><th>Vec</th><th>BM25</th><th>Retrieved Text (220 chars)</th></tr></thead>
+    <tbody><tr class="expected-row"><td>1</td><td>0.0333</td><td>p8</td><td>graph</td><td>SEVERE COMPLICATED MEASLES***</td><td>✓</td><td>✓</td><td class='text-cell'>[Does the child have fever?] Symptom: Does the child have fever? (by history or feels hot or temperature 37.5°C* or above) Routing condition: If MEASLES now or within last 3 months, Classify. Ask: If yes:; Decide Malaria</td></tr><tr><td>2</td><td>0.0320</td><td>p8</td><td>graph</td><td>MEASLES WITH EYE OR MOUTH COMPLICATIONS****</td><td>✓</td><td>✓</td><td class='text-cell'>[Does the child have fever?] Symptom: Does the child have fever? (by history or feels hot or temperature 37.5°C* or above) Routing condition: If MEASLES now or within last 3 months, Classify. Ask: If yes:; Decide Malaria</td></tr><tr><td>3</td><td>0.0320</td><td>p8</td><td>graph</td><td>MEASLES</td><td>✓</td><td>✓</td><td class='text-cell'>[Does the child have fever?] Symptom: Does the child have fever? (by history or feels hot or temperature 37.5°C* or above) Routing condition: If MEASLES now or within last 3 months, Classify. Ask: If yes:; Decide Malaria</td></tr><tr><td>4</td><td>0.0297</td><td>p13</td><td>table</td><td>—</td><td>✓</td><td>✓</td><td class='text-cell'>[THEN CHECK THE CHILD&#x27;S IMMUNIZATION, VITAMIN A AND DEWORMING STATUS] IMMUNIZATION SCHEDULE:. AGE 9 months: VACCINE: Measles ** (** Second dose of measles vaccine may be given at any opportunistic moment during periodic </td></tr><tr><td>5</td><td>0.0291</td><td>p15</td><td>table</td><td>—</td><td>✓</td><td>✓</td><td class='text-cell'>[WHO PAEDIATRIC STAGING FOR HIV INFECTION] This is used for monitoring children during follow up to determine clinical response to ARV treatment. / Determine the clinical stage by assessing the child&#x27;s signs and symptoms</td></tr></tbody>
+  </table>
+</div>
+
+<div class="question-card hit-card">
+  <div class="q-header">
+    <span class="q-num">Q18</span>
+    <span class="badge hit">HIT</span>
+    <span class="q-topic">Measles</span>
+    <span class="q-page">Page 8</span>
+  </div>
+  <div class="q-text">A child with measles has pus draining from the eye and mouth ulcers. What treatments should be given?</div>
+  <div class="q-meta">
+    <b>Expected:</b> p8 |
+    MEASLES WITH EYE OR MOUTH COMPLICATIONS**** &nbsp;·&nbsp;
+    <em>Pus from eye or mouth ulcers → Vitamin A + tetracycline ointment/gentian violet</em>
+  </div>
+  <table class="result-table">
+    <thead><tr><th>Rank</th><th>RRF</th><th>Page</th><th>Type</th>
+    <th>Classification</th><th>Vec</th><th>BM25</th><th>Retrieved Text (220 chars)</th></tr></thead>
+    <tbody><tr class="expected-row"><td>1</td><td>0.0333</td><td>p8</td><td>graph</td><td>MEASLES WITH EYE OR MOUTH COMPLICATIONS****</td><td>✓</td><td>✓</td><td class='text-cell'>[Does the child have fever?] Symptom: Does the child have fever? (by history or feels hot or temperature 37.5°C* or above) Routing condition: If MEASLES now or within last 3 months, Classify. Ask: If yes:; Decide Malaria</td></tr><tr><td>2</td><td>0.0325</td><td>p8</td><td>graph</td><td>SEVERE COMPLICATED MEASLES***</td><td>✓</td><td>✓</td><td class='text-cell'>[Does the child have fever?] Symptom: Does the child have fever? (by history or feels hot or temperature 37.5°C* or above) Routing condition: If MEASLES now or within last 3 months, Classify. Ask: If yes:; Decide Malaria</td></tr><tr><td>3</td><td>0.0315</td><td>p13</td><td>table</td><td>—</td><td>✓</td><td>✓</td><td class='text-cell'>[THEN CHECK THE CHILD&#x27;S IMMUNIZATION, VITAMIN A AND DEWORMING STATUS] IMMUNIZATION SCHEDULE:. AGE 9 months: VACCINE: Measles ** (** Second dose of measles vaccine may be given at any opportunistic moment during periodic </td></tr><tr><td>4</td><td>0.0299</td><td>p13</td><td>table</td><td>—</td><td>✓</td><td>✓</td><td class='text-cell'>[THEN CHECK THE CHILD&#x27;S IMMUNIZATION, VITAMIN A AND DEWORMING STATUS] MAKE SURE CHILD WITH ANY GENERAL DANGER SIGN IS REFERRED after first dose of an appropriate antibiotic and other urgent treatments. Treat all children</td></tr><tr><td>5</td><td>0.0296</td><td>p9</td><td>graph</td><td>CHRONIC EAR INFECTION</td><td>✓</td><td>✓</td><td class='text-cell'>Symptom: Does the child have an ear problem? Routing condition: Classify EAR PROBLEM. Ask: Is there ear pain?; Is there ear discharge?; If yes, for how long?. Look/listen/feel: Look for pus draining from the ear.; Feel f</td></tr></tbody>
+  </table>
+</div>
+
+<div class="question-card hit-card">
+  <div class="q-header">
+    <span class="q-num">Q19</span>
+    <span class="badge hit">HIT</span>
+    <span class="q-topic">Ear Problem</span>
+    <span class="q-page">Page 9</span>
+  </div>
+  <div class="q-text">A child has a tender swelling behind the ear. What is the IMCI classification and what action is required?</div>
+  <div class="q-meta">
+    <b>Expected:</b> p9 |
+    MASTOIDITIS &nbsp;·&nbsp;
+    <em>Tender swelling behind ear → MASTOIDITIS → antibiotics + paracetamol + refer urgently</em>
+  </div>
+  <table class="result-table">
+    <thead><tr><th>Rank</th><th>RRF</th><th>Page</th><th>Type</th>
+    <th>Classification</th><th>Vec</th><th>BM25</th><th>Retrieved Text (220 chars)</th></tr></thead>
+    <tbody><tr class="expected-row"><td>1</td><td>0.0333</td><td>p9</td><td>graph</td><td>MASTOIDITIS</td><td>✓</td><td>✓</td><td class='text-cell'>Symptom: Does the child have an ear problem? Routing condition: Classify EAR PROBLEM. Ask: Is there ear pain?; Is there ear discharge?; If yes, for how long?. Look/listen/feel: Look for pus draining from the ear.; Feel f</td></tr><tr><td>2</td><td>0.0325</td><td>p9</td><td>graph</td><td>NO EAR INFECTION</td><td>✓</td><td>✓</td><td class='text-cell'>Symptom: Does the child have an ear problem? Routing condition: Classify EAR PROBLEM. Ask: Is there ear pain?; Is there ear discharge?; If yes, for how long?. Look/listen/feel: Look for pus draining from the ear.; Feel f</td></tr><tr><td>3</td><td>0.0323</td><td>p9</td><td>graph</td><td>ACUTE EAR INFECTION</td><td>✓</td><td>✓</td><td class='text-cell'>Symptom: Does the child have an ear problem? Routing condition: Classify EAR PROBLEM. Ask: Is there ear pain?; Is there ear discharge?; If yes, for how long?. Look/listen/feel: Look for pus draining from the ear.; Feel f</td></tr><tr><td>4</td><td>0.0320</td><td>p9</td><td>graph</td><td>CHRONIC EAR INFECTION</td><td>✓</td><td>✓</td><td class='text-cell'>Symptom: Does the child have an ear problem? Routing condition: Classify EAR PROBLEM. Ask: Is there ear pain?; Is there ear discharge?; If yes, for how long?. Look/listen/feel: Look for pus draining from the ear.; Feel f</td></tr><tr><td>5</td><td>0.0301</td><td>p5</td><td>graph</td><td>VERY SEVERE DISEASE</td><td>✓</td><td>✓</td><td class='text-cell'>[SICK CHILD AGE 2 MONTHS UP TO 5 YEARS] Symptom: ASK THE MOTHER WHAT THE CHILD&#x27;S PROBLEMS ARE Routing condition: URGENT attention. Ask: Determine if this is an initial or follow-up visit for this problem.; if follow-up v</td></tr></tbody>
+  </table>
+</div>
+
+<div class="question-card hit-card">
+  <div class="q-header">
+    <span class="q-num">Q20</span>
+    <span class="badge hit">HIT</span>
+    <span class="q-topic">Ear Problem</span>
+    <span class="q-page">Page 9</span>
+  </div>
+  <div class="q-text">Pus has been draining from a child&#x27;s ear for 10 days. What is the classification and how long should antibiotics be given?</div>
+  <div class="q-meta">
+    <b>Expected:</b> p9 |
+    ACUTE EAR INFECTION &nbsp;·&nbsp;
+    <em>Discharge &lt; 14 days → ACUTE EAR INFECTION → antibiotics 5 days + wicking</em>
+  </div>
+  <table class="result-table">
+    <thead><tr><th>Rank</th><th>RRF</th><th>Page</th><th>Type</th>
+    <th>Classification</th><th>Vec</th><th>BM25</th><th>Retrieved Text (220 chars)</th></tr></thead>
+    <tbody><tr><td>1</td><td>0.0331</td><td>p9</td><td>graph</td><td>CHRONIC EAR INFECTION</td><td>✓</td><td>✓</td><td class='text-cell'>Symptom: Does the child have an ear problem? Routing condition: Classify EAR PROBLEM. Ask: Is there ear pain?; Is there ear discharge?; If yes, for how long?. Look/listen/feel: Look for pus draining from the ear.; Feel f</td></tr><tr class="expected-row"><td>2</td><td>0.0328</td><td>p9</td><td>graph</td><td>ACUTE EAR INFECTION</td><td>✓</td><td>✓</td><td class='text-cell'>Symptom: Does the child have an ear problem? Routing condition: Classify EAR PROBLEM. Ask: Is there ear pain?; Is there ear discharge?; If yes, for how long?. Look/listen/feel: Look for pus draining from the ear.; Feel f</td></tr><tr><td>3</td><td>0.0325</td><td>p9</td><td>graph</td><td>NO EAR INFECTION</td><td>✓</td><td>✓</td><td class='text-cell'>Symptom: Does the child have an ear problem? Routing condition: Classify EAR PROBLEM. Ask: Is there ear pain?; Is there ear discharge?; If yes, for how long?. Look/listen/feel: Look for pus draining from the ear.; Feel f</td></tr><tr><td>4</td><td>0.0315</td><td>p9</td><td>graph</td><td>MASTOIDITIS</td><td>✓</td><td>✓</td><td class='text-cell'>Symptom: Does the child have an ear problem? Routing condition: Classify EAR PROBLEM. Ask: Is there ear pain?; Is there ear discharge?; If yes, for how long?. Look/listen/feel: Look for pus draining from the ear.; Feel f</td></tr><tr><td>5</td><td>0.0300</td><td>p8</td><td>graph</td><td>MEASLES WITH EYE OR MOUTH COMPLICATIONS****</td><td>✓</td><td>✓</td><td class='text-cell'>[Does the child have fever?] Symptom: Does the child have fever? (by history or feels hot or temperature 37.5°C* or above) Routing condition: If MEASLES now or within last 3 months, Classify. Ask: If yes:; Decide Malaria</td></tr></tbody>
+  </table>
+</div>
+
+<div class="question-card hit-card">
+  <div class="q-header">
+    <span class="q-num">Q21</span>
+    <span class="badge hit">HIT</span>
+    <span class="q-topic">Ear Problem</span>
+    <span class="q-page">Page 9</span>
+  </div>
+  <div class="q-text">Pus has been draining from a child&#x27;s ear continuously for 3 weeks. What is the classification and treatment?</div>
+  <div class="q-meta">
+    <b>Expected:</b> p9 |
+    CHRONIC EAR INFECTION &nbsp;·&nbsp;
+    <em>Discharge ≥ 14 days → CHRONIC EAR INFECTION → topical quinolone eardrops 14 days + wicking</em>
+  </div>
+  <table class="result-table">
+    <thead><tr><th>Rank</th><th>RRF</th><th>Page</th><th>Type</th>
+    <th>Classification</th><th>Vec</th><th>BM25</th><th>Retrieved Text (220 chars)</th></tr></thead>
+    <tbody><tr><td>1</td><td>0.0328</td><td>p9</td><td>graph</td><td>ACUTE EAR INFECTION</td><td>✓</td><td>✓</td><td class='text-cell'>Symptom: Does the child have an ear problem? Routing condition: Classify EAR PROBLEM. Ask: Is there ear pain?; Is there ear discharge?; If yes, for how long?. Look/listen/feel: Look for pus draining from the ear.; Feel f</td></tr><tr><td>2</td><td>0.0328</td><td>p9</td><td>graph</td><td>NO EAR INFECTION</td><td>✓</td><td>✓</td><td class='text-cell'>Symptom: Does the child have an ear problem? Routing condition: Classify EAR PROBLEM. Ask: Is there ear pain?; Is there ear discharge?; If yes, for how long?. Look/listen/feel: Look for pus draining from the ear.; Feel f</td></tr><tr class="expected-row"><td>3</td><td>0.0328</td><td>p9</td><td>graph</td><td>CHRONIC EAR INFECTION</td><td>✓</td><td>✓</td><td class='text-cell'>Symptom: Does the child have an ear problem? Routing condition: Classify EAR PROBLEM. Ask: Is there ear pain?; Is there ear discharge?; If yes, for how long?. Look/listen/feel: Look for pus draining from the ear.; Feel f</td></tr><tr><td>4</td><td>0.0313</td><td>p9</td><td>graph</td><td>MASTOIDITIS</td><td>✓</td><td>✓</td><td class='text-cell'>Symptom: Does the child have an ear problem? Routing condition: Classify EAR PROBLEM. Ask: Is there ear pain?; Is there ear discharge?; If yes, for how long?. Look/listen/feel: Look for pus draining from the ear.; Feel f</td></tr><tr><td>5</td><td>0.0300</td><td>p8</td><td>graph</td><td>MEASLES WITH EYE OR MOUTH COMPLICATIONS****</td><td>✓</td><td>✓</td><td class='text-cell'>[Does the child have fever?] Symptom: Does the child have fever? (by history or feels hot or temperature 37.5°C* or above) Routing condition: If MEASLES now or within last 3 months, Classify. Ask: If yes:; Decide Malaria</td></tr></tbody>
+  </table>
+</div>
+
+<div class="question-card hit-card">
+  <div class="q-header">
+    <span class="q-num">Q22</span>
+    <span class="badge hit">HIT</span>
+    <span class="q-topic">Acute Malnutrition</span>
+    <span class="q-page">Page 10</span>
+  </div>
+  <div class="q-text">A child has MUAC of 110 mm and cannot finish the RUTF appetite test portion. What is the classification and management?</div>
+  <div class="q-meta">
+    <b>Expected:</b> p10 |
+    COMPLICATED SEVERE ACUTE MALNUTRITION &nbsp;·&nbsp;
+    <em>MUAC &lt; 115 mm + cannot finish RUTF → COMPLICATED SAM → refer urgently</em>
+  </div>
+  <table class="result-table">
+    <thead><tr><th>Rank</th><th>RRF</th><th>Page</th><th>Type</th>
+    <th>Classification</th><th>Vec</th><th>BM25</th><th>Retrieved Text (220 chars)</th></tr></thead>
+    <tbody><tr><td>1</td><td>0.0328</td><td>p10</td><td>graph</td><td>UNCOMPLICATED SEVERE ACUTE MALNUTRITION</td><td>✓</td><td>✓</td><td class='text-cell'>[THEN CHECK FOR ACUTE MALNUTRITION] Symptom: CHECK FOR ACUTE MALNUTRITION Routing condition: Classify NUTRITIONAL STATUS. Look/listen/feel: Look for signs of acute malnutrition; Look for oedema of both feet.; Determine W</td></tr><tr><td>2</td><td>0.0325</td><td>p10</td><td>graph</td><td>MODERATE ACUTE MALNUTRITION</td><td>✓</td><td>✓</td><td class='text-cell'>[THEN CHECK FOR ACUTE MALNUTRITION] Symptom: CHECK FOR ACUTE MALNUTRITION Routing condition: Classify NUTRITIONAL STATUS. Look/listen/feel: Look for signs of acute malnutrition; Look for oedema of both feet.; Determine W</td></tr><tr class="expected-row"><td>3</td><td>0.0325</td><td>p10</td><td>graph</td><td>COMPLICATED SEVERE ACUTE MALNUTRITION</td><td>✓</td><td>✓</td><td class='text-cell'>[THEN CHECK FOR ACUTE MALNUTRITION] Symptom: CHECK FOR ACUTE MALNUTRITION Routing condition: Classify NUTRITIONAL STATUS. Look/listen/feel: Look for signs of acute malnutrition; Look for oedema of both feet.; Determine W</td></tr><tr><td>4</td><td>0.0323</td><td>p10</td><td>graph</td><td>NO ACUTE MALNUTRITION</td><td>✓</td><td>✓</td><td class='text-cell'>[THEN CHECK FOR ACUTE MALNUTRITION] Symptom: CHECK FOR ACUTE MALNUTRITION Routing condition: Classify NUTRITIONAL STATUS. Look/listen/feel: Look for signs of acute malnutrition; Look for oedema of both feet.; Determine W</td></tr><tr><td>5</td><td>0.0305</td><td>p15</td><td>table</td><td>—</td><td>✓</td><td>✓</td><td class='text-cell'>[WHO PAEDIATRIC STAGING FOR HIV INFECTION] This is used for monitoring children during follow up to determine clinical response to ARV treatment. / Determine the clinical stage by assessing the child&#x27;s signs and symptoms</td></tr></tbody>
+  </table>
+</div>
+
+<div class="question-card hit-card">
+  <div class="q-header">
+    <span class="q-num">Q23</span>
+    <span class="badge hit">HIT</span>
+    <span class="q-topic">Acute Malnutrition</span>
+    <span class="q-page">Page 10</span>
+  </div>
+  <div class="q-text">A child has WFH/L z-score of -3.5 and successfully finishes the RUTF appetite test. What is the treatment?</div>
+  <div class="q-meta">
+    <b>Expected:</b> p10 |
+    UNCOMPLICATED SEVERE ACUTE MALNUTRITION &nbsp;·&nbsp;
+    <em>WFH/L &lt; -3 + can finish RUTF → UNCOMPLICATED SAM → oral antibiotics + RUTF + follow-up 7 days</em>
+  </div>
+  <table class="result-table">
+    <thead><tr><th>Rank</th><th>RRF</th><th>Page</th><th>Type</th>
+    <th>Classification</th><th>Vec</th><th>BM25</th><th>Retrieved Text (220 chars)</th></tr></thead>
+    <tbody><tr class="expected-row"><td>1</td><td>0.0328</td><td>p10</td><td>graph</td><td>UNCOMPLICATED SEVERE ACUTE MALNUTRITION</td><td>✓</td><td>✓</td><td class='text-cell'>[THEN CHECK FOR ACUTE MALNUTRITION] Symptom: CHECK FOR ACUTE MALNUTRITION Routing condition: Classify NUTRITIONAL STATUS. Look/listen/feel: Look for signs of acute malnutrition; Look for oedema of both feet.; Determine W</td></tr><tr><td>2</td><td>0.0325</td><td>p10</td><td>graph</td><td>NO ACUTE MALNUTRITION</td><td>✓</td><td>✓</td><td class='text-cell'>[THEN CHECK FOR ACUTE MALNUTRITION] Symptom: CHECK FOR ACUTE MALNUTRITION Routing condition: Classify NUTRITIONAL STATUS. Look/listen/feel: Look for signs of acute malnutrition; Look for oedema of both feet.; Determine W</td></tr><tr><td>3</td><td>0.0325</td><td>p10</td><td>graph</td><td>MODERATE ACUTE MALNUTRITION</td><td>✓</td><td>✓</td><td class='text-cell'>[THEN CHECK FOR ACUTE MALNUTRITION] Symptom: CHECK FOR ACUTE MALNUTRITION Routing condition: Classify NUTRITIONAL STATUS. Look/listen/feel: Look for signs of acute malnutrition; Look for oedema of both feet.; Determine W</td></tr><tr><td>4</td><td>0.0320</td><td>p10</td><td>graph</td><td>COMPLICATED SEVERE ACUTE MALNUTRITION</td><td>✓</td><td>✓</td><td class='text-cell'>[THEN CHECK FOR ACUTE MALNUTRITION] Symptom: CHECK FOR ACUTE MALNUTRITION Routing condition: Classify NUTRITIONAL STATUS. Look/listen/feel: Look for signs of acute malnutrition; Look for oedema of both feet.; Determine W</td></tr><tr><td>5</td><td>0.0305</td><td>p5</td><td>graph</td><td>VERY SEVERE DISEASE</td><td>✓</td><td>✓</td><td class='text-cell'>[SICK CHILD AGE 2 MONTHS UP TO 5 YEARS] Symptom: ASK THE MOTHER WHAT THE CHILD&#x27;S PROBLEMS ARE Routing condition: URGENT attention. Ask: Determine if this is an initial or follow-up visit for this problem.; if follow-up v</td></tr></tbody>
+  </table>
+</div>
+
+<div class="question-card hit-card">
+  <div class="q-header">
+    <span class="q-num">Q24</span>
+    <span class="badge hit">HIT</span>
+    <span class="q-topic">Acute Malnutrition</span>
+    <span class="q-page">Page 10</span>
+  </div>
+  <div class="q-text">What MUAC measurement range in millimetres defines moderate acute malnutrition in IMCI?</div>
+  <div class="q-meta">
+    <b>Expected:</b> p10 |
+    MODERATE ACUTE MALNUTRITION &nbsp;·&nbsp;
+    <em>MUAC 115–124 mm → MODERATE ACUTE MALNUTRITION</em>
+  </div>
+  <table class="result-table">
+    <thead><tr><th>Rank</th><th>RRF</th><th>Page</th><th>Type</th>
+    <th>Classification</th><th>Vec</th><th>BM25</th><th>Retrieved Text (220 chars)</th></tr></thead>
+    <tbody><tr class="expected-row"><td>1</td><td>0.0333</td><td>p10</td><td>graph</td><td>MODERATE ACUTE MALNUTRITION</td><td>✓</td><td>✓</td><td class='text-cell'>[THEN CHECK FOR ACUTE MALNUTRITION] Symptom: CHECK FOR ACUTE MALNUTRITION Routing condition: Classify NUTRITIONAL STATUS. Look/listen/feel: Look for signs of acute malnutrition; Look for oedema of both feet.; Determine W</td></tr><tr><td>2</td><td>0.0328</td><td>p10</td><td>graph</td><td>UNCOMPLICATED SEVERE ACUTE MALNUTRITION</td><td>✓</td><td>✓</td><td class='text-cell'>[THEN CHECK FOR ACUTE MALNUTRITION] Symptom: CHECK FOR ACUTE MALNUTRITION Routing condition: Classify NUTRITIONAL STATUS. Look/listen/feel: Look for signs of acute malnutrition; Look for oedema of both feet.; Determine W</td></tr><tr><td>3</td><td>0.0320</td><td>p10</td><td>graph</td><td>COMPLICATED SEVERE ACUTE MALNUTRITION</td><td>✓</td><td>✓</td><td class='text-cell'>[THEN CHECK FOR ACUTE MALNUTRITION] Symptom: CHECK FOR ACUTE MALNUTRITION Routing condition: Classify NUTRITIONAL STATUS. Look/listen/feel: Look for signs of acute malnutrition; Look for oedema of both feet.; Determine W</td></tr><tr><td>4</td><td>0.0320</td><td>p10</td><td>graph</td><td>NO ACUTE MALNUTRITION</td><td>✓</td><td>✓</td><td class='text-cell'>[THEN CHECK FOR ACUTE MALNUTRITION] Symptom: CHECK FOR ACUTE MALNUTRITION Routing condition: Classify NUTRITIONAL STATUS. Look/listen/feel: Look for signs of acute malnutrition; Look for oedema of both feet.; Determine W</td></tr><tr><td>5</td><td>0.0312</td><td>p15</td><td>table</td><td>—</td><td>✓</td><td>✓</td><td class='text-cell'>[WHO PAEDIATRIC STAGING FOR HIV INFECTION] . For Symptoms/Signs = -, when Stage 3 Moderate Disease: Unexplained severe acute malnutrition not responding to standard therapy</td></tr></tbody>
+  </table>
+</div>
+
+<div class="question-card hit-card">
+  <div class="q-header">
+    <span class="q-num">Q25</span>
+    <span class="badge hit">HIT</span>
+    <span class="q-topic">Anaemia</span>
+    <span class="q-page">Page 11</span>
+  </div>
+  <div class="q-text">A child has severe palmar pallor. What is the IMCI classification and what must be done?</div>
+  <div class="q-meta">
+    <b>Expected:</b> p11 |
+    Pink: SEVERE ANAEMIA &nbsp;·&nbsp;
+    <em>Severe palmar pallor → SEVERE ANAEMIA → refer urgently to hospital</em>
+  </div>
+  <table class="result-table">
+    <thead><tr><th>Rank</th><th>RRF</th><th>Page</th><th>Type</th>
+    <th>Classification</th><th>Vec</th><th>BM25</th><th>Retrieved Text (220 chars)</th></tr></thead>
+    <tbody><tr class="expected-row"><td>1</td><td>0.0331</td><td>p11</td><td>graph</td><td>Pink: SEVERE ANAEMIA</td><td>✓</td><td>✓</td><td class='text-cell'>[THEN CHECK FOR ANAEMIA] Symptom: Check for anaemia Routing condition: Classify ANAEMIA. Ask: Look for palmar pallor. Is it:; Severe palmar pallor*?; Some palmar pallor?. CLASSIFY as Pink: SEVERE ANAEMIA (severe, urgent </td></tr><tr><td>2</td><td>0.0323</td><td>p11</td><td>graph</td><td>Green: NO ANAEMIA</td><td>✓</td><td>✓</td><td class='text-cell'>[THEN CHECK FOR ANAEMIA] Symptom: Check for anaemia Routing condition: Classify ANAEMIA. Ask: Look for palmar pallor. Is it:; Severe palmar pallor*?; Some palmar pallor?. CLASSIFY as Green: NO ANAEMIA (mild, home care) i</td></tr><tr><td>3</td><td>0.0311</td><td>p11</td><td>graph</td><td>Yellow: ANAEMIA</td><td>✓</td><td>✓</td><td class='text-cell'>[THEN CHECK FOR ANAEMIA] Symptom: Check for anaemia Routing condition: Classify ANAEMIA. Ask: Look for palmar pallor. Is it:; Severe palmar pallor*?; Some palmar pallor?. CLASSIFY as Yellow: ANAEMIA (moderate, treat at f</td></tr><tr><td>4</td><td>0.0310</td><td>p5</td><td>graph</td><td>VERY SEVERE DISEASE</td><td>✓</td><td>✓</td><td class='text-cell'>[SICK CHILD AGE 2 MONTHS UP TO 5 YEARS] Symptom: ASK THE MOTHER WHAT THE CHILD&#x27;S PROBLEMS ARE Routing condition: URGENT attention. Ask: Determine if this is an initial or follow-up visit for this problem.; if follow-up v</td></tr><tr><td>5</td><td>0.0299</td><td>p15</td><td>table</td><td>—</td><td>✓</td><td>✓</td><td class='text-cell'>[WHO PAEDIATRIC STAGING FOR HIV INFECTION] This is used for monitoring children during follow up to determine clinical response to ARV treatment. / Determine the clinical stage by assessing the child&#x27;s signs and symptoms</td></tr></tbody>
+  </table>
+</div>
+
+<div class="question-card hit-card">
+  <div class="q-header">
+    <span class="q-num">Q26</span>
+    <span class="badge hit">HIT</span>
+    <span class="q-topic">Anaemia</span>
+    <span class="q-page">Page 11</span>
+  </div>
+  <div class="q-text">A child shows some palmar pallor but not severe. What medications should be prescribed?</div>
+  <div class="q-meta">
+    <b>Expected:</b> p11 |
+    Yellow: ANAEMIA &nbsp;·&nbsp;
+    <em>Some pallor → ANAEMIA → iron + mebendazole (if ≥1 year) + follow-up 14 days</em>
+  </div>
+  <table class="result-table">
+    <thead><tr><th>Rank</th><th>RRF</th><th>Page</th><th>Type</th>
+    <th>Classification</th><th>Vec</th><th>BM25</th><th>Retrieved Text (220 chars)</th></tr></thead>
+    <tbody><tr><td>1</td><td>0.0328</td><td>p11</td><td>graph</td><td>Green: NO ANAEMIA</td><td>✓</td><td>✓</td><td class='text-cell'>[THEN CHECK FOR ANAEMIA] Symptom: Check for anaemia Routing condition: Classify ANAEMIA. Ask: Look for palmar pallor. Is it:; Severe palmar pallor*?; Some palmar pallor?. CLASSIFY as Green: NO ANAEMIA (mild, home care) i</td></tr><tr><td>2</td><td>0.0325</td><td>p11</td><td>graph</td><td>Pink: SEVERE ANAEMIA</td><td>✓</td><td>✓</td><td class='text-cell'>[THEN CHECK FOR ANAEMIA] Symptom: Check for anaemia Routing condition: Classify ANAEMIA. Ask: Look for palmar pallor. Is it:; Severe palmar pallor*?; Some palmar pallor?. CLASSIFY as Pink: SEVERE ANAEMIA (severe, urgent </td></tr><tr class="expected-row"><td>3</td><td>0.0320</td><td>p11</td><td>graph</td><td>Yellow: ANAEMIA</td><td>✓</td><td>✓</td><td class='text-cell'>[THEN CHECK FOR ANAEMIA] Symptom: Check for anaemia Routing condition: Classify ANAEMIA. Ask: Look for palmar pallor. Is it:; Severe palmar pallor*?; Some palmar pallor?. CLASSIFY as Yellow: ANAEMIA (moderate, treat at f</td></tr><tr><td>4</td><td>0.0301</td><td>p5</td><td>graph</td><td>VERY SEVERE DISEASE</td><td>✓</td><td>✓</td><td class='text-cell'>[SICK CHILD AGE 2 MONTHS UP TO 5 YEARS] Symptom: ASK THE MOTHER WHAT THE CHILD&#x27;S PROBLEMS ARE Routing condition: URGENT attention. Ask: Determine if this is an initial or follow-up visit for this problem.; if follow-up v</td></tr><tr><td>5</td><td>0.0284</td><td>p17</td><td>text</td><td>—</td><td>✓</td><td>✓</td><td class='text-cell'>Give Oral Antimalarial for MALARIA
+- If Artemether-Lumefantrine (AL)
+  - Give the first dose of artemether-lumefantrine in the clinic and observe for one hour. If the child vomits within an hour repeat the dose.
+  - Give</td></tr></tbody>
+  </table>
+</div>
+
+<div class="question-card hit-card">
+  <div class="q-header">
+    <span class="q-num">Q27</span>
+    <span class="badge hit">HIT</span>
+    <span class="q-topic">HIV Infection</span>
+    <span class="q-page">Page 12</span>
+  </div>
+  <div class="q-text">An 18-month-old child has a positive serological HIV test. What is the IMCI classification and initial treatment?</div>
+  <div class="q-meta">
+    <b>Expected:</b> p12 |
+    CONFIRMED HIV INFECTION &nbsp;·&nbsp;
+    <em>Positive serological test ≥18 months → CONFIRMED HIV INFECTION → initiate ART + cotrimoxazole</em>
+  </div>
+  <table class="result-table">
+    <thead><tr><th>Rank</th><th>RRF</th><th>Page</th><th>Type</th>
+    <th>Classification</th><th>Vec</th><th>BM25</th><th>Retrieved Text (220 chars)</th></tr></thead>
+    <tbody><tr><td>1</td><td>0.0325</td><td>p12</td><td>graph</td><td>HIV EXPOSED</td><td>✓</td><td>✓</td><td class='text-cell'>[THEN CHECK FOR HIV INFECTION] Symptom: Use this chart if the child is NOT enrolled in HIV care. Routing condition: Classify HIV status. Ask: Has the mother or child had an HIV test?; IF YES:; Decide HIV status:; • Mothe</td></tr><tr><td>2</td><td>0.0325</td><td>p14</td><td>table</td><td>—</td><td>✓</td><td>✓</td><td class='text-cell'>[HIV TESTING AND INTERPRETING RESULTS] Types of HIV Tests. Type of test SEROLOGICAL TESTS (Including rapid tests): What does the test detect?: These tests detect antibodies made by immune cells in response to HIV. They d</td></tr><tr class="expected-row"><td>3</td><td>0.0323</td><td>p12</td><td>graph</td><td>CONFIRMED HIV INFECTION</td><td>✓</td><td>✓</td><td class='text-cell'>[THEN CHECK FOR HIV INFECTION] Symptom: Use this chart if the child is NOT enrolled in HIV care. Routing condition: Classify HIV status. Ask: Has the mother or child had an HIV test?; IF YES:; Decide HIV status:; • Mothe</td></tr><tr><td>4</td><td>0.0313</td><td>p12</td><td>graph</td><td>HIV INFECTION UNLIKELY</td><td>✓</td><td>✓</td><td class='text-cell'>[THEN CHECK FOR HIV INFECTION] Symptom: Use this chart if the child is NOT enrolled in HIV care. Routing condition: Classify HIV status. Ask: Has the mother or child had an HIV test?; IF YES:; Decide HIV status:; • Mothe</td></tr><tr><td>5</td><td>0.0311</td><td>p14</td><td>table</td><td>—</td><td>✓</td><td>✓</td><td class='text-cell'>[HIV TESTING AND INTERPRETING RESULTS] Types of HIV Tests. Type of test VIROLOGICAL TESTS (Including DNA or RNA PCR): What does the test detect?: These tests directly detect the presence of the HIV virus or products of t</td></tr></tbody>
+  </table>
+</div>
+
+<div class="question-card hit-card">
+  <div class="q-header">
+    <span class="q-num">Q28</span>
+    <span class="badge hit">HIT</span>
+    <span class="q-topic">HIV Infection</span>
+    <span class="q-page">Page 12</span>
+  </div>
+  <div class="q-text">A mother is HIV positive but her child has not yet been tested. What classification applies to the child?</div>
+  <div class="q-meta">
+    <b>Expected:</b> p12 |
+    HIV EXPOSED &nbsp;·&nbsp;
+    <em>HIV+ mother, child untested → HIV EXPOSED → cotrimoxazole + ARV prophylaxis + virological test</em>
+  </div>
+  <table class="result-table">
+    <thead><tr><th>Rank</th><th>RRF</th><th>Page</th><th>Type</th>
+    <th>Classification</th><th>Vec</th><th>BM25</th><th>Retrieved Text (220 chars)</th></tr></thead>
+    <tbody><tr class="expected-row"><td>1</td><td>0.0333</td><td>p12</td><td>graph</td><td>HIV EXPOSED</td><td>✓</td><td>✓</td><td class='text-cell'>[THEN CHECK FOR HIV INFECTION] Symptom: Use this chart if the child is NOT enrolled in HIV care. Routing condition: Classify HIV status. Ask: Has the mother or child had an HIV test?; IF YES:; Decide HIV status:; • Mothe</td></tr><tr><td>2</td><td>0.0318</td><td>p14</td><td>table</td><td>—</td><td>✓</td><td>✓</td><td class='text-cell'>[HIV TESTING AND INTERPRETING RESULTS] Types of HIV Tests. Type of test SEROLOGICAL TESTS (Including rapid tests): What does the test detect?: These tests detect antibodies made by immune cells in response to HIV. They d</td></tr><tr><td>3</td><td>0.0318</td><td>p14</td><td>table</td><td>—</td><td>✓</td><td>✓</td><td class='text-cell'>[HIV TESTING AND INTERPRETING RESULTS] For HIV exposed children less than 18 months of age: / • If PCR or other virological test is available, test from 4 - 6 weeks of age. / o A positive result means the child is infect</td></tr><tr><td>4</td><td>0.0313</td><td>p12</td><td>graph</td><td>CONFIRMED HIV INFECTION</td><td>✓</td><td>✓</td><td class='text-cell'>[THEN CHECK FOR HIV INFECTION] Symptom: Use this chart if the child is NOT enrolled in HIV care. Routing condition: Classify HIV status. Ask: Has the mother or child had an HIV test?; IF YES:; Decide HIV status:; • Mothe</td></tr><tr><td>5</td><td>0.0313</td><td>p12</td><td>graph</td><td>HIV INFECTION UNLIKELY</td><td>✓</td><td>✓</td><td class='text-cell'>[THEN CHECK FOR HIV INFECTION] Symptom: Use this chart if the child is NOT enrolled in HIV care. Routing condition: Classify HIV status. Ask: Has the mother or child had an HIV test?; IF YES:; Decide HIV status:; • Mothe</td></tr></tbody>
+  </table>
+</div>
+
+<div class="question-card hit-card">
+  <div class="q-header">
+    <span class="q-num">Q29</span>
+    <span class="badge hit">HIT</span>
+    <span class="q-topic">Immunization</span>
+    <span class="q-page">Page 13</span>
+  </div>
+  <div class="q-text">At what age is the measles vaccine scheduled in the IMCI immunization schedule, and is a second dose mentioned?</div>
+  <div class="q-meta">
+    <b>Expected:</b> p13 |
+    <em>any chunk on page</em> &nbsp;·&nbsp;
+    <em>Measles vaccine at 9 months; second dose at any opportunistic moment ≥1 month after first</em>
+  </div>
+  <table class="result-table">
+    <thead><tr><th>Rank</th><th>RRF</th><th>Page</th><th>Type</th>
+    <th>Classification</th><th>Vec</th><th>BM25</th><th>Retrieved Text (220 chars)</th></tr></thead>
+    <tbody><tr class="expected-row"><td>1</td><td>0.0333</td><td>p13</td><td>table</td><td>—</td><td>✓</td><td>✓</td><td class='text-cell'>[THEN CHECK THE CHILD&#x27;S IMMUNIZATION, VITAMIN A AND DEWORMING STATUS] IMMUNIZATION SCHEDULE:. AGE 9 months: VACCINE: Measles ** (** Second dose of measles vaccine may be given at any opportunistic moment during periodic </td></tr><tr class="expected-row"><td>2</td><td>0.0325</td><td>p13</td><td>table</td><td>—</td><td>✓</td><td>✓</td><td class='text-cell'>[THEN CHECK THE CHILD&#x27;S IMMUNIZATION, VITAMIN A AND DEWORMING STATUS] IMMUNIZATION SCHEDULE:. AGE 18 months: VACCINE: DPT</td></tr><tr class="expected-row"><td>3</td><td>0.0323</td><td>p13</td><td>table</td><td>—</td><td>✓</td><td>✓</td><td class='text-cell'>[THEN CHECK THE CHILD&#x27;S IMMUNIZATION, VITAMIN A AND DEWORMING STATUS] IMMUNIZATION SCHEDULE:. AGE 6 weeks: VACCINE: DPT+HIB-1 OPV-1 Hep B1 RTV1 PCV1*** (*** HIV-positive infants and pre-term neonates who have received 3 </td></tr><tr class="expected-row"><td>4</td><td>0.0320</td><td>p13</td><td>table</td><td>—</td><td>✓</td><td>✓</td><td class='text-cell'>[THEN CHECK THE CHILD&#x27;S IMMUNIZATION, VITAMIN A AND DEWORMING STATUS] IMMUNIZATION SCHEDULE:. AGE 10 weeks: VACCINE: DPT+HIB-2 OPV-2 Hep B2 RTV2 PCV2</td></tr><tr class="expected-row"><td>5</td><td>0.0310</td><td>p13</td><td>table</td><td>—</td><td>✓</td><td>✓</td><td class='text-cell'>[THEN CHECK THE CHILD&#x27;S IMMUNIZATION, VITAMIN A AND DEWORMING STATUS] IMMUNIZATION SCHEDULE:. AGE Birth: VACCINE: BCG* OPV-0 Hep B0 (* Children who are HIV positive or unknown HIV status with symptoms consistent with HIV</td></tr></tbody>
+  </table>
+</div>
+
+<div class="question-card hit-card">
+  <div class="q-header">
+    <span class="q-num">Q30</span>
+    <span class="badge hit">HIT</span>
+    <span class="q-topic">Oral Drug Instructions</span>
+    <span class="q-page">Page 17</span>
+  </div>
+  <div class="q-text">How many puffs of salbutamol via spacer should be given, and how many times may this be repeated before classifying a child with cough?</div>
+  <div class="q-meta">
+    <b>Expected:</b> p17 |
+    <em>any chunk on page</em> &nbsp;·&nbsp;
+    <em>2 puffs salbutamol, up to 3 times every 15 minutes before classifying pneumonia</em>
+  </div>
+  <table class="result-table">
+    <thead><tr><th>Rank</th><th>RRF</th><th>Page</th><th>Type</th>
+    <th>Classification</th><th>Vec</th><th>BM25</th><th>Retrieved Text (220 chars)</th></tr></thead>
+    <tbody><tr class="expected-row"><td>1</td><td>0.0333</td><td>p17</td><td>text</td><td>—</td><td>✓</td><td>✓</td><td class='text-cell'>USE OF A SPACER*
+A spacer is a way of delivering the bronchodilator drugs effectively into the lungs. No child under 5 years should be given an inhaler without a spacer. A spacer works as well as a nebuliser if correctly</td></tr><tr><td>2</td><td>0.0323</td><td>p6</td><td>graph</td><td>COUGH OR COLD</td><td>✓</td><td>✓</td><td class='text-cell'>[THEN ASK ABOUT MAIN SYMPTOMS:] Symptom: Does the child have cough or difficult breathing? Routing condition: Classify COUGH or DIFFICULT BREATHING. Ask: For how long?. Look/listen/feel: Count the breaths in one minute.;</td></tr><tr><td>3</td><td>0.0320</td><td>p6</td><td>graph</td><td>PNEUMONIA</td><td>✓</td><td>✓</td><td class='text-cell'>[THEN ASK ABOUT MAIN SYMPTOMS:] Symptom: Does the child have cough or difficult breathing? Routing condition: Classify COUGH or DIFFICULT BREATHING. Ask: For how long?. Look/listen/feel: Count the breaths in one minute.;</td></tr><tr class="expected-row"><td>4</td><td>0.0310</td><td>p17</td><td>text</td><td>—</td><td>✓</td><td>✓</td><td class='text-cell'>Give Paracetamol for High Fever (&gt; 38.5°C) or Ear Pain
+- Give paracetamol every 6 hours until high fever or ear pain is gone.
+
+| AGE or WEIGHT | PARACETAMOL |  |
+|---|---:|---:|
+|  | TABLET (100 mg) | TABLET (500 mg) |
+|</td></tr><tr><td>5</td><td>0.0306</td><td>p6</td><td>graph</td><td>SEVERE PNEUMONIA OR VERY SEVERE DISEASE</td><td>✓</td><td>✓</td><td class='text-cell'>[THEN ASK ABOUT MAIN SYMPTOMS:] Symptom: Does the child have cough or difficult breathing? Routing condition: Classify COUGH or DIFFICULT BREATHING. Ask: For how long?. Look/listen/feel: Count the breaths in one minute.;</td></tr></tbody>
+  </table>
+</div>
+
+<footer>
+  Generated by run_rag_eval.py · 2026-05-20T22:17:57.747494<br>
+  DB: D:\ClinicalDecisionSupport\notebooks\..\data\rag.db
+</footer>
+</body>
+</html>

@@ -1,0 +1,23 @@
+{
+  "page_number": "72",
+  "page_kind": "other",
+  "title": "Weight-for-Height GIRLS",
+  "headings": [
+    "Weight-for-Height GIRLS"
+  ],
+  "toc_entries": [],
+  "verbatim_text": "Weight-for-Height GIRLS\n2 to 5 years (z-scores)\n\nWorld Health Organization\n\n32\n30\n28\n26\n24\n22\n20\n18\n16\n14\n12\n10\n8\n6\n\nWeight (kg)\n\n65 70 75 80 85 90 95 100 105 110 115 120\n\nHeight (cm)\n\n3\n2\n1\n0\n-1\n-2\n-3\n\nWHO Child Growth Standards\n\nPage 72 of 76",
+  "summary": "WHO growth chart: Weight-for-Height for girls 2 to 5 years (z-scores).",
+  "include_in_rag": true,
+  "possible_misclassification": true,
+  "notes": null,
+  "type": "other",
+  "_meta": {
+    "page_no": 76,
+    "type": "other",
+    "issues": [
+      "possible_misclassification=True — review classifier label"
+    ],
+    "passages": 1
+  }
+}

@@ -1,0 +1,191 @@
+{
+  "page_number": "Page 8 of 76",
+  "section_heading": "THEN CHECK FOR HIV INFECTION",
+  "symptom_question": "Use this chart if the child is NOT enrolled in HIV care.",
+  "assess": {
+    "ask": [
+      "Has the mother or child had an HIV test?",
+      "IF YES:",
+      "Decide HIV status:",
+      "• Mother: POSITIVE or NEGATIVE",
+      "• Child:",
+      "o Virological test POSITIVE or NEGATIVE",
+      "o Serological test POSITIVE or NEGATIVE",
+      "If mother is HIV positive and child is negative or unknown, ASK:",
+      "• Was the child breastfeeding at the time or 6 weeks before the test?",
+      "• Is the child breastfeeding now?",
+      "• If breastfeeding ASK: Is the mother and child on ARV prophylaxis?",
+      "IF NO, THEN TEST:",
+      "• Mother and child status unknown: TEST mother.",
+      "• Mother HIV positive and child status unknown: TEST child."
+    ],
+    "look_listen_feel": [],
+    "callouts": []
+  },
+  "measurement_rules": [
+    {
+      "name": "Positive serological test in a child 18 months or older",
+      "by_age": [
+        {
+          "age_band": "child 18 months or older",
+          "threshold": "Positive serological test in a child 18 months or older"
+        }
+      ]
+    }
+  ],
+  "pre_classification_procedures": [
+    {
+      "condition": "IF NO, THEN TEST:",
+      "action": "Mother and child status unknown: TEST mother."
+    },
+    {
+      "condition": "IF NO, THEN TEST:",
+      "action": "Mother HIV positive and child status unknown: TEST child."
+    }
+  ],
+  "classification_groups": [
+    {
+      "routing_condition": "Classify HIV status",
+      "classifications": [
+        {
+          "color": "yellow",
+          "severity_level": "MODERATE",
+          "classification_name": "CONFIRMED HIV INFECTION",
+          "sign_quantifier": null,
+          "sign_logic": "ANY",
+          "sign_min": null,
+          "triggering_signs": [
+            "Positive virological test in child",
+            "Positive serological test in a child 18 months or older"
+          ],
+          "treatments": [
+            {
+              "text": "Initiate ART treatment and HIV care",
+              "condition": null,
+              "footnote_refs": []
+            },
+            {
+              "text": "Give cotrimoxazole prophylaxis*",
+              "condition": null,
+              "footnote_refs": [
+                "*"
+              ]
+            },
+            {
+              "text": "Assess the child's feeding and provide appropriate counselling to the mother",
+              "condition": null,
+              "footnote_refs": []
+            },
+            {
+              "text": "Advise the mother on home care",
+              "condition": null,
+              "footnote_refs": []
+            },
+            {
+              "text": "Assess or refer for TB assessment and INH preventive therapy",
+              "condition": null,
+              "footnote_refs": []
+            },
+            {
+              "text": "Follow-up regularly as per national guidelines",
+              "condition": null,
+              "footnote_refs": []
+            }
+          ],
+          "follow_up": "Follow-up regularly as per national guidelines",
+          "referral_required": false
+        },
+        {
+          "color": "yellow",
+          "severity_level": "MODERATE",
+          "classification_name": "HIV EXPOSED",
+          "sign_quantifier": null,
+          "sign_logic": "ANY",
+          "sign_min": null,
+          "triggering_signs": [
+            "Mother HIV-positive AND negative virological test in a breastfeeding child or only stopped less than 6 weeks ago",
+            "Mother HIV-positive, child not yet tested",
+            "Positive serological test in a child less than 18 months old"
+          ],
+          "treatments": [
+            {
+              "text": "Give cotrimoxazole prophylaxis*",
+              "condition": null,
+              "footnote_refs": [
+                "*"
+              ]
+            },
+            {
+              "text": "Start or continue ARV prophylaxis as recommended",
+              "condition": null,
+              "footnote_refs": []
+            },
+            {
+              "text": "Do virological test to confirm HIV status**",
+              "condition": null,
+              "footnote_refs": [
+                "**"
+              ]
+            },
+            {
+              "text": "Assess the child's feeding and provide appropriate counselling to the mother",
+              "condition": null,
+              "footnote_refs": []
+            },
+            {
+              "text": "Advise the mother on home care",
+              "condition": null,
+              "footnote_refs": []
+            },
+            {
+              "text": "Follow-up regularly as per national guidelines",
+              "condition": null,
+              "footnote_refs": []
+            }
+          ],
+          "follow_up": "Follow-up regularly as per national guidelines",
+          "referral_required": false
+        },
+        {
+          "color": "green",
+          "severity_level": "MILD",
+          "classification_name": "HIV INFECTION UNLIKELY",
+          "sign_quantifier": null,
+          "sign_logic": "ANY",
+          "sign_min": null,
+          "triggering_signs": [
+            "Negative HIV test in mother or child"
+          ],
+          "treatments": [
+            {
+              "text": "Treat, counsel and follow-up existing infections",
+              "condition": null,
+              "footnote_refs": []
+            }
+          ],
+          "follow_up": null,
+          "referral_required": false
+        }
+      ]
+    }
+  ],
+  "footnotes": {
+    "*": "Give cotrimoxazole prophylaxis to all HIV infected and HIV-exposed children until confirmed negative after cessation of breastfeeding.",
+    "**": "If virological test is negative, repeat test 6 weeks after the breastfeeding has stopped; if serological test is positive, do a virological test as soon as possible."
+  },
+  "cross_references": [
+    "ART treatment and HIV care",
+    "ARV prophylaxis",
+    "virological test",
+    "serological test",
+    "TB assessment and INH preventive therapy",
+    "national guidelines"
+  ],
+  "type": "graph",
+  "_meta": {
+    "page_no": 12,
+    "type": "graph",
+    "issues": [],
+    "passages": 3
+  }
+}

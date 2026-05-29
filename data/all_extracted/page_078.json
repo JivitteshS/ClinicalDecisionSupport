@@ -1,0 +1,32 @@
+{
+  "page_number": "Page 74 of 76",
+  "page_kind": "other",
+  "title": "GIVE GOOD HOME CARE FOR YOUR CHILD",
+  "headings": [
+    "WHEN TO RETURN IMMEDIATELY",
+    "BRING ANY SICK CHILD IF",
+    "BRING CHILD WITH COUGH IF",
+    "BRING CHILD WITH DIARRHOEA IF",
+    "BRING YOUNG INFANT TO CLINIC IF ANY OF ABOVE SIGNS OR",
+    "GIVE GOOD HOME CARE FOR YOUR CHILD",
+    "FOR ANY SICK CHILD :",
+    "EXCLUSIVELY BREASTFEED THE YOUNG INFANT",
+    "MAKE SURE THAT THE YOUNG INFANT IS KEPT WARM AT ALL TIMES",
+    "FOR CHILD WITH DIARRHOEA:"
+  ],
+  "toc_entries": [],
+  "verbatim_text": "WHEN TO RETURN IMMEDIATELY\n\nBRING ANY SICK CHILD IF\n\n• Not able to drink or breastfeed\n• Becomes sicker\n• Develops fever\n\nBRING CHILD WITH COUGH IF\n• Fast breathing\n• Difficult breathing\n\nCLINIC\n\nBRING CHILD WITH DIARRHOEA IF\n• Blood in stool\n• Drinking poorly\n\nBRING YOUNG INFANT TO CLINIC IF ANY OF ABOVE SIGNS OR\n• Breastfeeding poorly\n• Feels unusually cold\n• Palms and soles appear yellow\n\nGIVE GOOD HOME CARE FOR YOUR CHILD\n\nFOR ANY SICK CHILD :\n• If child is breastfed, breastfeed more frequently and for longer at each feed.\n• If child is taking breastmilk substitutes, increase the amount of milk given\n• Increase other fluids. You may give soup, rice water, yoghurt drinks or clean water.\nGive these fluids as much as the child will take. Give frequent small sips from a cup.\n• If the child vomits, wait 10 minutes then continue - but more slowly\n\nEXCLUSIVELY BREASTFEED THE YOUNG INFANT\n• Give only breastfeeds to the young infant\n• Breastfeed frequently, as often and for as long as the infant wants\n\nMAKE SURE THAT THE YOUNG INFANT IS KEPT WARM AT ALL TIMES\n• In cool weather cover the infant's head and feet and dress the infant with extra clothing\n\nFOR CHILD WITH DIARRHOEA:\n• Breastfeed frequently and for longer at each feed\n• Give fluids:\n  □ ORS\n  □ Food based fluids, such as soup, rice water, yoghurt drinks\n  □ Clean water\n• Give zinc supplement, if the child aged more than 2 months and if zinc is given\n• Continue giving extra fluid until the diarrhoea stops\n\nPage 74 of 76",
+  "summary": "Home-care and danger-sign guidance for when to return immediately and how to care for sick children (breastfeeding, fluids, diarrhoea, keeping infant warm).",
+  "include_in_rag": true,
+  "possible_misclassification": true,
+  "notes": null,
+  "type": "other",
+  "_meta": {
+    "page_no": 78,
+    "type": "other",
+    "issues": [
+      "possible_misclassification=True — review classifier label"
+    ],
+    "passages": 1
+  }
+}

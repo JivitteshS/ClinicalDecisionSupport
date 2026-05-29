@@ -1,0 +1,244 @@
+{
+  "page_number": "42",
+  "section_heading": "CHECK FOR JAUNDICE",
+  "symptom_question": "Does the young infant have diarrhoea*?",
+  "assess": {
+    "ask": [
+      "If jaundice present, ASK:    When did the jaundice appear first?",
+      "THEN ASK: Does the young infant have diarrhoea*?"
+    ],
+    "look_listen_feel": [
+      "LOOK AND FEEL:    Look for jaundice (yellow eyes or skin)",
+      "LOOK AND FEEL:    Look at the young infant's palms and soles. Are they yellow?",
+      "IF YES, LOOK AND FEEL:    Look at the young infant's general condition:    Infant's movements    Does the infant move on his/her own?    Does the infant not move even when stimulated but then stops?    Does the infant not move at all?    Is the infant restless and irritable?    Look for sunken eyes.    Pinch the skin of the abdomen. Does it go back:    Very slowly (longer than 2 seconds)?    or slowly?"
+    ],
+    "callouts": []
+  },
+  "measurement_rules": [],
+  "pre_classification_procedures": [
+    {
+      "condition": "IF YES, LOOK AND FEEL:",
+      "action": "Look at the young infant's general condition:    Infant's movements    Does the infant move on his/her own?    Does the infant not move even when stimulated but then stops?    Does the infant not move at all?    Is the infant restless and irritable?    Look for sunken eyes.    Pinch the skin of the abdomen. Does it go back:    Very slowly (longer than 2 seconds)?    or slowly?"
+    }
+  ],
+  "classification_groups": [
+    {
+      "routing_condition": "CLASSIFY JAUNDICE",
+      "classifications": [
+        {
+          "color": "pink",
+          "severity_level": "SEVERE",
+          "classification_name": "SEVERE JAUNDICE",
+          "sign_quantifier": null,
+          "sign_logic": "ANY",
+          "sign_min": null,
+          "triggering_signs": [
+            "Any jaundice if age less than 24 hours or",
+            "Yellow palms and soles at any age"
+          ],
+          "treatments": [
+            {
+              "text": "Treat to prevent low blood sugar",
+              "condition": null,
+              "footnote_refs": []
+            },
+            {
+              "text": "Refer URGENTLY to hospital",
+              "condition": null,
+              "footnote_refs": []
+            },
+            {
+              "text": "Advise mother how to keep the infant warm on the way to the hospital",
+              "condition": null,
+              "footnote_refs": []
+            }
+          ],
+          "follow_up": null,
+          "referral_required": true
+        },
+        {
+          "color": "yellow",
+          "severity_level": "MODERATE",
+          "classification_name": "JAUNDICE",
+          "sign_quantifier": null,
+          "sign_logic": "ALL",
+          "sign_min": null,
+          "triggering_signs": [
+            "Jaundice appearing after 24 hours of age and",
+            "Palms and soles not yellow"
+          ],
+          "treatments": [
+            {
+              "text": "Advise the mother to give home care for the young infant",
+              "condition": null,
+              "footnote_refs": []
+            },
+            {
+              "text": "Advise mother to return immediately if palms and soles appear yellow.",
+              "condition": null,
+              "footnote_refs": []
+            },
+            {
+              "text": "If the young infant is older than 14 days, refer to a hospital for assessment",
+              "condition": null,
+              "footnote_refs": []
+            },
+            {
+              "text": "Follow-up in 1 day",
+              "condition": null,
+              "footnote_refs": []
+            }
+          ],
+          "follow_up": "Follow-up in 1 day",
+          "referral_required": true
+        },
+        {
+          "color": "green",
+          "severity_level": "MILD",
+          "classification_name": "NO JAUNDICE",
+          "sign_quantifier": null,
+          "sign_logic": "ANY",
+          "sign_min": null,
+          "triggering_signs": [
+            "No jaundice"
+          ],
+          "treatments": [
+            {
+              "text": "Advise the mother to give home care for the young infant",
+              "condition": null,
+              "footnote_refs": []
+            }
+          ],
+          "follow_up": null,
+          "referral_required": false
+        }
+      ]
+    },
+    {
+      "routing_condition": "Classify DIARRHOEA for DEHYDRATION",
+      "classifications": [
+        {
+          "color": "pink",
+          "severity_level": "SEVERE",
+          "classification_name": "SEVERE DEHYDRATION",
+          "sign_quantifier": "Two of the following signs:",
+          "sign_logic": "N_OF",
+          "sign_min": 2,
+          "triggering_signs": [
+            "Movement only when stimulated or no movement at all",
+            "Sunken eyes",
+            "Skin pinch goes back very slowly."
+          ],
+          "treatments": [
+            {
+              "text": "Give fluid for severe dehydration (Plan C)",
+              "condition": "If infant has no other severe classification:",
+              "footnote_refs": []
+            },
+            {
+              "text": "Refer URGENTLY to hospital with mother giving frequent sips of ORS on the way",
+              "condition": "If infant also has another severe classification:",
+              "footnote_refs": []
+            },
+            {
+              "text": "Advise the mother to continue breastfeeding",
+              "condition": null,
+              "footnote_refs": []
+            }
+          ],
+          "follow_up": null,
+          "referral_required": true
+        },
+        {
+          "color": "yellow",
+          "severity_level": "MODERATE",
+          "classification_name": "SOME DEHYDRATION",
+          "sign_quantifier": "Two of the following signs:",
+          "sign_logic": "N_OF",
+          "sign_min": 2,
+          "triggering_signs": [
+            "Restless and irritable",
+            "Sunken eyes",
+            "Skin pinch goes back slowly."
+          ],
+          "treatments": [
+            {
+              "text": "Give fluid and breast milk for some dehydration (Plan B)",
+              "condition": null,
+              "footnote_refs": []
+            },
+            {
+              "text": "Refer URGENTLY to hospital with mother giving frequent sips of ORS on the way",
+              "condition": "If infant has any severe classification:",
+              "footnote_refs": []
+            },
+            {
+              "text": "Advise the mother to continue breastfeeding",
+              "condition": "If infant has any severe classification:",
+              "footnote_refs": []
+            },
+            {
+              "text": "Advise mother when to return immediately",
+              "condition": null,
+              "footnote_refs": []
+            },
+            {
+              "text": "Follow-up in 2 days if not improving",
+              "condition": null,
+              "footnote_refs": []
+            }
+          ],
+          "follow_up": "Follow-up in 2 days if not improving",
+          "referral_required": true
+        },
+        {
+          "color": "green",
+          "severity_level": "MILD",
+          "classification_name": "NO DEHYDRATION",
+          "sign_quantifier": "Not enough signs to classify as some or severe dehydration.",
+          "sign_logic": "ANY",
+          "sign_min": null,
+          "triggering_signs": [
+            "Not enough signs to classify as some or severe dehydration."
+          ],
+          "treatments": [
+            {
+              "text": "Give fluids to treat diarrhoea at home and continue breastfeeding (Plan A)",
+              "condition": null,
+              "footnote_refs": []
+            },
+            {
+              "text": "Advise mother when to return immediately",
+              "condition": null,
+              "footnote_refs": []
+            },
+            {
+              "text": "Follow-up in 2 days if not improving",
+              "condition": null,
+              "footnote_refs": []
+            }
+          ],
+          "follow_up": "Follow-up in 2 days if not improving",
+          "referral_required": false
+        }
+      ]
+    }
+  ],
+  "footnotes": {
+    "*": "What is diarrhoea in a young infant? A young infant has diarrhoea if the stools have changed from usual pattern and are many and watery (more water than faecal matter). The normally frequent or semi-solid stools of a breastfed baby are not diarrhoea.",
+    "**": ""
+  },
+  "cross_references": [
+    "Plan C",
+    "Plan B",
+    "Plan A",
+    "severe classification"
+  ],
+  "type": "graph",
+  "_meta": {
+    "page_no": 46,
+    "type": "graph",
+    "issues": [],
+    "passages": 6
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "expo": {
+    "name": "Clinical Decision Support",
+    "slug": "clinical-decision-support",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "platforms": ["ios", "android", "web"],
+    "web": {
+      "bundler": "metro"
+    },
+    "ios": {
+      "bundleIdentifier": "com.cds.clinicaldecisionsupport"
+    },
+    "android": {
+      "package": "com.cds.clinicaldecisionsupport"
+    }
+  }
+}

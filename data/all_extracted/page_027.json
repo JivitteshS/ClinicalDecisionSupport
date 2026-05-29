@@ -1,0 +1,158 @@
+{
+  "page_number": "23",
+  "section_heading": "TREAT THE HIV INFECTED CHILD",
+  "tables": [
+    {
+      "title": "Preferred and Alternative ARV Regimens",
+      "kind": "simple",
+      "row_key": "AGE",
+      "column_headers": [
+        "AGE",
+        "Preferred",
+        "Alternative",
+        "Children with TB/HIV Infection"
+      ],
+      "rows": [
+        {
+          "key": "Birth up to 3 YEARS",
+          "cells": {
+            "AGE": "Birth up to 3 YEARS",
+            "Preferred": "ABC or AZT + 3TC + LPV/r",
+            "Alternative": "ABC or AZT + 3TC + NVP",
+            "Children with TB/HIV Infection": "ABC or AZT + 3TC + NVP\nAZT + 3TC + ABC"
+          },
+          "footnote_refs": []
+        },
+        {
+          "key": "3 years and older",
+          "cells": {
+            "AGE": "3 years and older",
+            "Preferred": "ABC + 3TC + EFV",
+            "Alternative": "ABC or AZT + 3TC + EFV or NVP",
+            "Children with TB/HIV Infection": "ABC or AZT + 3TC + EFV\nAZT + 3TC + ABC"
+          },
+          "footnote_refs": []
+        }
+      ]
+    },
+    {
+      "title": "Give Antiretroviral Drugs (Fixed Dose Combinations)",
+      "kind": "matrix",
+      "row_key": "WEIGHT (Kg)",
+      "column_headers": [
+        "WEIGHT (Kg)",
+        "AZT/3TC Twice daily 60/30 mg tablet",
+        "AZT/3TC Twice daily 300/150 mg tablet",
+        "AZT/3TC/NVP Twice daily 60/30/50 mg tablet",
+        "AZT/3TC/NVP Twice daily 300/150/200 mg tablet",
+        "ABC/AZT/3TC Twice daily 60/60/30 mg tablet",
+        "ABC/AZT/3TC Twice daily 300/300/150 mg tablet",
+        "ABC/3TC Twice daily 60/30 mg tablet",
+        "ABC/3TC Twice daily 600/300 mg tablet"
+      ],
+      "rows": [
+        {
+          "key": "3 - 5.9",
+          "cells": {
+            "WEIGHT (Kg)": "3 - 5.9",
+            "AZT/3TC Twice daily 60/30 mg tablet": "1",
+            "AZT/3TC Twice daily 300/150 mg tablet": "",
+            "AZT/3TC/NVP Twice daily 60/30/50 mg tablet": "1",
+            "AZT/3TC/NVP Twice daily 300/150/200 mg tablet": "",
+            "ABC/AZT/3TC Twice daily 60/60/30 mg tablet": "1",
+            "ABC/AZT/3TC Twice daily 300/300/150 mg tablet": "",
+            "ABC/3TC Twice daily 60/30 mg tablet": "1",
+            "ABC/3TC Twice daily 600/300 mg tablet": ""
+          },
+          "footnote_refs": []
+        },
+        {
+          "key": "6 - 9.9",
+          "cells": {
+            "WEIGHT (Kg)": "6 - 9.9",
+            "AZT/3TC Twice daily 60/30 mg tablet": "1.5",
+            "AZT/3TC Twice daily 300/150 mg tablet": "",
+            "AZT/3TC/NVP Twice daily 60/30/50 mg tablet": "1.5",
+            "AZT/3TC/NVP Twice daily 300/150/200 mg tablet": "",
+            "ABC/AZT/3TC Twice daily 60/60/30 mg tablet": "1.5",
+            "ABC/AZT/3TC Twice daily 300/300/150 mg tablet": "",
+            "ABC/3TC Twice daily 60/30 mg tablet": "1.5",
+            "ABC/3TC Twice daily 600/300 mg tablet": ""
+          },
+          "footnote_refs": []
+        },
+        {
+          "key": "10 - 13.9",
+          "cells": {
+            "WEIGHT (Kg)": "10 - 13.9",
+            "AZT/3TC Twice daily 60/30 mg tablet": "2",
+            "AZT/3TC Twice daily 300/150 mg tablet": "",
+            "AZT/3TC/NVP Twice daily 60/30/50 mg tablet": "2",
+            "AZT/3TC/NVP Twice daily 300/150/200 mg tablet": "",
+            "ABC/AZT/3TC Twice daily 60/60/30 mg tablet": "2",
+            "ABC/AZT/3TC Twice daily 300/300/150 mg tablet": "",
+            "ABC/3TC Twice daily 60/30 mg tablet": "2",
+            "ABC/3TC Twice daily 600/300 mg tablet": ""
+          },
+          "footnote_refs": []
+        },
+        {
+          "key": "14 - 19.9",
+          "cells": {
+            "WEIGHT (Kg)": "14 - 19.9",
+            "AZT/3TC Twice daily 60/30 mg tablet": "2.5",
+            "AZT/3TC Twice daily 300/150 mg tablet": "",
+            "AZT/3TC/NVP Twice daily 60/30/50 mg tablet": "2.5",
+            "AZT/3TC/NVP Twice daily 300/150/200 mg tablet": "",
+            "ABC/AZT/3TC Twice daily 60/60/30 mg tablet": "2.5",
+            "ABC/AZT/3TC Twice daily 300/300/150 mg tablet": "",
+            "ABC/3TC Twice daily 60/30 mg tablet": "2.5",
+            "ABC/3TC Twice daily 600/300 mg tablet": ""
+          },
+          "footnote_refs": []
+        },
+        {
+          "key": "20 - 24.9",
+          "cells": {
+            "WEIGHT (Kg)": "20 - 24.9",
+            "AZT/3TC Twice daily 60/30 mg tablet": "3",
+            "AZT/3TC Twice daily 300/150 mg tablet": "",
+            "AZT/3TC/NVP Twice daily 60/30/50 mg tablet": "3",
+            "AZT/3TC/NVP Twice daily 300/150/200 mg tablet": "",
+            "ABC/AZT/3TC Twice daily 60/60/30 mg tablet": "3",
+            "ABC/AZT/3TC Twice daily 300/300/150 mg tablet": "",
+            "ABC/3TC Twice daily 60/30 mg tablet": "3",
+            "ABC/3TC Twice daily 600/300 mg tablet": ""
+          },
+          "footnote_refs": []
+        },
+        {
+          "key": "25 - 34.9",
+          "cells": {
+            "WEIGHT (Kg)": "25 - 34.9",
+            "AZT/3TC Twice daily 60/30 mg tablet": "",
+            "AZT/3TC Twice daily 300/150 mg tablet": "1",
+            "AZT/3TC/NVP Twice daily 60/30/50 mg tablet": "",
+            "AZT/3TC/NVP Twice daily 300/150/200 mg tablet": "1",
+            "ABC/AZT/3TC Twice daily 60/60/30 mg tablet": "",
+            "ABC/AZT/3TC Twice daily 300/300/150 mg tablet": "1",
+            "ABC/3TC Twice daily 60/30 mg tablet": "",
+            "ABC/3TC Twice daily 600/300 mg tablet": "0.5"
+          },
+          "footnote_refs": []
+        }
+      ]
+    }
+  ],
+  "instruction_blocks": [],
+  "callouts": [],
+  "footnotes": {},
+  "cross_references": [],
+  "type": "table",
+  "_meta": {
+    "page_no": 27,
+    "type": "table",
+    "issues": [],
+    "passages": 32
+  }
+}

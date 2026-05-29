@@ -1,0 +1,154 @@
+{
+  "page_number": "Page 5 of 76",
+  "section_heading": null,
+  "symptom_question": "Does the child have an ear problem?",
+  "assess": {
+    "ask": [
+      "Is there ear pain?",
+      "Is there ear discharge?",
+      "If yes, for how long?"
+    ],
+    "look_listen_feel": [
+      "Look for pus draining from the ear.",
+      "Feel for tender swelling behind the ear."
+    ],
+    "callouts": []
+  },
+  "measurement_rules": [],
+  "pre_classification_procedures": [],
+  "classification_groups": [
+    {
+      "routing_condition": "Classify EAR PROBLEM",
+      "classifications": [
+        {
+          "color": "pink",
+          "severity_level": "VERY SEVERE",
+          "classification_name": "MASTOIDITIS",
+          "sign_quantifier": null,
+          "sign_logic": "ANY",
+          "sign_min": null,
+          "triggering_signs": [
+            "Tender swelling behind the ear."
+          ],
+          "treatments": [
+            {
+              "text": "Give first dose of an appropriate antibiotic",
+              "condition": null,
+              "footnote_refs": []
+            },
+            {
+              "text": "Give first dose of paracetamol for pain",
+              "condition": null,
+              "footnote_refs": []
+            },
+            {
+              "text": "Refer URGENTLY to hospital",
+              "condition": null,
+              "footnote_refs": []
+            }
+          ],
+          "follow_up": null,
+          "referral_required": true
+        },
+        {
+          "color": "yellow",
+          "severity_level": "MODERATE",
+          "classification_name": "ACUTE EAR INFECTION",
+          "sign_quantifier": null,
+          "sign_logic": "ANY",
+          "sign_min": null,
+          "triggering_signs": [
+            "Pus is seen draining from the ear and discharge is reported for less than 14 days, or",
+            "Ear pain."
+          ],
+          "treatments": [
+            {
+              "text": "Give an antibiotic for 5 days",
+              "condition": null,
+              "footnote_refs": []
+            },
+            {
+              "text": "Give paracetamol for pain",
+              "condition": null,
+              "footnote_refs": []
+            },
+            {
+              "text": "Dry the ear by wicking",
+              "condition": null,
+              "footnote_refs": []
+            },
+            {
+              "text": "Follow-up in 5 days",
+              "condition": null,
+              "footnote_refs": []
+            }
+          ],
+          "follow_up": "Follow-up in 5 days",
+          "referral_required": false
+        },
+        {
+          "color": "yellow",
+          "severity_level": "MODERATE",
+          "classification_name": "CHRONIC EAR INFECTION",
+          "sign_quantifier": null,
+          "sign_logic": "ANY",
+          "sign_min": null,
+          "triggering_signs": [
+            "Pus is seen draining from the ear and discharge is reported for 14 days or more."
+          ],
+          "treatments": [
+            {
+              "text": "Dry the ear by wicking",
+              "condition": null,
+              "footnote_refs": []
+            },
+            {
+              "text": "Treat with topical quinolone eardrops for 14 days",
+              "condition": null,
+              "footnote_refs": []
+            },
+            {
+              "text": "Follow-up in 5 days",
+              "condition": null,
+              "footnote_refs": []
+            }
+          ],
+          "follow_up": "Follow-up in 5 days",
+          "referral_required": false
+        },
+        {
+          "color": "green",
+          "severity_level": "MILD",
+          "classification_name": "NO EAR INFECTION",
+          "sign_quantifier": null,
+          "sign_logic": "ALL",
+          "sign_min": null,
+          "triggering_signs": [
+            "No ear pain and No pus seen draining from the ear."
+          ],
+          "treatments": [
+            {
+              "text": "No treatment",
+              "condition": null,
+              "footnote_refs": []
+            }
+          ],
+          "follow_up": null,
+          "referral_required": false
+        }
+      ]
+    }
+  ],
+  "footnotes": {
+    "*": "",
+    "**": ""
+  },
+  "cross_references": [],
+  "type": "graph",
+  "_meta": {
+    "page_no": 9,
+    "type": "graph",
+    "issues": [],
+    "passages": 4
+  }
+}

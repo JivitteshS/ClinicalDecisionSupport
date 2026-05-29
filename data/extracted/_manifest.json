@@ -1,0 +1,22 @@
+[
+  {
+    "page_no": 6,
+    "type": "graph",
+    "status": "ok (3 passages, 1 issues)"
+  },
+  {
+    "page_no": 7,
+    "type": "graph",
+    "status": "ok (6 passages)"
+  },
+  {
+    "page_no": 15,
+    "type": "table",
+    "status": "ok (9 passages)"
+  },
+  {
+    "page_no": 17,
+    "type": "text",
+    "status": "ok (1 passages)"
+  }
+]

@@ -1,0 +1,237 @@
+{
+  "page_number": "Page 3 of 76",
+  "section_heading": null,
+  "symptom_question": "Does the child have diarrhoea?",
+  "assess": {
+    "ask": [
+      "For how long?",
+      "Is there blood in the stool?"
+    ],
+    "look_listen_feel": [
+      "Look at the child's general condition. Is the child:",
+      "Lethargic or unconscious?",
+      "Restless and irritable?",
+      "Look for sunken eyes.",
+      "Offer the child fluid. Is the child:",
+      "Not able to drink or drinking poorly?",
+      "Drinking eagerly, thirsty?",
+      "Pinch the skin of the abdomen. Does it go back:",
+      "Very slowly (longer than 2 seconds)?",
+      "Slowly?"
+    ],
+    "callouts": []
+  },
+  "measurement_rules": [],
+  "pre_classification_procedures": [],
+  "classification_groups": [
+    {
+      "routing_condition": "for DEHYDRATION",
+      "classifications": [
+        {
+          "color": "pink",
+          "severity_level": "SEVERE",
+          "classification_name": "SEVERE DEHYDRATION",
+          "sign_quantifier": "Two of the following signs:",
+          "sign_logic": "N_OF",
+          "sign_min": 2,
+          "triggering_signs": [
+            "Lethargic or unconscious",
+            "Sunken eyes",
+            "Not able to drink or drinking poorly",
+            "Skin pinch goes back very slowly."
+          ],
+          "treatments": [
+            {
+              "text": "Give fluid for severe dehydration (Plan C)",
+              "condition": "If child has no other severe classification:",
+              "footnote_refs": []
+            },
+            {
+              "text": "Refer URGENTLY to hospital with mother giving frequent sips of ORS on the way",
+              "condition": "If child also has another severe classification:",
+              "footnote_refs": []
+            },
+            {
+              "text": "Advise the mother to continue breastfeeding",
+              "condition": "If child also has another severe classification:",
+              "footnote_refs": []
+            },
+            {
+              "text": "If child is 2 years or older and there is cholera in your area, give antibiotic for cholera",
+              "condition": null,
+              "footnote_refs": []
+            }
+          ],
+          "follow_up": null,
+          "referral_required": true
+        },
+        {
+          "color": "yellow",
+          "severity_level": "MODERATE",
+          "classification_name": "SOME DEHYDRATION",
+          "sign_quantifier": "Two of the following signs:",
+          "sign_logic": "N_OF",
+          "sign_min": 2,
+          "triggering_signs": [
+            "Restless, irritable",
+            "Sunken eyes",
+            "Drinks eagerly, thirsty",
+            "Skin pinch goes back slowly."
+          ],
+          "treatments": [
+            {
+              "text": "Give fluid, zinc supplements, and food for some dehydration (Plan B)",
+              "condition": null,
+              "footnote_refs": []
+            },
+            {
+              "text": "Refer URGENTLY to hospital with mother giving frequent sips of ORS on the way",
+              "condition": "If child also has a severe classification:",
+              "footnote_refs": []
+            },
+            {
+              "text": "Advise the mother to continue breastfeeding",
+              "condition": "If child also has a severe classification:",
+              "footnote_refs": []
+            },
+            {
+              "text": "Advise mother when to return immediately",
+              "condition": null,
+              "footnote_refs": []
+            }
+          ],
+          "follow_up": "Follow-up in 5 days if not improving",
+          "referral_required": false
+        },
+        {
+          "color": "green",
+          "severity_level": "MILD",
+          "classification_name": "NO DEHYDRATION",
+          "sign_quantifier": "Not enough signs to classify as some or severe dehydration.",
+          "sign_logic": "ANY",
+          "sign_min": null,
+          "triggering_signs": [
+            "Lethargic or unconscious",
+            "Restless, irritable",
+            "Sunken eyes",
+            "Not able to drink or drinking poorly",
+            "Drinks eagerly, thirsty",
+            "Skin pinch goes back very slowly.",
+            "Skin pinch goes back slowly."
+          ],
+          "treatments": [
+            {
+              "text": "Give fluid, zinc supplements, and food to treat diarrhoea at home (Plan A)",
+              "condition": null,
+              "footnote_refs": []
+            },
+            {
+              "text": "Advise mother when to return immediately",
+              "condition": null,
+              "footnote_refs": []
+            }
+          ],
+          "follow_up": "Follow-up in 5 days if not improving",
+          "referral_required": false
+        }
+      ]
+    },
+    {
+      "routing_condition": "and if diarrhoea 14 days or more",
+      "classifications": [
+        {
+          "color": "pink",
+          "severity_level": "SEVERE",
+          "classification_name": "SEVERE PERSISTENT DIARRHOEA",
+          "sign_quantifier": null,
+          "sign_logic": "ANY",
+          "sign_min": null,
+          "triggering_signs": [
+            "Dehydration present."
+          ],
+          "treatments": [
+            {
+              "text": "Treat dehydration before referral",
+              "condition": "unless the child has another severe classification",
+              "footnote_refs": []
+            },
+            {
+              "text": "Refer to hospital",
+              "condition": null,
+              "footnote_refs": []
+            }
+          ],
+          "follow_up": null,
+          "referral_required": true
+        },
+        {
+          "color": "yellow",
+          "severity_level": "MODERATE",
+          "classification_name": "PERSISTENT DIARRHOEA",
+          "sign_quantifier": null,
+          "sign_logic": "ANY",
+          "sign_min": null,
+          "triggering_signs": [
+            "No dehydration."
+          ],
+          "treatments": [
+            {
+              "text": "Advise the mother on feeding a child who has PERSISTENT DIARRHOEA",
+              "condition": null,
+              "footnote_refs": []
+            },
+            {
+              "text": "Give multivitamins and minerals (including zinc) for 14 days",
+              "condition": null,
+              "footnote_refs": []
+            }
+          ],
+          "follow_up": "Follow-up in 5 days",
+          "referral_required": false
+        }
+      ]
+    },
+    {
+      "routing_condition": "and if blood in stool",
+      "classifications": [
+        {
+          "color": "yellow",
+          "severity_level": "MODERATE",
+          "classification_name": "DYSENTERY",
+          "sign_quantifier": null,
+          "sign_logic": "ANY",
+          "sign_min": null,
+          "triggering_signs": [
+            "Blood in the stool."
+          ],
+          "treatments": [
+            {
+              "text": "Give ciprofloxacin for 3 days",
+              "condition": null,
+              "footnote_refs": []
+            }
+          ],
+          "follow_up": "Follow-up in 3 days",
+          "referral_required": false
+        }
+      ]
+    }
+  ],
+  "footnotes": {
+    "*": "[illegible]",
+    "**": "[illegible]"
+  },
+  "cross_references": [
+    "Plan C",
+    "Plan B",
+    "Plan A",
+    "ORS"
+  ],
+  "type": "graph",
+  "_meta": {
+    "page_no": 7,
+    "type": "graph",
+    "issues": [],
+    "passages": 6
+  }
+}

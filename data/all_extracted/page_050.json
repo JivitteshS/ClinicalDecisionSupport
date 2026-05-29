@@ -1,0 +1,57 @@
+{
+  "page_number": "46",
+  "section_heading": "THEN CHECK THE YOUNG INFANT'S IMMUNIZATION AND VITAMIN A STATUS:",
+  "tables": [
+    {
+      "title": "IMMUNIZATION SCHEDULE:",
+      "kind": "schedule",
+      "row_key": "AGE",
+      "column_headers": [
+        "AGE",
+        "VACCINE",
+        "VITAMIN A"
+      ],
+      "rows": [
+        {
+          "key": "Birth",
+          "cells": {
+            "AGE": "Birth",
+            "VACCINE": "BCG OPV-0 Hep B0",
+            "VITAMIN A": "200 000 IU to the mother within 6 weeks of delivery"
+          },
+          "footnote_refs": []
+        },
+        {
+          "key": "6 weeks",
+          "cells": {
+            "AGE": "6 weeks",
+            "VACCINE": "DPT+HIB-1 OPV-1 Hep B1 RTV1 PCV1",
+            "VITAMIN A": ""
+          },
+          "footnote_refs": []
+        }
+      ]
+    }
+  ],
+  "instruction_blocks": [
+    {
+      "heading": null,
+      "text": "Give all missed doses on this visit. / Include sick infants unless being referred. / Advise the caretaker when to return for the next dose.",
+      "footnote_refs": []
+    }
+  ],
+  "callouts": [
+    "ASSESS OTHER PROBLEMS",
+    "ASSESS THE MOTHER'S HEALTH NEEDS",
+    "Nutritional status and anaemia, contraception. Check hygienic practices."
+  ],
+  "footnotes": {},
+  "cross_references": [],
+  "type": "table",
+  "_meta": {
+    "page_no": 50,
+    "type": "table",
+    "issues": [],
+    "passages": 6
+  }
+}

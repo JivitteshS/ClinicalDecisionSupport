@@ -1,0 +1,93 @@
+{
+  "page_number": "Page 9 of 76",
+  "section_heading": "THEN CHECK THE CHILD'S IMMUNIZATION, VITAMIN A AND DEWORMING STATUS",
+  "tables": [
+    {
+      "title": "IMMUNIZATION SCHEDULE:",
+      "kind": "schedule",
+      "row_key": "AGE",
+      "column_headers": [
+        "VACCINE"
+      ],
+      "rows": [
+        {
+          "key": "Birth",
+          "cells": {
+            "VACCINE": "BCG* OPV-0 Hep B0"
+          },
+          "footnote_refs": [
+            "*"
+          ]
+        },
+        {
+          "key": "6 weeks",
+          "cells": {
+            "VACCINE": "DPT+HIB-1 OPV-1 Hep B1 RTV1 PCV1***"
+          },
+          "footnote_refs": [
+            "***"
+          ]
+        },
+        {
+          "key": "10 weeks",
+          "cells": {
+            "VACCINE": "DPT+HIB-2 OPV-2 Hep B2 RTV2 PCV2"
+          },
+          "footnote_refs": []
+        },
+        {
+          "key": "14 weeks",
+          "cells": {
+            "VACCINE": "DPT+HIB-3 OPV-3 Hep B3 RTV3 PCV3"
+          },
+          "footnote_refs": []
+        },
+        {
+          "key": "9 months",
+          "cells": {
+            "VACCINE": "Measles **"
+          },
+          "footnote_refs": [
+            "**"
+          ]
+        },
+        {
+          "key": "18 months",
+          "cells": {
+            "VACCINE": "DPT"
+          },
+          "footnote_refs": []
+        }
+      ]
+    }
+  ],
+  "instruction_blocks": [
+    {
+      "heading": "VITAMIN A SUPPLEMENTATION",
+      "text": "Give every child a dose of Vitamin A every six months from the age of 6 months. Record the dose on the child's chart.",
+      "footnote_refs": []
+    },
+    {
+      "heading": "ROUTINE WORM TREATMENT",
+      "text": "Give every child mebendazole every 6 months from the age of one year. Record the dose on the child's card.",
+      "footnote_refs": []
+    }
+  ],
+  "callouts": [
+    "ASSESS OTHER PROBLEMS:",
+    "MAKE SURE CHILD WITH ANY GENERAL DANGER SIGN IS REFERRED after first dose of an appropriate antibiotic and other urgent treatments. Treat all children with a general danger sign to prevent low blood sugar."
+  ],
+  "footnotes": {
+    "*": "Children who are HIV positive or unknown HIV status with symptoms consistent with HIV should not be vaccinated.",
+    "**": "Second dose of measles vaccine may be given at any opportunistic moment during periodic supplementary immunization activities as early as one month following the first dose.",
+    "***": "HIV-positive infants and pre-term neonates who have received 3 primary vaccine doses before 12 months of age may benefit from a booster dose in the second year of life."
+  },
+  "cross_references": [],
+  "type": "table",
+  "_meta": {
+    "page_no": 13,
+    "type": "table",
+    "issues": [],
+    "passages": 10
+  }
+}

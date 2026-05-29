@@ -1,0 +1,266 @@
+{
+  "page_number": "Page 20 of 76",
+  "section_heading": "GIVE EXTRA FLUID FOR DIARRHOEA AND CONTINUE FEEDING",
+  "symptom_question": "Can you give intravenous (IV) fluid immediately?",
+  "assess": {
+    "ask": [
+      "Can you give intravenous (IV) fluid immediately?",
+      "Is IV treatment available nearby (within 30 minutes)?",
+      "Are you trained to use a naso-gastric (NG) tube for rehydration?",
+      "Can the child drink?"
+    ],
+    "look_listen_feel": [],
+    "callouts": [
+      "START HERE"
+    ]
+  },
+  "measurement_rules": [
+    {
+      "name": "IV fluid volumes and timing",
+      "by_age": [
+        {
+          "age_band": "Infants (under 12 months)",
+          "threshold": "First give 30 ml/kg in 1 hour* Then give 70 ml/kg in: 5 hours"
+        },
+        {
+          "age_band": "Children (12 months up to 5 years)",
+          "threshold": "First give 30 ml/kg in 30 minutes* Then give 70 ml/kg in: 2 1/2 hours"
+        },
+        {
+          "age_band": "All ages",
+          "threshold": "Give 100 ml/kg Ringer's Lactate Solution (or, if not available, normal saline), divided as follows:"
+        },
+        {
+          "age_band": "ORS by mouth",
+          "threshold": "Also give ORS (about 5 ml/kg/hour) as soon as the child can drink: usually after 3-4 hours (infants) or 1-2 hours (children)."
+        }
+      ]
+    }
+  ],
+  "pre_classification_procedures": [
+    {
+      "condition": "Can you give intravenous (IV) fluid immediately? YES",
+      "action": "Start IV fluid immediately. If the child can drink, give ORS by mouth while the drip is set up. Give 100 ml/kg Ringer's Lactate Solution (or, if not available, normal saline), divided as follows:"
+    }
+  ],
+  "classification_groups": [
+    {
+      "routing_condition": "Can you give intravenous (IV) fluid immediately? YES→",
+      "classifications": [
+        {
+          "color": "pink",
+          "severity_level": "SEVERE",
+          "classification_name": "Start IV fluid immediately.",
+          "sign_quantifier": null,
+          "sign_logic": "ANY",
+          "sign_min": null,
+          "triggering_signs": [
+            "Can you give intravenous (IV) fluid immediately? YES"
+          ],
+          "treatments": [
+            {
+              "text": "Start IV fluid immediately. If the child can drink, give ORS by mouth while the drip is set up. Give 100 ml/kg Ringer's Lactate Solution (or, if not available, normal saline), divided as follows:",
+              "condition": null,
+              "footnote_refs": []
+            },
+            {
+              "text": "Infants (under 12 months)  First give 30 ml/kg in 1 hour*  Then give 70 ml/kg in 5 hours",
+              "condition": null,
+              "footnote_refs": [
+                "*"
+              ]
+            },
+            {
+              "text": "Children (12 months up to 5 years)  First give 30 ml/kg in 30 minutes*  Then give 70 ml/kg in 2 1/2 hours",
+              "condition": null,
+              "footnote_refs": [
+                "*"
+              ]
+            },
+            {
+              "text": "Repeat once if radial pulse is still very weak or not detectable.",
+              "condition": null,
+              "footnote_refs": [
+                "*"
+              ]
+            },
+            {
+              "text": "Reassess the child every 1-2 hours. If hydration status is not improving, give the IV drip more rapidly.",
+              "condition": null,
+              "footnote_refs": []
+            },
+            {
+              "text": "Also give ORS (about 5 ml/kg/hour) as soon as the child can drink: usually after 3-4 hours (infants) or 1-2 hours (children).",
+              "condition": null,
+              "footnote_refs": []
+            }
+          ],
+          "follow_up": "Reassess an infant after 6 hours and a child after 3 hours. Classify dehydration. Then choose the appropriate plan (A, B, or C) to continue treatment.",
+          "referral_required": false
+        }
+      ]
+    },
+    {
+      "routing_condition": "Can you give intravenous (IV) fluid immediately? NO → Is IV treatment available nearby (within 30 minutes)? YES→",
+      "classifications": [
+        {
+          "color": "pink",
+          "severity_level": "SEVERE",
+          "classification_name": "Refer URGENTLY to hospital for IV treatment.",
+          "sign_quantifier": null,
+          "sign_logic": "ANY",
+          "sign_min": null,
+          "triggering_signs": [
+            "Is IV treatment available nearby (within 30 minutes)? YES"
+          ],
+          "treatments": [
+            {
+              "text": "Refer URGENTLY to hospital for IV treatment.",
+              "condition": null,
+              "footnote_refs": []
+            },
+            {
+              "text": "If the child can drink, provide the mother with ORS solution and show her how to give frequent sips during the trip or give ORS by naso-gastric tube.",
+              "condition": null,
+              "footnote_refs": []
+            }
+          ],
+          "follow_up": null,
+          "referral_required": true
+        }
+      ]
+    },
+    {
+      "routing_condition": "Can you give intravenous (IV) fluid immediately? NO → Is IV treatment available nearby (within 30 minutes)? NO → Are you trained to use a naso-gastric (NG) tube for rehydration? YES→",
+      "classifications": [
+        {
+          "color": "pink",
+          "severity_level": "SEVERE",
+          "classification_name": "Start rehydration by tube (or mouth) with ORS solution: give 20 ml/kg/hour for 6 hours (total of 120 ml/kg).",
+          "sign_quantifier": null,
+          "sign_logic": "ANY",
+          "sign_min": null,
+          "triggering_signs": [
+            "Are you trained to use a naso-gastric (NG) tube for rehydration? YES"
+          ],
+          "treatments": [
+            {
+              "text": "Start rehydration by tube (or mouth) with ORS solution: give 20 ml/kg/hour for 6 hours (total of 120 ml/kg).",
+              "condition": null,
+              "footnote_refs": []
+            },
+            {
+              "text": "Reassess the child every 1-2 hours while waiting for transfer:",
+              "condition": null,
+              "footnote_refs": []
+            },
+            {
+              "text": "If there is repeated vomiting or increasing abdominal distension, give the fluid more slowly.",
+              "condition": "If there is repeated vomiting or increasing abdominal distension,",
+              "footnote_refs": []
+            },
+            {
+              "text": "If hydration status is not improving after 3 hours, send the child for IV therapy.",
+              "condition": "If hydration status is not improving after 3 hours,",
+              "footnote_refs": []
+            },
+            {
+              "text": "After 6 hours, reassess the child. Classify dehydration. Then choose the appropriate plan (A, B or C) to continue treatment.",
+              "condition": null,
+              "footnote_refs": []
+            }
+          ],
+          "follow_up": null,
+          "referral_required": true
+        }
+      ]
+    },
+    {
+      "routing_condition": "Can you give intravenous (IV) fluid immediately? NO → Is IV treatment available nearby (within 30 minutes)? NO → Are you trained to use a naso-gastric (NG) tube for rehydration? NO → Can the child drink? YES→",
+      "classifications": [
+        {
+          "color": "pink",
+          "severity_level": "SEVERE",
+          "classification_name": "Start rehydration by tube (or mouth) with ORS solution: give 20 ml/kg/hour for 6 hours (total of 120 ml/kg).",
+          "sign_quantifier": null,
+          "sign_logic": "ANY",
+          "sign_min": null,
+          "triggering_signs": [
+            "Can the child drink? YES"
+          ],
+          "treatments": [
+            {
+              "text": "Start rehydration by tube (or mouth) with ORS solution: give 20 ml/kg/hour for 6 hours (total of 120 ml/kg).",
+              "condition": null,
+              "footnote_refs": []
+            },
+            {
+              "text": "Reassess the child every 1-2 hours while waiting for transfer:",
+              "condition": null,
+              "footnote_refs": []
+            },
+            {
+              "text": "If there is repeated vomiting or increasing abdominal distension, give the fluid more slowly.",
+              "condition": "If there is repeated vomiting or increasing abdominal distension,",
+              "footnote_refs": []
+            },
+            {
+              "text": "If hydration status is not improving after 3 hours, send the child for IV therapy.",
+              "condition": "If hydration status is not improving after 3 hours,",
+              "footnote_refs": []
+            },
+            {
+              "text": "After 6 hours, reassess the child. Classify dehydration. Then choose the appropriate plan (A, B or C) to continue treatment.",
+              "condition": null,
+              "footnote_refs": []
+            }
+          ],
+          "follow_up": null,
+          "referral_required": true
+        }
+      ]
+    },
+    {
+      "routing_condition": "Can you give intravenous (IV) fluid immediately? NO → Is IV treatment available nearby (within 30 minutes)? NO → Are you trained to use a naso-gastric (NG) tube for rehydration? NO → Can the child drink? NO→",
+      "classifications": [
+        {
+          "color": "pink",
+          "severity_level": "SEVERE",
+          "classification_name": "Refer URGENTLY to hospital for IV or NG treatment",
+          "sign_quantifier": null,
+          "sign_logic": "ANY",
+          "sign_min": null,
+          "triggering_signs": [
+            "Can the child drink? NO"
+          ],
+          "treatments": [
+            {
+              "text": "Refer URGENTLY to hospital for IV or NG treatment",
+              "condition": null,
+              "footnote_refs": []
+            }
+          ],
+          "follow_up": null,
+          "referral_required": true
+        }
+      ]
+    }
+  ],
+  "footnotes": {
+    "*": "Repeat once if radial pulse is still very weak or not detectable.",
+    "**": "NOTE: If the child is not referred to hospital, observe the child at least 6 hours after rehydration to be sure the mother can maintain hydration giving the child ORS solution by mouth."
+  },
+  "cross_references": [
+    "Plan C",
+    "ORS",
+    "naso-gastric (NG) tube",
+    "Plan A, B or C"
+  ],
+  "type": "graph",
+  "_meta": {
+    "page_no": 24,
+    "type": "graph",
+    "issues": [],
+    "passages": 5
+  }
+}

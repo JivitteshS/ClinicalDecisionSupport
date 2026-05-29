@@ -1,0 +1,9 @@
+[IDENTIFY SKIN PROBLEM] IF SKIN HAS BLISTERS/SORES/PUSTULES. CLASSIFY AS: CHIKEN POX: : ; SIGNS: Vesicles over body. Vesicles appear progressively over days and form scabs after they rupture; CLASSIFY AS:: CHIKEN POX; TREATMENT: Treat itching as above / Refer URGENTLY if pneumonia or jaundice appear; UNIQUE FEATURES IN HIV: Presentation atypical only if child is immunocompromised / Duration of disease longer / Complications more frequent / Chronic infection with continued appearance of new lesions for >1 month; typical vesicles evolve into nonhealing ulcers that become necrotic, crusted, and hyperkeratotic.
+
+---
+
+[IDENTIFY SKIN PROBLEM] IF SKIN HAS BLISTERS/SORES/PUSTULES. CLASSIFY AS: HERPES ZOSTER: : ; SIGNS: Vesicles in one area on one side of body with intense pain or scars plus shooting pain. Herpes zoster is uncommon in children except where they are immuno-compromised, for example if infected with HIV; CLASSIFY AS:: HERPES ZOSTER; TREATMENT: Keep lesions clean and dry. Use local antiseptic / If eye involved give acyclovir 20 mg/kg 4 times daily for 5 days / Give pain relief / Follow-up in 7 days; UNIQUE FEATURES IN HIV: Duration of disease longer / Haemorrhagic vesicles; necrotic ulceration / Rarely recurrent, disseminated or multi-dermatomal / Is a Clinical stage 2 defining disease
+
+---
+
+[IDENTIFY SKIN PROBLEM] IF SKIN HAS BLISTERS/SORES/PUSTULES. CLASSIFY AS: IMPETIGO OR FOLLICULITIS: : ; SIGNS: Red, tender, warm crusts or small lesions; CLASSIFY AS:: IMPETIGO OR FOLLICULITIS; TREATMENT: Clean sores with antiseptic / Drain pus if fluctuant / Start cloxacillin if size >4cm or red streaks or tender nodes or multiple abscesses for 5 days (25-50 mg/kg every 6 hours) / Refer URGENTLY if child has fever and / or or if infection extends to the muscle.; UNIQUE FEATURES IN HIV:

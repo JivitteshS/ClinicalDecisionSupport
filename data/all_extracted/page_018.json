@@ -1,0 +1,77 @@
+{
+  "page_number": "Page 14 of 76",
+  "section_heading": "TEACH THE MOTHER TO GIVE ORAL DRUGS AT HOME",
+  "tables": [
+    {
+      "title": "Give Iron*",
+      "kind": "schedule",
+      "row_key": "AGE or WEIGHT",
+      "column_headers": [
+        "AGE or WEIGHT",
+        "IRON/FOLATE TABLET / Ferrous sulfate 200 mg + 250 μg Folate (60 mg elemental iron)",
+        "IRON SYRUP / Ferrous fumarate 100 mg per 5 ml (20 mg elemental iron per ml)"
+      ],
+      "rows": [
+        {
+          "key": "2 months up to 4 months (4 - <6 kg)",
+          "cells": {
+            "AGE or WEIGHT": "2 months up to 4 months (4 - <6 kg)",
+            "IRON/FOLATE TABLET / Ferrous sulfate 200 mg + 250 μg Folate (60 mg elemental iron)": "",
+            "IRON SYRUP / Ferrous fumarate 100 mg per 5 ml (20 mg elemental iron per ml)": "1.00 ml (< 1/4 tsp.)"
+          },
+          "footnote_refs": []
+        },
+        {
+          "key": "4 months up to 12 months (6 - <10 kg)",
+          "cells": {
+            "AGE or WEIGHT": "4 months up to 12 months (6 - <10 kg)",
+            "IRON/FOLATE TABLET / Ferrous sulfate 200 mg + 250 μg Folate (60 mg elemental iron)": "",
+            "IRON SYRUP / Ferrous fumarate 100 mg per 5 ml (20 mg elemental iron per ml)": "1.25 ml (1/4 tsp.)"
+          },
+          "footnote_refs": []
+        },
+        {
+          "key": "12 months up to 3 years (10 - <14 kg)",
+          "cells": {
+            "AGE or WEIGHT": "12 months up to 3 years (10 - <14 kg)",
+            "IRON/FOLATE TABLET / Ferrous sulfate 200 mg + 250 μg Folate (60 mg elemental iron)": "1/2 tablet",
+            "IRON SYRUP / Ferrous fumarate 100 mg per 5 ml (20 mg elemental iron per ml)": "2.00 ml (<1/2 tsp.)"
+          },
+          "footnote_refs": []
+        },
+        {
+          "key": "3 years up to 5 years (14 - 19 kg)",
+          "cells": {
+            "AGE or WEIGHT": "3 years up to 5 years (14 - 19 kg)",
+            "IRON/FOLATE TABLET / Ferrous sulfate 200 mg + 250 μg Folate (60 mg elemental iron)": "1/2 tablet",
+            "IRON SYRUP / Ferrous fumarate 100 mg per 5 ml (20 mg elemental iron per ml)": "2.5 ml (1/2 tsp.)"
+          },
+          "footnote_refs": []
+        }
+      ]
+    }
+  ],
+  "instruction_blocks": [
+    {
+      "heading": "Give Iron*",
+      "text": "Give one dose daily for 14 days.",
+      "footnote_refs": [
+        "*"
+      ]
+    }
+  ],
+  "callouts": [
+    "TEACH THE MOTHER TO GIVE ORAL DRUGS AT HOME / Follow the instructions below for every oral drug to be given at home. / Also follow the instructions listed with each drug's dosage table."
+  ],
+  "footnotes": {
+    "*": "Children with severe acute malnutrition who are receiving ready-to-use therapeutic food (RUTF) should not be given Iron."
+  },
+  "cross_references": [],
+  "type": "table",
+  "_meta": {
+    "page_no": 18,
+    "type": "table",
+    "issues": [],
+    "passages": 6
+  }
+}
