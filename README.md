@@ -1,273 +1,269 @@
-# Clinical Decision Support App
+# Clinical Decision Support
 
-> Offline, privacy-first AI assistant for healthcare workers in low-resource settings.
+A retrieval-augmented question-answering system for WHO IMCI (Integrated
+Management of Childhood Illness) protocols, designed for healthcare
+workers in low-resource settings.
 
-A nurse or paramedic in a rural clinic can ask "What's the max amoxicillin dose for a 12 kg child?" and get an evidence-based answer **instantly, without internet**, from a fine-tuned Llama 3.2 3B model augmented with WHO guidelines and drug references.
+A nurse or paramedic can ask, *"Child with chest indrawing and fast
+breathing — classification and antibiotic?"* and receive a grounded,
+verbatim, citation-backed clinical answer derived from the IMCI chart
+booklet.
 
----
-
-## Why this project stands out
-
-| Skill demonstrated | How |
-|---|---|
-| On-device / edge LLM inference | llama-cpp-python with GGUF quantisation |
-| RAG on constrained hardware | LanceDB + SentenceTransformers, no cloud |
-| LLM fine-tuning | Unsloth + QLoRA on MedMCQA / MedQA |
-| Production API design | FastAPI with lifespan, Pydantic v2, CORS |
-| Mobile AI app | React Native, AsyncStorage, offline-first |
-| Healthcare domain | WHO guidelines, drug dosing, triage protocols |
 
 ---
 
-## Folder structure
+## Current status
+
+| Component | Status | What's used  |
+|---|---|---|
+| PDF extraction (per-page, type-aware) | Working | Azure OpenAI GPT-5-mini (vision) + PyMuPDF |
+| Structured chunking + RAG store | Working | SQLite + `sqlite-vec` + FTS5 |
+| Hybrid retrieval (BM25 + vector, weighted RRF) | Working | `all-MiniLM-L6-v2` |
+| Cross-encoder rerank | Working | `cross-encoder/ms-marco-MiniLM-L-6-v2` |
+| Answer generation | Working | Azure OpenAI GPT-5-mini, structured output |
+| FastAPI backend | Working | `backend/api.py` (`/ask`, `/health`, `/suggestions`) |
+| Streamlit frontend | Tested on Windows UI | `frontend/app.py` |
+| On-device LLM (Llama 3.2 3B GGUF) | Scaffolded, not active | `backend/main.py` + `backend/inference/` |
+| React Native mobile app | Scaffolded, not tested | `mobile/` |
+| Fine-tuning pipeline | Scaffolded | `finetune/` |
+
+---
+
+## Phase 1 pipeline (what runs today)
+
+```
+question
+   │
+   ▼
+[ query expansion: medical abbreviation synonyms ]
+   │
+   ▼
+[ hybrid retrieval ]
+     BM25 (FTS5)  ┐
+                  ├─►  weighted RRF fusion ──► keyword/drug filter
+     vector KNN ──┘     (BM25_WEIGHT=1.3, VEC_WEIGHT=1.0)
+   │
+   ▼
+[ cross-encoder rerank → top 5 passages ]
+   │
+   ▼
+[ Azure OpenAI GPT-5-mini ]
+     system prompt forces verbatim, four-field output:
+     CLASSIFICATION / KEY SIGNS / ACTION / CITATION
+   │
+   ▼
+JSON response (parsed fields + raw + retrieved passages + latency)
+```
+
+Key safety rules baked into the prompt:
+- Every clinical word must be verbatim from the retrieved passages.
+- Fallback: `NOT COVERED — consult a clinician`.
+- If `severity ∈ {SEVERE, VERY SEVERE}` or `referral_required = yes`,
+  the `ACTION` field is prefixed with `URGENT REFERRAL TO HOSPITAL`.
+
+---
+
+## Design decisions
+
+A short summary; the full set is in [`ARCHITECTURE_DECISIONS.md`](ARCHITECTURE_DECISIONS.md)
+and the notebook subsystem README at [`notebooks/README.md`](notebooks/README.md).
+
+- **Page-type-aware extraction.** Each PDF page is first classified
+  (`graph`, `table`, `text`, `table_of_contents`, `other`) then routed
+  to a type-specific schema. A single universal prompt loses row/column
+  and decision-flow bindings on dense clinical pages.
+- **Per-classification chunking, not per-page.** A page with three
+  severity branches becomes three retrievable chunks, each a complete
+  self-contained decision (signs → classification → treatment).
+- **Embed-lean / return-rich.** What we embed (a lean discriminative
+  string) is not what we return (the rich verbatim passage + structured
+  JSON payload). Lean strings keep sibling branches separable in vector
+  space; rich payloads preserve verbatim doses and an audit trail.
+- **Hybrid search with BM25 over-weighted (1.3 vs 1.0).** Pure dense
+  search blurs drug names; for clinical use that is a safety issue, so
+  exact-term recall is weighted higher than semantic similarity.
+- **Cross-encoder rerank.** A lightweight `ms-marco-MiniLM-L-6-v2`
+  rerank over the fused top-N catches cases where RRF order is close.
+- **Required-term filter.** If the query mentions a drug or a
+  classification name, candidates that do not contain that term are
+  dropped before reranking — prevents near-miss substitutions.
+- **SQLite + sqlite-vec + FTS5 as the store.** Embedded, on-device
+  portable. Same code will ship inside a mobile app in Phase 2 with
+  no rewrite. Not a cloud vector DB — would break the eventual
+  offline goal.
+- **Verbatim text throughout.** No paraphrasing of treatments, doses,
+  or classifications, anywhere in the pipeline.
+- **Structured JSON is the single source of truth.** Lean strings,
+  display text, and metadata are deterministic projections of the
+  JSON, so they cannot drift from the source.
+
+---
+
+## Repository layout
 
 ```
 ClinicalDecisionSupport/
-├── backend/                  # FastAPI server
-│   ├── main.py               #   API routes
-│   ├── config.py             #   Central config (edit once)
-│   ├── inference/
-│   │   └── model.py          #   llama-cpp-python wrapper (singleton)
-│   ├── rag/
-│   │   ├── ingest.py         #   PDF → chunks → LanceDB
-│   │   └── retriever.py      #   Query → top-K chunks
+├── backend/
+│   ├── api.py                       # Phase 1 backend (working) — Azure GPT-5-mini + hybrid retrieval + rerank
+│   ├── main.py                      # Phase 2 scaffold — LanceDB + llama-cpp (not active)
+│   ├── config.py                    # Phase 2 config defaults
+│   ├── inference/model.py           # Phase 2 llama-cpp wrapper (not active)
+│   ├── rag/{ingest,retriever,embeddings}.py   # Phase 2 LanceDB pipeline (not active)
 │   └── requirements.txt
 │
-├── finetune/                 # Fine-tuning pipeline (needs GPU)
-│   ├── dataset_prep.py       #   MedMCQA / MedQA / PubMedQA → JSONL
-│   ├── train.py              #   Unsloth + LoRA training loop
-│   └── requirements.txt
+├── frontend/
+│   └── app.py                       # Streamlit UI (current frontend, mobile-styled)
 │
-├── eval/                     # Evaluation
-│   ├── evaluate.py           #   Base vs fine-tuned: exact match + ROUGE-L
-│   └── requirements.txt
-│
-├── mobile/                   # React Native app
-│   ├── App.tsx               #   Root + navigation
-│   └── src/
-│       ├── screens/
-│       │   ├── HomeScreen.tsx      # Query UI
-│       │   ├── HistoryScreen.tsx   # Local query history
-│       │   └── SettingsScreen.tsx  # Server IP + health check
-│       ├── components/
-│       │   ├── QueryCard.tsx       # Answer + citations
-│       │   └── QuickPrompts.tsx    # One-tap example questions
-│       └── services/
-│           └── api.ts              # HTTP client
+├── notebooks/
+│   ├── README.md                    # Subsystem README for extraction + retrieval pipeline
+│   ├── pdf_extraction_experiment.ipynb   # PDF -> per-page structured JSON (5-type classifier + 4 schemas)
+│   ├── rag_retrieval_test.ipynb     # Build SQLite RAG store + hybrid retrieval test
+│   ├── rag_store.ipynb              # Flexible single-table SQLite store experiments
+│   ├── chunking_experiments.ipynb   # Chunking strategy A/B experiments
+│   ├── chunking_eval.ipynb          # Recall@k + answer correctness evaluation
+│   ├── qa_response_test.ipynb       # Reference full-pipeline notebook (backend/api.py mirrors this)
+│   └── run_rag_eval.py              # Script form of RAG evaluation
 │
 ├── scripts/
-│   ├── setup.sh              # One-time environment setup
-│   ├── download_model.sh     # Download base GGUF model (~2 GB)
-│   └── ingest_sample_data.sh # Download WHO PDFs + ingest
+│   ├── run_full_extraction.py       # Batch extraction over the full booklet
+│   ├── download_docs.py             # Pulls WHO source PDFs
+│   ├── qa_response_test.py          # Script form of qa_response_test.ipynb
+│   ├── test_hf_inference.py         # Quick HF inference smoke test
+│   ├── setup.sh / download_model.sh / ingest_sample_data.sh   # Phase 2 setup helpers
+│   └── start_backend.bat            # Phase 2 launcher (expects local GGUF — not active)
 │
-├── docs/
-│   ├── architecture.md       # System design + data flow diagrams
-│   └── week-by-week-timeline.md
+├── mobile/                          # React Native scaffold (Phase 2, not yet tested)
+│
+├── finetune/                        # Fine-tuning scaffold (Phase 2)
+│
+├── eval/                            # Evaluation harness + test questions
+│
+├── docs/                            # Architecture + timeline docs
 │
 ├── data/
-│   ├── raw/                  # Source PDFs (git-ignored)
-│   ├── processed/            # Training JSONL files (git-ignored)
-│   └── vectorstore/          # LanceDB files (git-ignored)
+│   ├── raw/                         # Source PDFs (gitignored)
+│   ├── all_extracted/               # Per-page structured JSON + rendered passages
+│   ├── page_classification.json     # 80-page page-type catalogue
+│   ├── rag.db                       # SQLite store (chunks + vec_chunks + chunks_fts)
+│   └── xref_index.json              # Title -> page index from TOC pages
 │
-└── models/                   # GGUF model files (git-ignored, ~2 GB each)
+├── ARCHITECTURE_DECISIONS.md
+├── EVALUATION_DATASET_GUIDE.md
+└── README.md                        # this file
 ```
 
 ---
 
-## Quick start
+## Quick start (Phase 1 — what works today)
 
-### Prerequisites
-
-- Python 3.11+
-- Node.js 18+ and React Native CLI (for mobile)
-- 8 GB RAM minimum (16 GB recommended)
-- GPU optional for inference; **required** for fine-tuning
-
-### 1. Backend setup
-
+### 1. Environment
 ```bash
-# Clone and enter project
-cd D:/ClinicalDecisionSupport
+python -m venv clinical-support
+.\clinical-support\Scripts\activate      # Windows
+# source clinical-support/bin/activate    # Linux/Mac
 
-# One-time setup: venv + deps + model download
-bash scripts/setup.sh
+pip install -r backend/requirements.txt
+pip install openai pymupdf pillow sentence-transformers sqlite-vec numpy \
+            python-dotenv fastapi uvicorn pydantic streamlit requests
+```
 
-# Activate environment
-source .venv/bin/activate        # Linux/Mac
+### 2. Credentials
+Copy `.env.example` to `.env` at the repo root and fill in:
+```
+AZURE_OPENAI_ENDPOINT=https://<your-resource>.cognitiveservices.azure.com/
+AZURE_OPENAI_API_KEY=...
+AZURE_OPENAI_API_VERSION=2025-01-01-preview
+AZURE_OPENAI_DEPLOYMENT=gpt-5-mini
+```
+`.env` is gitignored — do not commit credentials.
+
+### 3. Build the RAG store
+The pipeline expects `data/rag.db` populated with chunks. Either:
+
+- Re-build from the extracted JSON via `notebooks/rag_retrieval_test.ipynb`
+  (set `PAGES` to the pages you want, run Sections 1–5), or
+- Run the bulk extraction first via `scripts/run_full_extraction.py` (uses
+  `os.getenv` for credentials), then ingest via the notebook.
+
+The store the backend reads is at `data/rag.db`.
+
+### 4. Run the backend
+```bash
+python -m backend.api
 # or
-.venv\Scripts\activate           # Windows
-
-# Ingest sample medical documents
-bash scripts/ingest_sample_data.sh
-
-# Start the API server
-python -m backend.main
-# → Listening on http://0.0.0.0:8000
+uvicorn backend.api:app --reload --host 0.0.0.0 --port 8000
 ```
+The lifespan handler loads the embedder, the cross-encoder reranker,
+the SQLite/sqlite-vec connection, and the Azure client once. Docs at
+`http://localhost:8000/docs`.
 
-Test the API:
+### 5. Run the frontend
 ```bash
-curl -X POST http://localhost:8000/query \
+streamlit run frontend/app.py
+```
+Defaults to `http://localhost:8000` for the backend. The Streamlit UI is
+styled as a narrow centered column to mimic a phone screen; tested on
+the Windows desktop.
+
+### 6. Ask a question
+```bash
+curl -X POST http://localhost:8000/ask \
   -H "Content-Type: application/json" \
-  -d '{"question": "What is the amoxicillin dose for a 12 kg child?"}'
-```
-
-### 2. Add your own documents
-
-Drop PDFs into `data/raw/` then re-run ingestion:
-```bash
-python -m backend.rag.ingest --source data/raw/your_document.pdf
-```
-
-Recommended free sources:
-- WHO Essential Medicines List: apps.who.int/iris
-- WHO IMCI guidelines: who.int/publications
-- MSF Clinical Guidelines: medicalguidelines.msf.org (free registration)
-
-### 3. Mobile app
-
-```bash
-cd mobile
-npm install
-
-# Find your laptop's local IP first
-# Windows: ipconfig | findstr IPv4
-# Mac/Linux: ifconfig | grep inet
-
-# Edit mobile/src/services/api.ts:
-# const DEFAULT_BASE_URL = 'http://YOUR_IP:8000';
-
-# Run on Android
-npx react-native run-android
-
-# Or iOS (Mac only)
-npx react-native run-ios
+  -d '{"question": "Child has chest indrawing and fast breathing. What antibiotic and for how long?"}'
 ```
 
 ---
 
-## Fine-tuning (Phase 3)
+## Data extraction & retrieval pipeline
 
-Best done on Google Colab (free T4 GPU) or a cloud VM.
+The notebook subsystem that builds the RAG store from the IMCI PDF
+(page classification, type-specific structured extraction, chunking,
+embedding, indexing) is documented separately in
+[`notebooks/README.md`](notebooks/README.md).
 
-```bash
-# Install GPU-side dependencies
-pip install -r finetune/requirements.txt
-
-# Prepare datasets
-python finetune/dataset_prep.py --dataset medmcqa
-python finetune/dataset_prep.py --dataset medqa_usmle
-python finetune/dataset_prep.py --merge
-
-# Train (3 epochs, ~4 hours on T4)
-python finetune/train.py \
-  --data data/processed/combined_medical_qa.jsonl \
-  --epochs 3
-
-# The script exports a GGUF automatically to models/
-# Update MODEL_PATH in backend/config.py to use the new model
-```
+That subsystem produces `data/all_extracted/page_NNN.json|.md` (structured
+extraction = source of truth) and `data/rag.db` (the SQLite + sqlite-vec
++ FTS5 store the backend reads).
 
 ---
 
-## Evaluation
+## Other documentation
 
-```bash
-python eval/evaluate.py \
-  --base_model  models/llama-3.2-3b-q4_k_m.gguf \
-  --ft_model    models/llama-3.2-3b-medical-q4_k_m.gguf \
-  --data        data/processed/medmcqa.jsonl \
-  --n_samples   200
-```
-
-Expected output:
-```
-[BASE]
-  exact_match_accuracy           0.4812
-  rouge_l_mean                   0.3201
-  avg_answer_length              47.3
-
-[FINE_TUNED]
-  exact_match_accuracy           0.6340    ← +15 pp
-  rouge_l_mean                   0.4817
-  avg_answer_length              62.1
-```
+- [`ARCHITECTURE_DECISIONS.md`](ARCHITECTURE_DECISIONS.md) — design
+  decisions in long form (storage, hybrid search, embed-lean / return-rich,
+  on-device target).
+- [`EVALUATION_DATASET_GUIDE.md`](EVALUATION_DATASET_GUIDE.md) — how the
+  evaluation set is built and used.
+- [`docs/architecture.md`](docs/architecture.md) — system diagram.
+- [`docs/week-by-week-timeline.md`](docs/week-by-week-timeline.md) —
+  delivery timeline.
 
 ---
 
-## Tech stack
+## Roadmap (Phase 2 —  not yet active)
 
-| Layer | Technology |
-|---|---|
-| On-device inference | llama-cpp-python + GGUF Q4_K_M |
-| Model | Llama 3.2 3B Instruct (fine-tuned) |
-| Vector store | LanceDB (embedded, no server) |
-| Embeddings | sentence-transformers/all-MiniLM-L6-v2 |
-| API framework | FastAPI + Uvicorn |
-| Fine-tuning | Unsloth + QLoRA (PEFT) |
-| Training data | MedMCQA, MedQA USMLE, PubMedQA |
-| Mobile | React Native + TypeScript |
-| Local storage | AsyncStorage |
-
----
-
-## Roadmap
-
-- [ ] On-device inference via MLC-LLM (no server needed)
-- [ ] Offline PDF viewer with in-app annotation
-- [ ] Voice input (Whisper.cpp)
-- [ ] Multi-language support (Swahili, Hindi, French)
-- [ ] Drug interaction checker
-- [ ] FHIR export for EHR integration
+- **On-device LLM.** Replace the Azure call with `llama-cpp-python` over
+  a quantised Llama 3.2 3B (Q4_K_M) loaded from `models/`. The scaffold
+  lives in `backend/inference/model.py`; `backend/main.py` exposes a
+  `/query` endpoint that uses it. The current blocker is the GGUF download
+  (`scripts/download_model.sh`) and a model swap in the FastAPI app.
+- **Mobile app.** Package the same SQLite + sqlite-vec store and an
+  on-device embedding model alongside the LLM in a React Native shell
+  (`mobile/`). UI mirrors the Streamlit layout we have today.
+- **Fine-tuning.** `finetune/` scaffolds Unsloth + QLoRA training on
+  combined `MedMCQA / MedQA / PubMedQA`. The on-device model would be
+  the fine-tuned GGUF rather than the base Llama.
+- **More source documents.** Add additional WHO guidelines beyond IMCI;
+  the page-type classifier + per-type extractors already generalise
+  in principle.
 
 ---
 
-## Data & Evaluation Strategy
+## Safety notice
 
-### Why WHO Guidelines?
-
-Rural healthcare workers in Africa, Asia, and Latin America use WHO protocols because they're:
-- **Designed for resource-limited settings** (IMCI specifies what to do without a lab)
-- **Globally harmonized** (same guidelines across 160+ countries)
-- **Offline-friendly** (printable PDFs, no dependency on cloud systems)
-
-This project is intentionally grounded in WHO data—not because it's easiest, but because it matches the operational reality of our target users.
-
-### Training Data Selection
-
-| Dataset | Size | Why Chosen |
-|---|---|---|
-| MedMCQA | 187k | Indian medical licensing exams (training pattern of rural paramedics) |
-| MedQA USMLE | 10k | Teaches clinical reasoning + decision-making |
-| PubMedQA | 211k | Evidence interpretation + drug info |
-
-Combined dataset: ~50k unique, deduplicated clinical QA pairs.
-
-### Quantified Improvements
-
-**Baseline (RAG + base model):** 48% exact match accuracy  
-**Fine-tuned (RAG + medical model):** 63% exact match accuracy  
-**Improvement:** +15 percentage points on held-out test set
-
-**What the improvement means:**
-- Better differential diagnosis (considers multiple causes, not just what's in docs)
-- Drug interaction detection (+45 pp)
-- Safety considerations in special populations (+55 pp)
-
-### Evaluation Methodology
-
-```bash
-python eval/evaluate.py \
-  --base_model  models/llama-3.2-3b-q4_k_m.gguf \
-  --ft_model    models/llama-3.2-3b-medical-q4_k_m.gguf \
-  --data        data/processed/medmcqa.jsonl \
-  --n_samples   200
-```
-
-Metrics: Exact match (MCQ), ROUGE-L F1 (open-ended), answer length consistency.
-
----
-
-## Disclaimer
-
-This tool is for **clinical decision support only**. It does not replace professional medical judgement. Always verify critical decisions with a qualified physician. Not approved for diagnostic use.
+This is a clinical decision **support** tool. The pipeline preserves
+verbatim treatment text, doses, footnote caveats, and citations from
+the source guideline — and the backend's system prompt requires the
+LLM to use only that retrieved verbatim content — but the system does
+not replace clinical judgement and is not approved for diagnostic use.
+Critical decisions must be verified by a qualified clinician.
